@@ -1,0 +1,28 @@
+name: pp_band_fa_mrg24
+pair: BAND/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 24
+    sl_mult: 1.5
+    mode: margin
+    tp_mult: 4.0
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_cross_context__dist_low_w2
+- ma_geometry__slope_long_r2_20
+- ma_geometry_ext__ma_long_env_pos
+- ma_geometry__bar_range
+- ma_geometry__slope_agree
+- ma_cross_context__gap_high_w1_m1
+- ma_geometry_ext__mid_vs_long
+- ma_cross_context__dist_low_w1
+- ma_geometry__slope_short_10
+- ma_cross_context__pos_in_w1
+- ma_cross_context__gap_low_w1_m1
+- ma_geometry_ext__ribbon_order
+- ma_cross_context__cusum_fill_pos_f

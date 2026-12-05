@@ -1,0 +1,61 @@
+{
+ "stem": "BTC_2h_S36_k20_ac",
+ "thresholds": {
+  "0.15": 0.6201216578483582,
+  "0.25": 0.5600779056549072,
+  "0.35": 0.5039001107215881
+ },
+ "files": [
+  "BTC_2h_S36_k20_ac_thr620.csv",
+  "BTC_2h_S36_k20_ac_thr560.csv",
+  "BTC_2h_S36_k20_ac_thr504.csv"
+ ],
+ "features": [
+  "trend__ema_dist_200",
+  "regime_ext__vr_4_120",
+  "microstructure__cvd_change_50",
+  "time__dom_sin",
+  "tsmom_slow__ma200d_dist",
+  "ma_geometry__max_div_since_cross",
+  "volatility__realized_vol_60",
+  "volatility__realized_vol_30",
+  "trend__ema_spread_50_200",
+  "changepoint__cusum_obv_run",
+  "ma_geometry__dist_z_50",
+  "regime_ext__vr_8_120",
+  "ma_cross_context__di_ratio",
+  "ma_cross_context__natr_14",
+  "regime_ext__vol_rank_365d",
+  "macd_extended__macd_zscore_50",
+  "ma_cross_context__cusum_flips_96",
+  "trend__supertrend_dir",
+  "ma_geometry__bars_since_cross",
+  "ma_geometry_ext__xlong_slope_20"
+ ],
+ "train_on": "all",
+ "calib": "cross",
+ "horizon": 36,
+ "cross_share": {
+  "0.15": {
+   "2022": 0.1346153846153846,
+   "2023": 0.1830065359477124,
+   "2024": 0.18253968253968253,
+   "2025": 0.10666666666666667,
+   "2026": 0.10126582278481013
+  },
+  "0.25": {
+   "2022": 0.2564102564102564,
+   "2023": 0.21568627450980393,
+   "2024": 0.31746031746031744,
+   "2025": 0.22,
+   "2026": 0.189873417721519
+  },
+  "0.35": {
+   "2022": 0.3269230769230769,
+   "2023": 0.3006535947712418,
+   "2024": 0.42063492063492064,
+   "2025": 0.36666666666666664,
+   "2026": 0.27848101265822783
+  }
+ }
+}

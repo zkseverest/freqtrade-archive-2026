@@ -1,0 +1,31 @@
+name: mp_20260523_115604_SUI_ppr_long
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- sequence_patterns_pca_pc1
+- microstructure_agg_mean
+- multi_timeframe_pca_pc2
+- swing_position_agg_mean
+- volatility_agg_std
+- regime_agg_max
+- ichimoku_agg_min
+- microstructure_agg_range
+- time_pca_pc1
+- returns_agg_min
+- returns_pca_pc1
+- volatility_pca_pc1
+- swing_position_pca_pc2
+- regime_pca_pc1
+- multi_timeframe_agg_mean
+- multi_timeframe_agg_min
+- swing_position_agg_range
+- macd_extended_pca_pc1
+- macd_extended_pca_pc2

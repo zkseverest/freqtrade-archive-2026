@@ -1,0 +1,28 @@
+name: mp_20260523_122830_IOTA_stage1
+pair: IOTA/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- multi_timeframe__4h_price_vs_ema200
+- multi_timeframe__4h_rsi_14
+- time__dom_sin
+- regime__ret_skew_50
+- trend__adx_14
+- regime__choppiness_14
+- swing_position__dist_to_low_240
+- returns__autocorr_1_50
+- regime__trend_strength_100
+- trend__macd
+- trend__macd_hist
+- regime__ret_kurt_50
+- microstructure__cvd_change_50
+- time__is_us
+- ichimoku__tk_spread
+- volume__obv

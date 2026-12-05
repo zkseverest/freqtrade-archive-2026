@@ -1,0 +1,37 @@
+{
+ "series": {
+  "F1а": {"tf": "1h", "nodes": "h_4s1", "node": 0, "ref": "h_6m1:0"},
+  "F1аП": {"tf": "1h", "nodes": "h_4s1", "node": 0, "pause": "sh:pr:K3:W24:win:s", "ref": "h_14_1h:4"},
+  "F1аL": {"tf": "1h", "nodes": "p_3_1h", "node": 4, "ref": "p_3_1h:4"},
+  "F1аML": {"tf": "1h", "nodes": "p_10s_1h", "node": 2, "pred": "gp_1h_s42", "ref": "p_10s42:2"},
+  "К1": {"tf": "2h", "nodes": "h_1_2", "node": 0, "ref": "p_0c2:0"},
+  "F4в": {"tf": "4h", "nodes": "h_4s4", "node": 1, "ref": "h_6m4:1"},
+  "F4вML": {"post": "stand:h_13_4h_k6v:13", "tf": "4h", "stop_from": "F4в"},
+  "ft№1": {"post": "zip:runs/grid_1h4h_p2/ref2h/backtest-result-2026-10-14_15-24-18.zip", "tf": "2h", "stop_from": "К1"},
+  "ftF1аSG": {"post": "zip:backtest_results/grid_1h4h/gh_P6_A.zip@2021-01-01@2023-08-01+backtest_results/grid_1h4h/gh_P6_B.zip@2023-08-01@2025-03-03+backtest_results/grid_1h4h/gh_P6_C.zip@2025-03-03@2027-01-01", "tf": "1h", "stop_from": "F1а"},
+  "ftF4в": {"post": "zip:backtest_results/grid_1h4h/gh_F4v.zip", "tf": "4h", "stop_from": "F4в"}
+ },
+ "chains": [
+  {"name": "F1а·reg", "series": ["F1а"], "lev": "3", "liq": "off", "psum": "1h F1а"},
+  {"name": "F1аП·reg", "series": ["F1аП"], "lev": "3", "liq": "off", "psum": "1h F1а·пауза"},
+  {"name": "F1аL·reg", "series": ["F1аL"], "lev": "3", "liq": "off", "psum": "1h F1а·стоп у уровня"},
+  {"name": "F1аML·reg", "series": ["F1аML"], "lev": "3", "liq": "off", "psum": "1h F1а·ML contx30"},
+  {"name": "К1·reg", "series": ["К1"], "lev": "3", "liq": "off", "psum": "2h К1"},
+  {"name": "F4в·reg", "series": ["F4в"], "lev": "3", "liq": "off", "psum": "4h F4в"},
+  {"name": "F4вML·reg", "series": ["F4вML"], "lev": "3", "liq": "off", "psum": "4h F4в·ML mae24 50"},
+  {"name": "ft№1·reg", "series": ["ft№1"], "lev": "3", "liq": "off", "psum": "2h № 1 ft"},
+  {"name": "ftF1аSG·reg", "series": ["ftF1аSG"], "lev": "3", "liq": "off", "psum": "1h F1а·StoplossGuard ft"},
+  {"name": "ftF4в·reg", "series": ["ftF4в"], "lev": "3", "liq": "off", "psum": "4h F4в ft"},
+  {"name": "K-A·reg", "series": ["F1аП", "К1", "F4в"], "lev": "3", "liq": "off", "psum": "1h F1а·пауза+2h К1+4h F4в"},
+  {"name": "K-B·reg", "series": ["F1аП", "К1", "F4вML"], "lev": "3", "liq": "off", "psum": "1h F1а·пауза+2h К1+4h F4в·ML mae24 50"},
+  {"name": "K-C·reg", "series": ["F1аL", "К1", "F4в"], "lev": "3", "liq": "off", "psum": "1h F1а·стоп у уровня+2h К1+4h F4в"},
+  {"name": "K-D·reg", "series": ["ftF1аSG", "ft№1", "ftF4в"], "lev": "3", "liq": "off", "psum": "1h F1а·StoplossGuard ft+2h № 1 ft+4h F4в ft"},
+  {"name": "F1а·L10·stand", "series": ["F1а"], "lev": "10", "liq": "stand", "ref": "v_0s1:0"},
+  {"name": "F4в·L5·stand", "series": ["F4в"], "lev": "5", "liq": "stand", "ref": "v_0s4:0"},
+  {"name": "F4в·L10·stand", "series": ["F4в"], "lev": "10", "liq": "stand", "ref": "v_0s4:1"},
+  {"name": "F1аП·L3·path", "series": ["F1аП"], "lev": "3", "liq": "path"},
+  {"name": "F1аL·L3·path", "series": ["F1аL"], "lev": "3", "liq": "path"},
+  {"name": "К1·L3·path", "series": ["К1"], "lev": "3", "liq": "path"},
+  {"name": "F4в·L3·path", "series": ["F4в"], "lev": "3", "liq": "path"}
+ ]
+}

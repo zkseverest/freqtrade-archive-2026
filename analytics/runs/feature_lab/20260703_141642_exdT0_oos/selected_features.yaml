@@ -1,0 +1,24 @@
+name: exdT0_oos
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20260101-20260623
+target:
+  module: extrema_smoothed
+  params:
+    order: 24
+features:
+- momentum__roc_20
+- multi_timeframe__1d_atr_pct
+- levels__dist_pdh
+- multi_timeframe__4h_rsi_14
+- volume__eom_14
+- time__hours_to_friday_8utc
+- levels__dist_pdl
+- returns__cum_ret_50
+- volume__mfi_28
+- swing_position__dist_to_low_24
+- volume__obv_change_10
+- swing_position__swing_pos_48
+- volume__mfi_14
+- volume__obv_zscore_100
+- momentum__rsi_21

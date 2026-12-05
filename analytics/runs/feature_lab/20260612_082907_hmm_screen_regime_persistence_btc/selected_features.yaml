@@ -1,0 +1,22 @@
+name: hmm_screen_regime_persistence_btc
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: regime_persistence
+  params:
+    ema_fast: 20
+    ema_slow: 50
+    horizon: 24
+features:
+- hmm__hl_volregime_p_high
+- hmm__sm_volregime_p_high
+- hmm__hl_surprise
+- hmm__hl_regime3_surprise
+- hmm__hl_volregime_dwell
+- hmm__sm_volregime_surprise
+- hmm__hl_entropy
+- hmm__hl_volregime_surprise
+- hmm__hl_regime3_p0
+- hmm__hl_regime3_p1
+- hmm__hl_regime3_state

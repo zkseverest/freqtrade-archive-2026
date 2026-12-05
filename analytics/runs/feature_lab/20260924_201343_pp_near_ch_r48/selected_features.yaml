@@ -1,0 +1,30 @@
+name: pp_near_ch_r48
+pair: NEAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 48
+    sl_mult: 2.0
+    tp_mult: 5.0
+    cost_frac: 0.0012
+    mode: r
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_cross_context__dist_low_w2
+- ma_cross_context__adx_28
+- ma_geometry_ext__slope_rank_short_100
+- ma_geometry__dist_max_20
+- ma_cross_context__adx_slope_5
+- ma_geometry_ext__slope_short_std_20
+- ma_geometry__bar_range
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry__body_to_range
+- ma_cross_context__adx_14
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__vol_x_adx
+- ma_cross_context__bars_since_low_w1
+- ma_geometry__dist_pct_rank_200

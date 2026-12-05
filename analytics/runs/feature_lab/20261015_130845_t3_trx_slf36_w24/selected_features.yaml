@@ -1,0 +1,29 @@
+name: t3_trx_slf36_w24
+pair: TRX/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 36
+    sl_mult: 1.5
+    mode: sl_first
+    tp_mult: 4.0
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_geometry__body_to_range
+- ma_geometry_ext__ma_long_env_pos
+- ma_geometry_ext__xlong_slope_20
+- ma_geometry__approach_gap
+- ma_cross_context__di_plus
+- ma_cross_context__di_ratio
+- ma_cross_context__adx_14
+- ma_geometry__slope_short_10
+- ma_cross_context__adx_slope_5
+- ma_cross_context__bb_width_20
+- ma_cross_context__vol_rank_200
+- ma_geometry__lower_wick
+- ma_geometry_ext__bars_to_cross_est
+- ma_geometry_ext__slope_rank_short_100

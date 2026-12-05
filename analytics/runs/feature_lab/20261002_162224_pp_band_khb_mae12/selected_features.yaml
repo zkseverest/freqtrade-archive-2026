@@ -1,0 +1,29 @@
+name: pp_band_khb_mae12
+pair: BAND/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 20
+    long: 100
+    kind: ema
+features:
+- ma_cross_context__vol_x_adx
+- ma_geometry__efficiency_20
+- ma_cross_context__dist_low_m1
+- ma_cross_context__cusum_fill_pos_s
+- ma_cross_context__cusum_bars_since_f
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__natr_14
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__dist_high_w1
+- ma_cross_context__bb_width_rank_200
+- ma_geometry__dist_z_50
+- ma_geometry__dist_min_20
+- ma_cross_context__squeeze_age
+- ma_geometry__body_to_range

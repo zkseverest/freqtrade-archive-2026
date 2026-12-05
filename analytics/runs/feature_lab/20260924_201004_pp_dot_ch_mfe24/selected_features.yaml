@@ -1,0 +1,29 @@
+name: pp_dot_ch_mfe24
+pair: DOT/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 24
+    mode: mfe
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_cross_context__dist_low_m1
+- ma_geometry__body
+- ma_cross_context__di_plus
+- ma_geometry_ext__ma_long_env_pos
+- ma_cross_context__dist_low_w2
+- ma_cross_context__adx_rank_200
+- ma_cross_context__adx_fast_slow
+- ma_geometry__slope_long_20
+- ma_geometry__dist_max_20
+- ma_geometry__dist_pct_rank_200
+- ma_geometry__lower_wick
+- ma_geometry__approach_gap
+- ma_geometry__body_to_range
+- ma_cross_context__cusum_last_sign_s

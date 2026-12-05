@@ -1,0 +1,46 @@
+[
+  {
+    "target": "sign_flip_rate",
+    "params": {
+      "horizon": 24
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "NOISE",
+    "IC": 0.0523,
+    "IC_partial_vol": 0.0161,
+    "floor_p95": 0.0377,
+    "trivial_max": 0.1846,
+    "trivial_by": {
+      "reference": 0.0054,
+      "past_ret_H": 0.0958,
+      "vol_percentile_200": 0.1846,
+      "atr_pct": 0.1372,
+      "dist_atr": 0.0194
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": -0.1443,
+        "floor": 0.1944,
+        "ratio": -0.74
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.1714,
+        "floor": 0.1471,
+        "ratio": 1.17
+      },
+      "2025": {
+        "n": 58,
+        "IC": 0.1434,
+        "floor": 0.271,
+        "ratio": 0.53
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 129
+  }
+]

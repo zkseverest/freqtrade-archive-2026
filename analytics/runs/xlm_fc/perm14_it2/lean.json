@@ -1,0 +1,53 @@
+{
+ "pair": "XLM",
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "repeats": 10,
+ "base_auc": {
+  "2023": 0.5549,
+  "2024": 0.5289,
+  "2025": 0.5905
+ },
+ "source_cols": [
+  "ma_cross_context__vol_rank_200",
+  "ma_cross_context__rvol_20",
+  "ma_cross_context__cusum_rate_96",
+  "ma_cross_context__cusum_flips_96",
+  "ma_cross_context__natr_14",
+  "ma_geometry__dist_abs",
+  "ma_cross_context__bb_width_20",
+  "ma_cross_context__parkinson_20",
+  "ma_cross_context__dist_high_m1",
+  "ma_cross_context__dist_low_w1",
+  "ma_cross_context__dist_low_w2",
+  "ma_cross_context__range_w1",
+  "ma_cross_context__squeeze_age",
+  "ma_cross_context__cusum_last_sign_f"
+ ],
+ "lean_strict": [
+  "%-ma_cross_context__bb_width_20",
+  "%-ma_cross_context__dist_low_w2",
+  "%-ma_cross_context__range_w1",
+  "%-ma_cross_context__dist_low_w1",
+  "%-ma_cross_context__cusum_last_sign_f",
+  "%-ma_cross_context__cusum_rate_96"
+ ],
+ "lean_soft": [
+  "%-ma_cross_context__bb_width_20",
+  "%-ma_cross_context__dist_low_w2",
+  "%-ma_cross_context__range_w1",
+  "%-ma_cross_context__dist_low_w1",
+  "%-ma_cross_context__cusum_last_sign_f",
+  "%-ma_cross_context__rvol_20",
+  "%-ma_cross_context__dist_high_m1",
+  "%-ma_cross_context__cusum_rate_96"
+ ]
+}

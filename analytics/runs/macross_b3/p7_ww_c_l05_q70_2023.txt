@@ -1,0 +1,95 @@
+                                                 EXIT REASON STATS                                                 
+┏━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  Exit Reason ┃ Exits ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│  take_profit │     7 │        12.99 │          90.744 │         9.07 │ 1 day, 20:00:00 │    7     0     0   100 │
+│ time_barrier │     4 │         2.41 │           9.583 │         0.96 │ 4 days, 0:00:00 │    1     0     3  25.0 │
+│    stop_loss │    11 │        -8.18 │         -89.827 │        -8.98 │  1 day, 0:44:00 │    0     0    11     0 │
+│        TOTAL │    22 │         0.48 │          10.500 │         1.05 │ 1 day, 19:49:00 │    8     0    14  36.4 │
+└──────────────┴───────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                                         MIXED TAG STATS                                                         
+┏━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃  Exit Reason ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃     Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│     ml_up │  take_profit │      5 │         13.5 │          67.477 │         6.75 │  1 day, 11:12:00 │    5     0     0   100 │
+│     ml_dn │  take_profit │      2 │         11.7 │          23.267 │         2.33 │ 2 days, 18:00:00 │    2     0     0   100 │
+│     ml_dn │ time_barrier │      2 │         7.07 │          14.061 │         1.41 │  4 days, 0:00:00 │    1     0     1  50.0 │
+│     ml_up │ time_barrier │      2 │        -2.25 │          -4.478 │        -0.45 │  4 days, 0:00:00 │    0     0     2     0 │
+│     ml_dn │    stop_loss │      5 │        -8.38 │         -41.768 │        -4.18 │         17:36:00 │    0     0     5     0 │
+│     ml_up │    stop_loss │      6 │        -8.02 │         -48.058 │        -4.81 │   1 day, 6:40:00 │    0     0     6     0 │
+│     TOTAL │              │     22 │         0.48 │          10.500 │         1.05 │  1 day, 19:49:00 │    8     0    14  36.4 │
+└───────────┴──────────────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────────┴────────────────────────┘
+                                   SUMMARY METRICS                                    
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃ Value                                     ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Backtesting from                       │ 2023-01-11 16:00:00                       │
+│ Backtesting to                         │ 2024-01-01 00:00:00                       │
+│ Trading Mode                           │ Isolated Futures                          │
+│ Max open trades                        │ 1                                         │
+│                                        │                                           │
+│ Total/Daily Avg Trades                 │ 22 / 0.06                                 │
+│ Starting balance                       │ 1000 USDT                                 │
+│ Final balance                          │ 1010.5 USDT                               │
+│ Absolute profit                        │ 10.5 USDT                                 │
+│ Total profit %                         │ 1.05%                                     │
+│ CAGR %                                 │ 1.08%                                     │
+│ Sharpe (closed trades)                 │ 0.05                                      │
+│ Sortino (closed trades)                │ 0.18                                      │
+│ Calmar (closed trades)                 │ 0.92                                      │
+│ SQN                                    │ 0.21                                      │
+│ Profit factor                          │ 1.11                                      │
+│ Expectancy (Ratio)                     │ 0.48 (0.07)                               │
+│ Avg. daily profit                      │ 0.03 USDT                                 │
+│ Avg. stake amount                      │ 99.727 USDT                               │
+│ Market change                          │ 69.51%                                    │
+│ Total trade volume                     │ 13195.198 USDT                            │
+│                                        │                                           │
+│ Long / Short trades                    │ 13 / 9                                    │
+│ Long / Short profit %                  │ 1.49% / -0.44%                            │
+│ Long / Short profit USDT               │ 14.941 / -4.441                           │
+│                                        │                                           │
+│ Best Pair                              │ ETH/USDT:USDT 1.05%                       │
+│ Worst Pair                             │ ETH/USDT:USDT 1.05%                       │
+│ Best trade                             │ ETH/USDT:USDT 17.58%                      │
+│ Worst trade                            │ ETH/USDT:USDT -12.65%                     │
+│ Best day                               │ 17.483 USDT                               │
+│ Worst day                              │ -12.622 USDT                              │
+│ Days win/draw/lose                     │ 8 / 250 / 14                              │
+│ Min/Max/Avg. Duration Winners          │ 0d 04:00 / 4d 00:00 / 2d 02:30            │
+│ Min/Max/Avg. Duration Losers           │ 0d 00:00 / 4d 00:00 / 1d 16:00            │
+│ Max Consecutive Wins / Loss            │ 3 / 6                                     │
+│ Rejected Entry signals                 │ 0                                         │
+│ Entry/Exit Timeouts                    │ 0 / 0                                     │
+│                                        │                                           │
+│ Min/Max balance (closed trades)        │ 938.689 USDT / 1010.5 USDT                │
+│ Max % of account underwater            │ 6.13%                                     │
+│ Absolute drawdown                      │ 61.311 USDT (6.13%)                       │
+│ Drawdown duration                      │ 95 days 04:00:00                          │
+│ Profit at drawdown start               │ 0 USDT                                    │
+│ Profit at drawdown end                 │ -61.311 USDT                              │
+│ Drawdown start                         │ 2023-01-25 20:00:00                       │
+│ Drawdown end                           │ 2023-05-01 00:00:00                       │
+│                                        │                                           │
+│ Wallet based Metrics                   │                                           │
+│ Min/Max balance (wallet balance)       │ 938.689 USDT / 1010.5 USDT                │
+│ Min/Max balance dates (wallet balance) │ 2023-05-01 04:00:00 / 2023-10-23 08:00:00 │
+│ Max % of account underwater (balance)  │ 6.13%                                     │
+│ Absolute drawdown (wallet balance)     │ 61.311 USDT (6.13%)                       │
+│ Drawdown duration                      │ 109 days 08:00:00                         │
+│ Profit at drawdown start               │ 0 USDT                                    │
+│ Profit at drawdown end                 │ -61.311 USDT                              │
+│ Drawdown start                         │ 2023-01-11 20:00:00                       │
+│ Drawdown end                           │ 2023-05-01 04:00:00                       │
+│ Sharpe (daily wallet balance)          │ 0.24                                      │
+│ Sortino (daily wallet balance)         │ 0.17                                      │
+│ Calmar (daily wallet balance)          │ 0.92                                      │
+└────────────────────────────────────────┴───────────────────────────────────────────┘
+
+Backtested 2023-01-11 16:00:00 -> 2024-01-01 00:00:00 | Max open trades : 1
+                                                              STRATEGY SUMMARY                                                               
+┏━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┓
+┃         Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃           Drawdown ┃
+┡━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━┩
+│ MACrossFreqAI_4h │     22 │         0.48 │          10.500 │         1.05 │ 1 day, 19:49:00 │    8     0    14  36.4 │ 61.311 USDT  6.13% │
+└──────────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┴────────────────────┘

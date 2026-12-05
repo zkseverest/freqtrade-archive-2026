@@ -1,0 +1,23 @@
+name: atr_hit_21_btc_1h_noms
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    horizon: 12
+    TP_K: 2.0
+    SL_K: 1.0
+    atr_period: 14
+features:
+- multi_timeframe__4h_adx
+- regime__ret_kurt_50
+- trend__adx_14
+- time__dow_sin
+- multi_timeframe__1d_vs_1h_atr_ratio
+- volatility__bb_width_50
+- regime__vol_regime
+- regime__hurst_50
+- swing_position__dist_to_low_240
+- time__is_us
+- returns__logret_lag_8

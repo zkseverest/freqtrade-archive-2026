@@ -1,0 +1,31 @@
+name: tc_regimepers_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: regime_persistence
+  params:
+    ema_fast: 50
+    ema_slow: 200
+    horizon: 24
+features:
+- swing_position__swing_pos_240
+- multi_timeframe__4h_adx
+- regime__ret_kurt_50
+- multi_timeframe__4h_atr_pct
+- levels__dist_round_c
+- strategy_metrics__ret_skew_168
+- strategy_metrics__calmar_72
+- multi_timeframe__4h_price_vs_ema200
+- strategy_metrics__calmar_168
+- prediction_proxy__ppx_uncertainty_48
+- multi_timeframe__1d_atr_pct
+- volatility__realized_vol_30
+- trend__adx_28
+- divergence__div_corr_rsi14_20
+- swing_position__swing_pos_120
+- levels__dist_pwl
+- volume__obv_change_50
+- prediction_proxy__ppx_flip_rate_96
+- strategy_metrics__kelly_168
+- strategy_metrics__ret_skew_72

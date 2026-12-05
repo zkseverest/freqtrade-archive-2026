@@ -1,0 +1,30 @@
+name: t2_doge_r36
+pair: DOGE/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 2.0
+    tp_mult: 8.0
+    cost_frac: 0.0012
+    mode: r
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_cross_context__bb_width_20
+- ma_geometry__slope_long_3
+- ma_cross_context__dist_low_w2
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__cusum_rate_96
+- ma_cross_context__adx_14
+- ma_geometry_ext__bars_since_px_cross_short
+- ma_cross_context__di_plus
+- ma_cross_context__parkinson_20
+- ma_geometry__dist_z_50
+- ma_cross_context__adx_rank_200
+- ma_cross_context__vol_x_adx
+- ma_geometry_ext__ribbon_width

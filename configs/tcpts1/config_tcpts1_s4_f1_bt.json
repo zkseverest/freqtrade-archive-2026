@@ -1,0 +1,242 @@
+{
+  "max_open_trades": 5,
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "tradable_balance_ratio": 0.99,
+  "dry_run": true,
+  "dry_run_wallet": 5000,
+  "stoploss": -0.1,
+  "use_custom_stoploss": true,
+  "order_types": {
+    "entry": "limit",
+    "exit": "limit",
+    "emergency_exit": "market",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "order_time_in_force": {
+    "entry": "GTC",
+    "exit": "GTC"
+  },
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {
+      "enableRateLimit": true,
+      "options": {
+        "defaultType": "future"
+      }
+    },
+    "pair_whitelist": [
+      "XMR/USDT:USDT",
+      "AAVE/USDT:USDT",
+      "XRP/USDT:USDT",
+      "ETH/USDT:USDT",
+      "SUI/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "bot_name": "dta1_real",
+  "initial_state": "running",
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "freqai": {
+    "enabled": true,
+    "purge_old_models": 2,
+    "save_backtest_models": true,
+    "freqaimodel": "XGBoostRegressorMultiTarget",
+    "identifier": "tcpts1_s4_f1",
+    "ppr_sample_weight_multiplier": 1.0,
+    "trade_leverage": 10.0,
+    "train_period_days": 120,
+    "backtest_period_days": 7,
+    "live_retrain_hours": 24,
+    "expiration_hours": 48,
+    "feature_groups": [
+      "baseline",
+      "levels",
+      "strategy_metrics",
+      "deriv"
+    ],
+    "target_params": {
+      "N": 24,
+      "TP_K": 2.0,
+      "SL_K": 1.0
+    },
+    "feature_parameters": {
+      "include_timeframes": [
+        "1h"
+      ],
+      "indicator_periods_candles": [
+        1
+      ],
+      "include_corr_pairlist": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT",
+        "SOL/USDT:USDT"
+      ],
+      "label_period_candles": 24,
+      "include_shifted_candles": 0,
+      "DI_threshold": 1.5,
+      "use_SVM_to_remove_outliers": false,
+      "weight_factor": 0.9,
+      "plot_feature_importances": 0,
+      "noise_standard_deviation": 0.0,
+      "principal_component_analysis": false
+    },
+    "data_split_parameters": {
+      "test_size": 0.15,
+      "shuffle": false
+    },
+    "model_training_parameters": {
+      "n_estimators": 400,
+      "learning_rate": 0.02,
+      "max_depth": 6,
+      "min_child_weight": 100,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "reg_alpha": 0.5,
+      "reg_lambda": 2.0,
+      "tree_method": "hist",
+      "eval_metric": "rmse",
+      "verbosity": 1,
+      "n_jobs": 3,
+      "seed": 42
+    },
+    "weight_factor": 0.9,
+    "activate_tensorboard": true,
+    "use_sharpe_target": true,
+    "use_tp_target": false,
+    "entry_params": {
+      "min_sharpe_long": 0.6,
+      "min_sharpe_short": 0.6,
+      "dt_min_vol_expand": 0.0
+    },
+    "use_ppr_gate": true,
+    "feature_keep": [
+      "ichimoku__chikou_vs_cloud_bot_26",
+      "ichimoku__cloud_thickness",
+      "ichimoku__price_to_cloud_bot",
+      "ichimoku__price_to_cloud_top",
+      "ichimoku__price_vs_cloud",
+      "ichimoku__tk_spread",
+      "impulse__atr_pct_5",
+      "impulse__atr_spike_5_20",
+      "impulse__ema5_slope",
+      "impulse__rsi_5",
+      "impulse__rsi_5_slope",
+      "impulse__vol_accel",
+      "impulse__vol_spike_3",
+      "levels__dist_pmh",
+      "levels__dist_pml",
+      "levels__dist_roll120l",
+      "levels__dist_round_f",
+      "macd_extended__bars_since_macd_zero_cross",
+      "macd_extended__hist_energy_20",
+      "macd_extended__macd_zscore_50",
+      "macd_extended__price_macd_corr_10",
+      "microstructure__cvd_change_20",
+      "microstructure__cvd_change_50",
+      "microstructure__true_range_rel",
+      "momentum__cci_21",
+      "momentum__cci_28",
+      "multi_timeframe__1d_atr_pct",
+      "multi_timeframe__1d_trend",
+      "multi_timeframe__1d_vs_1h_atr_ratio",
+      "multi_timeframe__4h_adx",
+      "multi_timeframe__4h_rsi_14",
+      "prediction_proxy__ppx_consensus_24",
+      "prediction_proxy__ppx_consensus_96",
+      "prediction_proxy__ppx_flip_rate_12",
+      "prediction_proxy__ppx_uncertainty_12",
+      "prediction_proxy__ppx_uncertainty_96",
+      "regime__ret_skew_50",
+      "regime__trend_strength_100",
+      "returns__autocorr_1_20",
+      "returns__ret_lag_13",
+      "returns__ret_lag_8",
+      "sequence_patterns__trend_structure_5",
+      "smart_money__fvg_bull_count_50",
+      "smart_money__fvg_bull_support_dist",
+      "smart_money__ob_bull_age",
+      "strategy_metrics__calmar_168",
+      "strategy_metrics__cur_dd_168",
+      "strategy_metrics__kelly_168",
+      "strategy_metrics__max_dd_168",
+      "strategy_metrics__max_dd_24",
+      "strategy_metrics__ret_kurt_72",
+      "strategy_metrics__ret_skew_168",
+      "strategy_metrics__ret_skew_72",
+      "strategy_metrics__tail_ratio_168",
+      "strategy_metrics__tail_ratio_72",
+      "strategy_metrics__vov_168",
+      "strategy_metrics__vov_72",
+      "swing_position__dist_to_high_240",
+      "swing_position__dist_to_low_120",
+      "swing_position__dist_to_low_16",
+      "swing_position__swing_pos_240",
+      "time__dom_cos",
+      "time__dom_sin",
+      "time__hours_to_friday_8utc",
+      "trend__adx_14",
+      "trend__dmp_28",
+      "trend__ema_dist_200",
+      "volatility__atr_ratio_200",
+      "volatility__bb_width_20",
+      "volatility__realized_vol_30",
+      "volume__cmf_20",
+      "volume__mfi_28",
+      "volume__obv",
+      "volume__obv_change_50"
+    ],
+    "dt_second_target": "none",
+    "feature_mode": "fl_groups",
+    "fl_groups": [
+      "ichimoku",
+      "impulse",
+      "levels",
+      "macd_extended",
+      "microstructure",
+      "momentum",
+      "multi_timeframe",
+      "prediction_proxy",
+      "regime",
+      "returns",
+      "sequence_patterns",
+      "smart_money",
+      "strategy_metrics",
+      "swing_position",
+      "time",
+      "trend",
+      "volatility",
+      "volume"
+    ],
+    "dt_params": {
+      "horizon": 24,
+      "atr_period": 14
+    },
+    "primary_target": "traj_slope",
+    "noise_standard_deviation": 0.0
+  },
+  "strategy": "PPRFreqAI_1h_ATR_v23_dtfl",
+  "timerange": "20250101-20260101"
+}

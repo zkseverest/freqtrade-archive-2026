@@ -1,0 +1,32 @@
+name: mp_20260523_115604_TAO_ppr_long
+pair: TAO/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volatility_pca_pc1
+- volatility_agg_max
+- sequence_patterns_agg_min
+- macd_extended_pca_pc1
+- swing_position_agg_std
+- macd_extended_pca_pc2
+- time_pca_pc2
+- returns_pca_pc1
+- sequence_patterns_agg_mean
+- momentum_agg_max
+- volatility_agg_min
+- sequence_patterns_agg_range
+- regime_agg_min
+- trend_agg_min
+- trend_agg_range
+- returns_agg_range
+- multi_timeframe_agg_mean
+- microstructure_agg_max
+- multi_timeframe_pca_pc1
+- microstructure_pca_pc1

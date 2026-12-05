@@ -1,0 +1,29 @@
+name: t2_sol_mae6
+pair: SOL/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 6
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 12
+    long: 48
+    kind: ema
+features:
+- ma_geometry_ext__ribbon_width
+- ma_geometry_ext__px_vs_xlong
+- ma_cross_context__pos_in_w2
+- ma_geometry__upper_wick
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__dist_high_w1
+- ma_geometry__dist_pct_rank_200
+- ma_cross_context__vol_rank_200
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__cusum_bars_since_f
+- ma_cross_context__dist_low_m1
+- ma_geometry__dist_lag5
+- ma_geometry__close_pos_in_bar
+- ma_geometry_ext__ribbon_order

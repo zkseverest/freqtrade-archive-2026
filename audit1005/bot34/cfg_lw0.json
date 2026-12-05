@@ -1,0 +1,180 @@
+{
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 0.99,
+ "timeframe": "2h",
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "fee": 0.0006,
+ "unfilledtimeout": {
+  "entry": 10,
+  "exit": 10,
+  "unit": "minutes"
+ },
+ "order_types": {
+  "entry": "market",
+  "exit": "market",
+  "emergency_exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1,
+  "price_last_balance": 0.0,
+  "check_depth_of_market": {
+   "enabled": false,
+   "bids_to_ask_delta": 1
+  }
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "dataformat_ohlcv": "feather",
+ "bot_loop_start_timeout": 60,
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "startup_candle_count": 2400,
+ "bot_name": "a1005_bot34",
+ "max_open_trades": 6,
+ "dry_run": true,
+ "dry_run_wallet": 1200,
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {},
+  "ccxt_async_config": {},
+  "pair_whitelist": [
+   "BNB/USDT:USDT",
+   "DASH/USDT:USDT",
+   "IOTA/USDT:USDT",
+   "XLM/USDT:USDT",
+   "ETH/USDT:USDT",
+   "LTC/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "macross": {},
+ "macross_pairs": {
+  "BNB/USDT:USDT": {
+   "kind": "ema",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.5
+    }
+   },
+   "stake_mult": 0.816
+  },
+  "DASH/USDT:USDT": {
+   "kind": "ema",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.5
+    }
+   },
+   "stake_mult": 0.45
+  },
+  "IOTA/USDT:USDT": {
+   "kind": "wma",
+   "short": 20,
+   "long": 100,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 48,
+   "atr_period": 20,
+   "stake_mult": 1.123
+  },
+  "XLM/USDT:USDT": {
+   "kind": "ema",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 2.5,
+   "tp_mult": 5.0,
+   "max_bars": 48,
+   "time_filter": {
+    "weekdays": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "stake_mult": 1.189
+  },
+  "ETH/USDT:USDT": {
+   "kind": "wma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 3.0,
+   "tp_mult": 5.0,
+   "max_bars": 72,
+   "dtrend_gate": {
+    "max_q": 0.75
+   },
+   "stake_mult": 1.632
+  },
+  "LTC/USDT:USDT": {
+   "kind": "wma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.35,
+    "target_atr": 2.0
+   },
+   "stake_mult": 0.79
+  }
+ },
+ "position_adjustment_enable": true,
+ "_meta": {
+  "journal": "user-data-ai/strategies/MACross_2h_Research.md §28–§28.1",
+  "constructions": {
+   "BNB/USDT:USDT": "v2l_bnb_wa",
+   "DASH/USDT:USDT": "v2l_dash_wa",
+   "IOTA/USDT:USDT": "v2l_iota_atr20",
+   "XLM/USDT:USDT": "v2l_xlm_time",
+   "ETH/USDT:USDT": "v2l_eth_dq75",
+   "LTC/USDT:USDT": "v2l_ltc_i035m20"
+  },
+  "weights": {
+   "BNB/USDT:USDT": 0.816,
+   "DASH/USDT:USDT": 0.45,
+   "IOTA/USDT:USDT": 1.123,
+   "XLM/USDT:USDT": 1.189,
+   "ETH/USDT:USDT": 1.632,
+   "LTC/USDT:USDT": 0.79
+  },
+  "leverage": "x3 (leverage_value движка; бэктест на x3)",
+  "frequi": "https://freq.kos2ai.ru/bot34/ (порт 8125)",
+  "note": "без ML; startup 2400; движок MACrossBaseline_2h с macross_pairs"
+ },
+ "timerange": "1789473600-20261005",
+ "r1005_stop_ref_open": false
+}

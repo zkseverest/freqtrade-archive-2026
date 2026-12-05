@@ -1,0 +1,29 @@
+name: t3_xlm_slf24_w24
+pair: XLM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 24
+    sl_mult: 2.5
+    mode: sl_first
+    tp_mult: 5.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_cross_context__cusum_fill_pos_f
+- ma_cross_context__bars_since_high_w1
+- ma_cross_context__rvol_ratio_10_50
+- ma_cross_context__range_m1_over_w1
+- ma_cross_context__bars_since_low_w1
+- ma_geometry_ext__ribbon_width
+- ma_geometry_ext__xlong_slope_20
+- ma_geometry__body
+- ma_cross_context__adx_rank_200
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__cusum_net_s
+- ma_cross_context__dist_high_w1
+- ma_cross_context__adx_slope_5
+- ma_cross_context__expansion_age

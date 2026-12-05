@@ -1,0 +1,30 @@
+name: dt_pp_absret_xrp
+pair: XRP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: abs_return
+  params:
+    horizon: 24
+    atr_period: 14
+features:
+- swing_position__dist_to_high_240
+- volume__cmf_50
+- levels__dist_round_c
+- time__hours_to_friday_8utc
+- levels__dist_pml
+- multi_timeframe__1d_trend
+- volatility__realized_vol_30
+- prediction_proxy__ppx_flip_rate_96
+- momentum__cci_28
+- impulse__vol_roc_3
+- volatility__atr_ratio_200
+- impulse__rsi_3
+- strategy_metrics__ret_kurt_168
+- strategy_metrics__tail_ratio_72
+- trend__macd_hist
+- momentum__roc_10
+- momentum__cci_14
+- strategy_metrics__tail_ratio_168
+- strategy_metrics__vov_72
+- microstructure__upper_wick_ratio

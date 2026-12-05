@@ -1,0 +1,37 @@
+name: mp_20260523_122830_XMR_ppr_long
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volatility__atr_ratio_200
+- swing_position__swing_pos_240
+- macd_extended__hist_persistence
+- macd_extended__price_macd_corr_20
+- volume__obv_change_10
+- microstructure__cvd_change_20
+- volume__cmf_20
+- momentum__roc_10
+- volume__cmf_50
+- volume__obv
+- momentum__cci_21
+- macd_extended__price_macd_corr_10
+- trend__adx_28
+- macd_extended__divergence_5
+- sequence_patterns__dir_signature_8
+- time__is_europe
+- volatility__atr_7
+- macd_extended__divergence_10
+- momentum__stoch_d_14
+- microstructure__gap_open
+- sequence_patterns__is_wr7
+- ichimoku__chikou_vs_cloud_bot_26
+- volatility__bb_width_50
+- time__is_us
+- volatility__realized_vol_30

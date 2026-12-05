@@ -1,0 +1,24 @@
+name: eth_A_multitraj_h12
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: multi_trajectory
+  params:
+    horizon: 12
+    mode: return
+features:
+- multi_timeframe__1d_atr_pct
+- volume__obv
+- multi_timeframe__4h_adx
+- strategy_metrics__max_dd_24
+- strategy_metrics__max_dd_72
+- strategy_metrics__cur_dd_168
+- volatility__realized_vol_30
+- strategy_metrics__vov_72
+- multi_timeframe__1d_ema_dist_20
+- regime__ret_skew_50
+- strategy_metrics__ret_skew_168
+- strategy_metrics__tail_ratio_24
+- strategy_metrics__max_dd_168
+- trend__adx_28

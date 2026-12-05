@@ -1,0 +1,32 @@
+{
+ "series": {
+  "ftK0a": {
+   "post": "zip:backtest_results/grid_1h4h_p3/gv_K0a_A.zip+backtest_results/grid_1h4h_p3/gv_K0a_B.zip+backtest_results/grid_1h4h_p3/gv_K0a_C.zip",
+   "tf": "1h"
+  },
+  "ref2H_bot50": {
+   "post": "zip:backtest_results/grid_1h4h_p3/ref2H_bot50_m10_refix2_n01_L4.zip",
+   "tf": "2h"
+  }
+ },
+ "chains": [
+  {
+   "name": "ftK0a·asis",
+   "series": [
+    "ftK0a"
+   ],
+   "lev": "asis",
+   "liq": "asis",
+   "export": 1
+  },
+  {
+   "name": "ref2H_bot50·asis",
+   "series": [
+    "ref2H_bot50"
+   ],
+   "lev": "asis",
+   "liq": "asis",
+   "export": 1
+  }
+ ]
+}

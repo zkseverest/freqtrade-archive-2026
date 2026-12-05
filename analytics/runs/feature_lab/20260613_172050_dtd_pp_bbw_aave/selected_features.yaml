@@ -1,0 +1,31 @@
+name: dtd_pp_bbw_aave
+pair: AAVE/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: bb_width_change
+  params:
+    bb_period: 20
+    bb_std: 2.0
+    horizon: 24
+features:
+- levels__dist_roll24l
+- momentum__cci_21
+- volatility__bb_width_20
+- momentum__roc_20
+- time__hours_to_friday_8utc
+- trend__macd
+- regime__choppiness_28
+- volume__obv
+- levels__dist_round_c
+- volume__eom_14
+- volatility__realized_vol_60
+- macd_extended__hist_energy_20
+- prediction_proxy__ppx_flip_rate_12
+- smart_money__ob_bear_age
+- strategy_metrics__ret_skew_24
+- regime__choppiness_14
+- volatility__bb_width_50
+- prediction_proxy__ppx_consensus_12
+- microstructure__vwap_dist_24
+- momentum__cci_14

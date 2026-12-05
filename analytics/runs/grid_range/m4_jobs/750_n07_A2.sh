@@ -1,0 +1,6 @@
+#!/bin/bash
+# m4 it27 (бриф §12.1, ступень 2): № 7 A2 — плечо от ATR, потолок 15 (опора для B × A1 / A2 ступени 2)
+set -u
+cd /home/dev/research/grid_range
+export R=$PWD
+bash runs/m4_run2.sh m4_n07_A2 7 '{"lev_mode": "atr", "lev_cap": 15, "lev_min": 3, "lev_reserve": 1.0, "liq_log": true}'

@@ -1,0 +1,37 @@
+name: mp_20260523_122830_EGLD_ppr_long
+pair: EGLD/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volume__vol_ratio_20
+- volatility__gk_vol_10
+- volume__vol_zscore_50
+- volatility__realized_vol_10
+- returns__zscore_20
+- swing_position__dist_to_low_240
+- swing_position__dist_to_low_8
+- swing_position__dist_to_high_8
+- microstructure__cvd_change_20
+- time__hour_cos
+- volume__obv_change_10
+- macd_extended__macd_zscore_50
+- ichimoku__price_to_cloud_bot
+- sequence_patterns__is_wr4
+- volatility__atr_ratio_200
+- swing_position__dist_to_high_48
+- volatility__realized_vol_30
+- regime__trend_strength_20
+- swing_position__dist_to_high_120
+- returns__autocorr_1_20
+- returns__cum_ret_50
+- multi_timeframe__4h_trend
+- sequence_patterns__trend_structure_10
+- sequence_patterns__hl_count_5
+- sequence_patterns__outside_bar_density_20

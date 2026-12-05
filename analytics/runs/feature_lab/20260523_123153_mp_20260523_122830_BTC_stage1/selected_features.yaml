@@ -1,0 +1,31 @@
+name: mp_20260523_122830_BTC_stage1
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- time__dow_sin
+- volatility__bb_width_50
+- regime__vol_regime
+- volume__obv
+- multi_timeframe__4h_adx
+- regime__ret_skew_50
+- sequence_patterns__range_expansion_10_50
+- volume__obv_change_50
+- multi_timeframe__1d_atr_pct
+- time__hours_to_friday_8utc
+- returns__logret_lag_1
+- sequence_patterns__inside_bar_density_20
+- trend__adx_14
+- regime__hurst_50
+- sequence_patterns__range_expansion_5_20
+- sequence_patterns__outside_bar_density_20
+- volume__vol_zscore_100
+- regime__ret_kurt_50
+- trend__ema_spread_50_200

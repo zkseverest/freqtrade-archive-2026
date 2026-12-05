@@ -1,0 +1,40 @@
+{
+  "max_open_trades": 1,
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "dry_run": true,
+  "dry_run_wallet": 1000,
+  "trading_mode": "spot",
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {
+      "enableRateLimit": true
+    },
+    "pair_whitelist": [
+      "1INCH/USDT",
+      "TAO/USDT",
+      "BAND/USDT",
+      "FIL/USDT",
+      "DOT/USDT",
+      "BNB/USDT",
+      "BCH/USDT",
+      "IOTA/USDT",
+      "QTUM/USDT",
+      "XMR/USDT",
+      "EGLD/USDT",
+      "DOGE/USDT",
+      "SUSHI/USDT",
+      "TON/USDT",
+      "ATOM/USDT",
+      "SOL/USDT",
+      "ZEC/USDT",
+      "BTC/USDT",
+      "ETH/USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "pairlists": [{"method": "StaticPairList"}],
+  "datadir": "/freqtrade/user_data/data/binance_spot"
+}

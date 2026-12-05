@@ -1,0 +1,34 @@
+name: zec2h_e520_tp
+pair: ZEC/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 36
+    mode: mfe
+    short: 5
+    long: 20
+    kind: ema
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__rvol_ratio_10_50
+- ma_cross_context__vol_rank_200
+- ma_geometry_ext__ribbon_width
+- ma_cross_context__squeeze_age
+- ma_cross_context__cusum_net_s
+- ma_cross_context__bb_width_20
+- ma_cross_context__di_minus
+- ma_geometry__px_vs_long_pct
+- ma_geometry_ext__ribbon_order
+- ma_geometry__dist_lag5
+- ma_geometry__dist_std_20
+- ma_geometry_ext__curv_long_10
+- ma_cross_context__adx_14
+- ma_cross_context__expansion_age
+- ma_geometry__dist_z_50
+- ma_geometry_ext__px_above_short_frac_20
+- ma_geometry_ext__atr_vs_dist
+- ma_cross_context__dist_high_w1
+- ma_cross_context__adx_change_1
+- ma_geometry__n_cross_50

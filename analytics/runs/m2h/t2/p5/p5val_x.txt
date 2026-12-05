@@ -1,0 +1,43 @@
+=== 1. Лонг / шорт по годам (Σ USDT / N) ===
+  t2u_ada_s2l2: 2022: L +25/9 S +49/16 | 2023: L -40/10 S +15/13 | 2024: L +174/16 S +169/17 | 2025: L +621/16 S +560/18 | 2026: L +21/7 S -11/8
+  t2ub_ada_l2: 2022: L -62/29 S +73/27 | 2023: L -65/26 S -157/35 | 2024: L +15/29 S +431/25 | 2025: L +508/29 S +395/27 | 2026: L -1/18 S +1/25
+  t2bx_ada_tc4_sz025: 2022: L -41/24 S +60/24 | 2023: L -50/25 S -115/34 | 2024: L -26/26 S +271/26 | 2025: L +445/23 S +532/25 | 2026: L +7/15 S +9/22
+  t2bx_aave_tc2.5_sz025: 2022: L +28/33 S +68/31 | 2023: L +213/26 S +10/41 | 2024: L +543/42 S +743/27 | 2025: L -27/37 S +236/42 | 2026: L -4/23 S +38/18
+
+=== 2. Концентрация IS: топ-10 % сделок, два лучших года, макс. сделка, ср. длительность ===
+  t2u_ada_s2l2: Σ IS +1574, N 115, топ-10 % (12 шт) +1734 (110 %), два лучших года 2025+2024 +1525 (97 %), макс. +511 (32 %), ср. длительность 99 ч
+  t2ub_ada_l2: Σ IS +1138, N 227, топ-10 % (23 шт) +2465 (217 %), два лучших года 2025+2024 +1348 (119 %), макс. +511 (45 %), ср. длительность 86 ч
+  t2bx_ada_tc4_sz025: Σ IS +1075, N 207, топ-10 % (21 шт) +1919 (179 %), два лучших года 2025+2024 +1221 (114 %), макс. +329 (31 %), ср. длительность 97 ч
+  t2bx_aave_tc2.5_sz025: Σ IS +1813, N 279, топ-10 % (28 шт) +2541 (140 %), два лучших года 2024+2023 +1507 (83 %), макс. +216 (12 %), ср. длительность 81 ч
+
+=== 3. Причины выхода IS (N / Σ) ===
+  t2u_ada_s2l2: force_exit: 1 / +61 | runner_cap: 6 / +318 | stop_loss: 2 / -36 | time_barrier: 9 / +244 | trailc: 43 / +1803 | trailing_stop_loss: 54 / -815
+  t2ub_ada_l2: force_exit: 2 / +69 | runner_cap: 4 / +157 | stop_loss: 4 / -11 | time_barrier: 21 / +493 | trailc: 70 / +2423 | trailing_stop_loss: 126 / -1993
+  t2bx_ada_tc4_sz025: force_exit: 2 / +21 | runner_cap: 5 / +201 | stop_loss: 117 / -1261 | time_barrier: 11 / +44 | trailc: 68 / +2083 | trailing_stop_loss: 4 / -12
+  t2bx_aave_tc2.5_sz025: force_exit: 4 / +56 | stop_loss: 122 / -2246 | time_barrier: 35 / +44 | trailc: 117 / +3991 | trailing_stop_loss: 1 / -32
+
+=== 4. Пересечение входов между кандидатами (IS+2026): общих / доля от строки / доля от столбца ===
+  t2u_ada_s2l2 × t2ub_ada_l2: общих 94 (72 % / 35 %)
+  t2u_ada_s2l2 × t2bx_ada_tc4_sz025: общих 87 (67 % / 36 %)
+  t2u_ada_s2l2 × t2bx_aave_tc2.5_sz025: общих 5 (4 % / 2 %)
+  t2ub_ada_l2 × t2bx_ada_tc4_sz025: общих 236 (87 % / 97 %)
+  t2ub_ada_l2 × t2bx_aave_tc2.5_sz025: общих 15 (6 % / 5 %)
+  t2bx_ada_tc4_sz025 × t2bx_aave_tc2.5_sz025: общих 10 (4 % / 3 %)
+
+=== 5. Одновременность с ZEC-референсами: % сделок кандидата, открытых внутри открытой сделки ZEC (IS+2026) ===
+  t2u_ada_s2l2: pp1_iota_w20_100_s4t4_h48 42 % | pg0_dot_base_dq67 46 % | pp1_near_e8_34_s2t5_h48_th 71 % | pp4b_iota_A_c1 32 % | pp4b_hbar_B_c2 14 % | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 26 % | pp4a_band_B_be24p1 54 % | zcb_B_k4 60 %
+  t2ub_ada_l2: pp1_iota_w20_100_s4t4_h48 45 % | pg0_dot_base_dq67 39 % | pp1_near_e8_34_s2t5_h48_th 69 % | pp4b_iota_A_c1 32 % | pp4b_hbar_B_c2 13 % | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 23 % | pp4a_band_B_be24p1 51 % | zcb_B_k4 64 %
+  t2bx_ada_tc4_sz025: pp1_iota_w20_100_s4t4_h48 44 % | pg0_dot_base_dq67 39 % | pp1_near_e8_34_s2t5_h48_th 69 % | pp4b_iota_A_c1 32 % | pp4b_hbar_B_c2 13 % | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 23 % | pp4a_band_B_be24p1 50 % | zcb_B_k4 64 %
+  t2bx_aave_tc2.5_sz025: pp1_iota_w20_100_s4t4_h48 32 % | pg0_dot_base_dq67 33 % | pp1_near_e8_34_s2t5_h48_th 52 % | pp4b_iota_A_c1 28 % | pp4b_hbar_B_c2 20 % | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 22 % | pp4a_band_B_be24p1 49 % | zcb_B_k4 58 %
+
+=== 6. Корреляция дневного результата, IS 2022–2025 (Пирсон) ===
+  t2u_ada_s2l2: pp1_iota_w20_100_s4t4_h48 +0.31 | pg0_dot_base_dq67 -0.00 | pp1_near_e8_34_s2t5_h48_th +0.06 | pp4b_iota_A_c1 +0.07 | pp4b_hbar_B_c2 -0.00 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 +0.01 | pp4a_band_B_be24p1 -0.00 | zcb_B_k4 +0.03 | t2ub_ada_l2 +0.86 | t2bx_ada_tc4_sz025 +0.74 | t2bx_aave_tc2.5_sz025 +0.13
+  t2ub_ada_l2: pp1_iota_w20_100_s4t4_h48 +0.33 | pg0_dot_base_dq67 +0.03 | pp1_near_e8_34_s2t5_h48_th +0.05 | pp4b_iota_A_c1 +0.14 | pp4b_hbar_B_c2 +0.03 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 +0.02 | pp4a_band_B_be24p1 +0.02 | zcb_B_k4 +0.04 | t2u_ada_s2l2 +0.86 | t2bx_ada_tc4_sz025 +0.81 | t2bx_aave_tc2.5_sz025 +0.15
+  t2bx_ada_tc4_sz025: pp1_iota_w20_100_s4t4_h48 +0.30 | pg0_dot_base_dq67 +0.08 | pp1_near_e8_34_s2t5_h48_th +0.04 | pp4b_iota_A_c1 +0.15 | pp4b_hbar_B_c2 +0.18 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 +0.02 | pp4a_band_B_be24p1 +0.02 | zcb_B_k4 +0.03 | t2u_ada_s2l2 +0.74 | t2ub_ada_l2 +0.81 | t2bx_aave_tc2.5_sz025 +0.22
+  t2bx_aave_tc2.5_sz025: pp1_iota_w20_100_s4t4_h48 +0.08 | pg0_dot_base_dq67 +0.09 | pp1_near_e8_34_s2t5_h48_th +0.05 | pp4b_iota_A_c1 +0.06 | pp4b_hbar_B_c2 +0.13 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 +0.01 | pp4a_band_B_be24p1 +0.01 | zcb_B_k4 +0.01 | t2u_ada_s2l2 +0.13 | t2ub_ada_l2 +0.15 | t2bx_ada_tc4_sz025 +0.22
+
+=== 6. Корреляция дневного результата, 2026 (Пирсон) ===
+  t2u_ada_s2l2: pp1_iota_w20_100_s4t4_h48 -0.00 | pg0_dot_base_dq67 +0.00 | pp1_near_e8_34_s2t5_h48_th -0.10 | pp4b_iota_A_c1 +0.00 | pp4b_hbar_B_c2 -0.00 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 -0.18 | pp4a_band_B_be24p1 -0.01 | zcb_B_k4 -0.02 | t2ub_ada_l2 +0.64 | t2bx_ada_tc4_sz025 +0.64 | t2bx_aave_tc2.5_sz025 +0.00
+  t2ub_ada_l2: pp1_iota_w20_100_s4t4_h48 +0.01 | pg0_dot_base_dq67 +0.03 | pp1_near_e8_34_s2t5_h48_th -0.07 | pp4b_iota_A_c1 +0.05 | pp4b_hbar_B_c2 +0.08 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 -0.00 | pp4a_band_B_be24p1 +0.12 | zcb_B_k4 +0.02 | t2u_ada_s2l2 +0.64 | t2bx_ada_tc4_sz025 +0.80 | t2bx_aave_tc2.5_sz025 +0.04
+  t2bx_ada_tc4_sz025: pp1_iota_w20_100_s4t4_h48 +0.12 | pg0_dot_base_dq67 +0.03 | pp1_near_e8_34_s2t5_h48_th -0.04 | pp4b_iota_A_c1 -0.01 | pp4b_hbar_B_c2 +0.09 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 -0.08 | pp4a_band_B_be24p1 +0.09 | zcb_B_k4 +0.06 | t2u_ada_s2l2 +0.64 | t2ub_ada_l2 +0.80 | t2bx_aave_tc2.5_sz025 +0.03
+  t2bx_aave_tc2.5_sz025: pp1_iota_w20_100_s4t4_h48 +0.03 | pg0_dot_base_dq67 +0.01 | pp1_near_e8_34_s2t5_h48_th +0.03 | pp4b_iota_A_c1 +0.14 | pp4b_hbar_B_c2 +0.02 | pp3c_pp3b_near_ch_D_r24c25_m12c50_dq67 +0.07 | pp4a_band_B_be24p1 -0.04 | zcb_B_k4 +0.27 | t2u_ada_s2l2 +0.00 | t2ub_ada_l2 +0.04 | t2bx_ada_tc4_sz025 +0.03

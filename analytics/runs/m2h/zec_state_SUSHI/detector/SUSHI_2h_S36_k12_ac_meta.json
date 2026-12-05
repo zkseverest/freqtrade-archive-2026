@@ -1,0 +1,53 @@
+{
+ "stem": "SUSHI_2h_S36_k12_ac",
+ "thresholds": {
+  "0.15": 0.5818146467208862,
+  "0.25": 0.5347321629524231,
+  "0.35": 0.48949551582336426
+ },
+ "files": [
+  "SUSHI_2h_S36_k12_ac_thr582.csv",
+  "SUSHI_2h_S36_k12_ac_thr535.csv",
+  "SUSHI_2h_S36_k12_ac_thr489.csv"
+ ],
+ "features": [
+  "volatility__gk_vol_30",
+  "volatility__bb_width_50",
+  "regime_ext__ribbon_atr",
+  "swing_position__swing_pos_120",
+  "volatility__realized_vol_60",
+  "ichimoku__cloud_thickness",
+  "ma_geometry_ext__xlong_slope_20",
+  "levels__dist_pwl",
+  "ma_geometry__slope_short_streak",
+  "interactions__i_energy_dead",
+  "ma_cross_context__range_m1_over_w1",
+  "changepoint__cusum_h12_last_sign"
+ ],
+ "train_on": "all",
+ "calib": "cross",
+ "horizon": 36,
+ "cross_share": {
+  "0.15": {
+   "2022": 0.2413793103448276,
+   "2023": 0.10843373493975904,
+   "2024": 0.1736111111111111,
+   "2025": 0.0967741935483871,
+   "2026": 0.06542056074766354
+  },
+  "0.25": {
+   "2022": 0.30344827586206896,
+   "2023": 0.18072289156626506,
+   "2024": 0.3055555555555556,
+   "2025": 0.22580645161290322,
+   "2026": 0.1308411214953271
+  },
+  "0.35": {
+   "2022": 0.36551724137931035,
+   "2023": 0.2469879518072289,
+   "2024": 0.4444444444444444,
+   "2025": 0.3548387096774194,
+   "2026": 0.22429906542056074
+  }
+ }
+}

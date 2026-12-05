@@ -1,0 +1,29 @@
+name: t2_doge_mae24_w24
+pair: DOGE/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 24
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_geometry__efficiency_20
+- ma_cross_context__dist_low_w2
+- ma_cross_context__bb_width_20
+- ma_cross_context__vol_rank_200
+- ma_cross_context__cusum_bars_since_s
+- ma_geometry__upper_wick
+- ma_cross_context__pos_in_w1
+- ma_cross_context__atr_ratio_7_28
+- ma_cross_context__atr_change_10
+- ma_geometry__slope_short_r2_10
+- ma_geometry_ext__px_above_short_frac_20
+- ma_geometry__slope_short_streak
+- ma_geometry__n_cross_50
+- ma_geometry__body_to_range

@@ -1,0 +1,48 @@
+[
+  {
+    "target": "regime_persistence",
+    "params": {
+      "horizon": 24,
+      "ema_fast": 10,
+      "ema_slow": 50
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "NOISE",
+    "IC": 0.176,
+    "IC_partial_vol": 0.1635,
+    "floor_p95": 0.2331,
+    "trivial_max": 0.1259,
+    "trivial_by": {
+      "reference": 0.0255,
+      "past_ret_H": 0.0214,
+      "vol_percentile_200": 0.1259,
+      "atr_pct": 0.0338,
+      "dist_atr": 0.0242
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": 0.1902,
+        "floor": 0.2679,
+        "ratio": 0.71
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.2114,
+        "floor": 0.2962,
+        "ratio": 0.71
+      },
+      "2025": {
+        "n": 58,
+        "IC": 0.1031,
+        "floor": 0.1693,
+        "ratio": 0.61
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 129
+  }
+]

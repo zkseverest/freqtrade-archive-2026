@@ -1,0 +1,30 @@
+name: t3_atom_r24
+pair: ATOM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 24
+    sl_mult: 2.5
+    tp_mult: 3.0
+    cost_frac: 0.0012
+    mode: r
+    short: 10
+    long: 40
+    kind: sma
+features:
+- ma_cross_context__dist_low_w2
+- ma_cross_context__adx_slope_5
+- ma_cross_context__parkinson_20
+- ma_cross_context__adx_28
+- ma_cross_context__bb_width_20
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__bars_since_high_w1
+- ma_cross_context__cusum_rate_96
+- ma_cross_context__cusum_fill_pos_s
+- ma_geometry__dist
+- ma_cross_context__adx_14
+- ma_cross_context__dist_low_w1
+- ma_geometry__efficiency_20
+- ma_cross_context__dist_high_w2

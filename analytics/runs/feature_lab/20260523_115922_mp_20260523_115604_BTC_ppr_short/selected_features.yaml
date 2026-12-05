@@ -1,0 +1,36 @@
+name: mp_20260523_115604_BTC_ppr_short
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- ichimoku_pca_pc2
+- macd_extended_agg_max
+- macd_extended_agg_mean
+- volume_pca_pc1
+- returns_pca_pc2
+- swing_position_agg_min
+- microstructure_agg_range
+- macd_extended_pca_pc1
+- regime_agg_max
+- volume_agg_max
+- multi_timeframe_agg_min
+- multi_timeframe_agg_max
+- sequence_patterns_agg_std
+- volatility_pca_pc2
+- returns_agg_std
+- volume_agg_mean
+- sequence_patterns_agg_range
+- returns_agg_range
+- microstructure_agg_min
+- ichimoku_agg_min
+- momentum_agg_min
+- sequence_patterns_agg_mean
+- multi_timeframe_agg_mean
+- trend_agg_max

@@ -1,0 +1,27 @@
+name: dtb_pp_extrema_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: extrema_smoothed
+  params:
+    order: 12
+features:
+- momentum__stoch_d_14
+- impulse__ema5_slope
+- trend__macd_hist
+- levels__cross_frac_l
+- smart_money__bos_low_dist_10
+- levels__dist_frac_l
+- smart_money__ob_bear_dist
+- ichimoku__tk_spread
+- trend__dmn_14
+- prediction_proxy__ppx_momentum_12
+- macd_extended__macd_zscore_50
+- volume__mfi_14
+- smart_money__ob_bear_age
+- impulse__mfi_5
+- sequence_patterns__trend_structure_5
+- sequence_patterns__ll_count_10
+- sequence_patterns__ll_count_20
+- momentum__rsi_7

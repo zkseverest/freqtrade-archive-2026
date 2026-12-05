@@ -1,0 +1,180 @@
+{
+  "max_open_trades": 17,
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "tradable_balance_ratio": 0.99,
+  "dry_run": true,
+  "dry_run_wallet": 17000,
+  "stoploss": -0.1,
+  "use_custom_stoploss": true,
+  "order_types": {
+    "entry": "limit",
+    "exit": "limit",
+    "emergency_exit": "market",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "order_time_in_force": {
+    "entry": "GTC",
+    "exit": "GTC"
+  },
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {
+      "enableRateLimit": true,
+      "options": {
+        "defaultType": "future"
+      }
+    },
+    "pair_whitelist": [
+      "BCH/USDT:USDT",
+      "AAVE/USDT:USDT",
+      "QTUM/USDT:USDT",
+      "LINK/USDT:USDT",
+      "SUSHI/USDT:USDT",
+      "XMR/USDT:USDT",
+      "ZEC/USDT:USDT",
+      "IOTA/USDT:USDT",
+      "BNB/USDT:USDT",
+      "SUI/USDT:USDT",
+      "SOL/USDT:USDT",
+      "AVAX/USDT:USDT",
+      "DOT/USDT:USDT",
+      "ETH/USDT:USDT",
+      "XRP/USDT:USDT",
+      "ATOM/USDT:USDT",
+      "DOGE/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "bot_name": "bot20_v18fi_Fi12_own",
+  "initial_state": "running",
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "api_server": {
+    "enabled": true,
+    "listen_ip_address": "0.0.0.0",
+    "listen_port": 8080,
+    "verbosity": "info",
+    "enable_openapi": false,
+    "jwt_secret_key": "<REDACTED>",
+    "ws_token": "<REDACTED>",
+    "CORS_origins": [],
+    "username": "ft",
+    "password": "<REDACTED>"
+  },
+  "freqai": {
+    "enabled": true,
+    "purge_old_models": 2,
+    "save_backtest_models": false,
+    "freqaimodel": "XGBoostRegressorMultiTarget",
+    "identifier": "v18fi20_inv_A3",
+    "ppr_sample_weight_multiplier": 1.0,
+    "trade_leverage": 10.0,
+    "train_period_days": 120,
+    "live_retrain_hours": 24,
+    "expiration_hours": 48,
+    "feature_groups": [
+      "baseline",
+      "levels",
+      "strategy_metrics",
+      "deriv"
+    ],
+    "use_sharpe_target": true,
+    "use_tp_target": false,
+    "use_ppr_gate": true,
+    "target_params": {
+      "N": 24
+    },
+    "min_sharpe": 0.6,
+    "feature_keep": [
+      "1d_atr_pct",
+      "sm_ret_kurt_168",
+      "sm_ret_skew_168",
+      "sm_vov_72",
+      "sm_win_rate_168",
+      "price_vs_ema200",
+      "dist_week_low",
+      "d_funding_mean_24",
+      "round_number_dist",
+      "pivot_high_dist_w",
+      "sm_gain_pain_72",
+      "pivot_low_dist_w",
+      "dist_week_high",
+      "d_funding_z_72",
+      "ema50_slope"
+    ],
+    "feature_parameters": {
+      "include_timeframes": [
+        "1h"
+      ],
+      "indicator_periods_candles": [
+        1
+      ],
+      "include_corr_pairlist": [],
+      "label_period_candles": 24,
+      "include_shifted_candles": 0,
+      "DI_threshold": 1.5,
+      "use_SVM_to_remove_outliers": false,
+      "weight_factor": 0.9,
+      "plot_feature_importances": 0,
+      "noise_standard_deviation": 0.01,
+      "principal_component_analysis": false,
+      "shuffle_after_split": false,
+      "buffer_train_data_candles": 0
+    },
+    "data_split_parameters": {
+      "test_size": 0.15,
+      "shuffle": false
+    },
+    "model_training_parameters": {
+      "n_estimators": 400,
+      "learning_rate": 0.02,
+      "max_depth": 3,
+      "min_child_weight": 100,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "reg_alpha": 0.5,
+      "reg_lambda": 2.0,
+      "tree_method": "hist",
+      "eval_metric": "rmse",
+      "verbosity": 1,
+      "n_jobs": 4,
+      "seed": 42
+    },
+    "activate_tensorboard": false,
+    "backtest_period_days": 3,
+    "inv_gate_mode": "invert_gate"
+  },
+  "db_url": "sqlite:////freqtrade/user_data/bt_investigation_bot20.sqlite",
+  "_meta": {
+    "journal": "user-data-ai/strategies/PPRFreqAI_1h_ATR_v17.md",
+    "model_id": "v18_fi15",
+    "feature_set": "Fi12 (own-only, без corr, 14 фич)",
+    "pairs": "11 робастных пар (XMR/AAVE/SUI/XRP/LINK/ETH/IOTA/DOT/QTUM/ATOM/BCH)",
+    "backtest": "+44.79% / PF 1.30 / DD 9.09% / Calmar 19.41 (16 мес, 11p)",
+    "frequi": "https://freq.kos2ai.ru/bot20/"
+  },
+  "timerange": "20250101-20260705",
+  "export": "trades"
+}

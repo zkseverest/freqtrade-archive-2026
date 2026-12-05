@@ -1,0 +1,29 @@
+name: pp_dot_ch_slf6
+pair: DOT/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 6
+    sl_mult: 2.5
+    mode: sl_first
+    tp_mult: 5.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_cross_context__adx_change_1
+- ma_geometry__approach_gap
+- ma_geometry__dist_acc
+- ma_cross_context__cusum_net_s
+- ma_cross_context__cusum_bars_since_s
+- ma_cross_context__range_w1
+- ma_cross_context__di_plus
+- ma_geometry__dist_lag5
+- ma_cross_context__atr_ratio_7_28
+- ma_cross_context__cusum_align_f_s
+- ma_cross_context__dist_high_w2
+- ma_cross_context__dist_low_m1
+- ma_geometry__prev_state_len
+- ma_geometry__dist

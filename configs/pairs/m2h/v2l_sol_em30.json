@@ -1,0 +1,81 @@
+{
+  "bot_name": "MACross-2H-v2l_sol_em30",
+  "max_open_trades": 1,
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "tradable_balance_ratio": 0.99,
+  "dry_run": true,
+  "dry_run_wallet": 1000,
+  "fiat_display_currency": "USD",
+  "timeframe": "2h",
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "fee": 0.0006,
+  "unfilledtimeout": {
+    "entry": 10,
+    "exit": 10,
+    "unit": "minutes"
+  },
+  "order_types": {
+    "entry": "market",
+    "exit": "market",
+    "emergency_exit": "market",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": {
+      "enabled": false,
+      "bids_to_ask_delta": 1
+    }
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {},
+    "ccxt_async_config": {},
+    "pair_whitelist": [
+      "SOL/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "dataformat_ohlcv": "feather",
+  "bot_loop_start_timeout": 60,
+  "initial_state": "stopped",
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "macross": {
+    "kind": "ema",
+    "short": 10,
+    "long": 50,
+    "sl_mult": 3.0,
+    "tp_mult": 6.0,
+    "max_bars": 96,
+    "vol_state": {
+      "enabled": true,
+      "log_entries": false
+    },
+    "regime": {
+      "enabled": true,
+      "gate_p": 0.3,
+      "file": "/freqtrade/user_data/configs/regime2h/SOL_2h_A_d30_Em_volrank.csv"
+    }
+  },
+  "startup_candle_count": 2400
+}

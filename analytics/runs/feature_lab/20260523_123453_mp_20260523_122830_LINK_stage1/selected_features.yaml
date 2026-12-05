@@ -1,0 +1,30 @@
+name: mp_20260523_122830_LINK_stage1
+pair: LINK/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volume__obv_change_50
+- time__dom_sin
+- multi_timeframe__1d_ema_dist_20
+- regime__ret_skew_50
+- volatility__realized_vol_60
+- regime__hurst_50
+- multi_timeframe__4h_rsi_14
+- momentum__cci_21
+- volume__obv_change_10
+- time__dow_sin
+- multi_timeframe__1d_vs_1h_atr_ratio
+- microstructure__cvd_change_20
+- microstructure__body_ratio
+- macd_extended__divergence_5
+- sequence_patterns__bullish_share_5
+- trend__macd_signal
+- trend__supertrend_dir
+- sequence_patterns__is_wr7

@@ -1,0 +1,28 @@
+карманы: разметка A_d30_pf · признаков 130 · плацебо 200 · отбор: покрытие 0.05–0.3, lift ≥ 1.3 (и >1 в каждом обучающем году); проверка: lift ≥ 1.2 и > плацебо p95
+2023: обучение [2021, 2022], правил отобрано 2606, прошли на 2023: 229 (ожидание по случайности ≈ 130); базовая доля провала 0.601
+2024: обучение [2021, 2022, 2023], правил отобрано 1101, прошли на 2024: 9 (ожидание по случайности ≈ 55); базовая доля провала 0.527
+2025: обучение [2021, 2022, 2023, 2024], правил отобрано 194, прошли на 2025: 12 (ожидание по случайности ≈ 10); базовая доля провала 0.140
+2026: обучение [2021, 2022, 2023, 2024, 2025], правил отобрано 119, прошли на 2026: 25 (ожидание по случайности ≈ 6); базовая доля провала 0.410
+правил всего 2903; прошли ≥2 IS-лет: 5; 3 из 3: 0
+топ по числу пройденных IS-лет и min lift:
+                                                                           rule  lift_2023  cov_2023  pass_2023  lift_2024  cov_2024  pass_2024  lift_2025  cov_2025  pass_2025  lift_2026  cov_2026  pass_2026  n_pass_is  n_cand_is  lift_is_min
+             ma_geometry__n_cross_50∈верх ∧ ma_cross_context__adx_change_1∈верх      1.311     0.036      False      1.691     0.060       True      2.139     0.083       True      1.703     0.075       True          2          3        1.311
+            ma_geometry_ext__ribbon_order∈сред ∧ ma_cross_context__range_w1∈низ      1.384     0.077       True      1.369     0.111       True      1.126     0.127      False        NaN       NaN      False          2          3        1.126
+ma_cross_context__cusum_flips_96∈сред ∧ ma_cross_context__range_m1_over_w1∈верх      1.404     0.111       True      1.507     0.103       True      0.799     0.110      False        NaN       NaN      False          2          3        0.799
+    ma_cross_context__cusum_rate_96∈низ ∧ ma_cross_context__cusum_flips_96∈сред      1.645     0.099       True      1.652     0.113       True      0.642     0.114      False        NaN       NaN      False          2          3        0.642
+                                   ma_geometry__dist_max_20∈сред ∧ vol_rank∈низ      1.585     0.125       True      1.561     0.077       True      0.282     0.052      False        NaN       NaN      False          2          3        0.282
+      ma_cross_context__bb_width_20∈низ ∧ ma_cross_context__cusum_flips_96∈верх        NaN       NaN      False        NaN       NaN      False      3.979     0.022       True      1.596     0.047      False          1          1        3.979
+               ma_geometry__n_cross_50∈верх ∧ ma_cross_context__dist_low_w1∈низ        NaN       NaN      False        NaN       NaN      False      2.957     0.070       True      1.959     0.079       True          1          1        2.957
+                                    ma_geometry__n_cross_50∈верх ∧ vol_rank∈низ        NaN       NaN      False        NaN       NaN      False      2.742     0.020       True      1.745     0.060       True          1          1        2.742
+          ma_geometry__slope_long_r2_20∈низ ∧ ma_cross_context__bb_width_20∈низ        NaN       NaN      False        NaN       NaN      False      2.354     0.055       True      1.029     0.073      False          1          1        2.354
+            ma_cross_context__adx_28∈низ ∧ ma_cross_context__cusum_rate_96∈верх      1.663     0.016      False        NaN       NaN      False      2.556     0.082       True      1.190     0.105      False          1          2        1.663
+           ma_cross_context__adx_28∈низ ∧ ma_cross_context__cusum_flips_96∈верх        NaN       NaN      False      1.630     0.079      False      4.374     0.045       True      1.614     0.127      False          1          2        1.630
+       ma_geometry__px_vs_long_pct∈верх ∧ ma_cross_context__gap_high_w1_m1∈верх      1.567     0.037       True        NaN       NaN      False        NaN       NaN      False        NaN       NaN      False          1          1        1.567
+           ma_geometry__slope_long_10∈верх ∧ ma_geometry_ext__ribbon_order∈сред      1.547     0.054       True        NaN       NaN      False        NaN       NaN      False        NaN       NaN      False          1          1        1.547
+          ma_geometry__n_cross_100∈сред ∧ ma_cross_context__cusum_flips_96∈верх        NaN       NaN      False      1.546     0.035      False      3.240     0.017       True        NaN       NaN      False          1          2        1.546
+         ma_geometry__slope_long_3∈верх ∧ ma_cross_context__gap_high_w1_m1∈верх      1.523     0.051       True        NaN       NaN      False        NaN       NaN      False        NaN       NaN      False          1          1        1.523
+pocket_1.csv ← ma_geometry__n_cross_50∈верх ∧ ma_cross_context__adx_change_1∈верх
+pocket_2.csv ← ma_geometry_ext__ribbon_order∈сред ∧ ma_cross_context__range_w1∈низ
+pocket_3.csv ← ma_cross_context__cusum_flips_96∈сред ∧ ma_cross_context__range_m1_over_w1∈верх
+pocket_4.csv ← ma_cross_context__cusum_rate_96∈низ ∧ ma_cross_context__cusum_flips_96∈сред
+pocket_5.csv ← ma_geometry__dist_max_20∈сред ∧ vol_rank∈низ

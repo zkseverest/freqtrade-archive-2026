@@ -1,0 +1,30 @@
+name: t2_dash_r96
+pair: DASH/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 96
+    sl_mult: 3.0
+    tp_mult: 4.0
+    cost_frac: 0.0012
+    mode: r
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__di_ratio
+- ma_geometry__upper_wick
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__vol_rank_200
+- ma_cross_context__dist_high_w1
+- ma_cross_context__squeeze_age
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__cusum_fill_pos_f
+- ma_cross_context__range_w1
+- ma_geometry__lower_wick
+- ma_cross_context__parkinson_20
+- ma_geometry__dist_max_20
+- ma_geometry_ext__mid_vs_long

@@ -1,0 +1,29 @@
+name: pp_iota_ch_slf36
+pair: IOTA/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 36
+    sl_mult: 3.0
+    mode: sl_first
+    tp_mult: 4.0
+    short: 20
+    long: 100
+    kind: wma
+features:
+- ma_cross_context__vol_rank_200
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__di_plus
+- ma_cross_context__cusum_net_f
+- ma_geometry__dist_lag1
+- ma_cross_context__rvol_ratio_10_50
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__dist_low_w1
+- ma_geometry__bar_range
+- ma_geometry__body_to_range
+- ma_geometry__n_cross_50
+- ma_geometry__dist_z_50
+- ma_cross_context__adx_change_1
+- ma_geometry_ext__ribbon_order

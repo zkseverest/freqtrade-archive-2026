@@ -1,0 +1,26 @@
+name: extrema_btc_1h
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: extrema_smoothed
+  params:
+    order: 16
+    time_stop_h: 36
+features:
+- trend__dmn_14
+- momentum__roc_20
+- volume__mfi_14
+- swing_position__dist_to_high_24
+- time__hour_sin
+- momentum__roc_10
+- swing_position__swing_pos_8
+- volume__eom_14
+- volume__mfi_28
+- returns__cum_ret_50
+- swing_position__dist_to_low_12
+- swing_position__dist_to_high_8
+- swing_position__dist_to_low_24
+- trend__supertrend_dir
+- volume__cmf_50
+- volume__vol_zscore_50

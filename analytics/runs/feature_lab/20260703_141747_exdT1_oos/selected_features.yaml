@@ -1,0 +1,24 @@
+name: exdT1_oos
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20260101-20260623
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- time__hours_to_friday_8utc
+- volatility__realized_vol_30
+- volatility__vol_percentile_200
+- multi_timeframe__1d_vs_1h_atr_ratio
+- swing_position__dist_to_high_120
+- time__dow_sin
+- time__is_sunday
+- levels__dist_pwh
+- momentum__cci_14
+- multi_timeframe__4h_adx
+- multi_timeframe__4h_rsi_14
+- multi_timeframe__4h_price_vs_ema200
+- time__dom_sin
+- levels__dist_pmh

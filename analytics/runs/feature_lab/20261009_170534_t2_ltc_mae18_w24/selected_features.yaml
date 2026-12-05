@@ -1,0 +1,29 @@
+name: t2_ltc_mae18_w24
+pair: LTC/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 18
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__vol_x_adx
+- ma_cross_context__bb_width_20
+- ma_geometry__upper_wick
+- ma_geometry__efficiency_20
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__dist_low_w2
+- ma_cross_context__adx_14
+- ma_cross_context__di_minus
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__squeeze_age
+- ma_geometry_ext__ribbon_width
+- ma_geometry_ext__ma_long_env_pos
+- ma_cross_context__cusum_rate_96

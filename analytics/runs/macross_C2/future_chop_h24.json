@@ -1,0 +1,46 @@
+[
+  {
+    "target": "future_chop",
+    "params": {
+      "horizon": 24
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "NOISE",
+    "IC": 0.0085,
+    "IC_partial_vol": -0.0471,
+    "floor_p95": 0.1612,
+    "trivial_max": 0.2931,
+    "trivial_by": {
+      "reference": 0.0829,
+      "past_ret_H": 0.0829,
+      "vol_percentile_200": 0.2717,
+      "atr_pct": 0.2931,
+      "dist_atr": 0.118
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": -0.0396,
+        "floor": 0.0818,
+        "ratio": -0.48
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.3562,
+        "floor": 0.2205,
+        "ratio": 1.62
+      },
+      "2025": {
+        "n": 58,
+        "IC": -0.0959,
+        "floor": 0.2016,
+        "ratio": -0.48
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 129
+  }
+]

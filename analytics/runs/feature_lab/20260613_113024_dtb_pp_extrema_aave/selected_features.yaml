@@ -1,0 +1,29 @@
+name: dtb_pp_extrema_aave
+pair: AAVE/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: extrema_smoothed
+  params:
+    order: 12
+features:
+- trend__macd_hist
+- prediction_proxy__ppx_momentum_24
+- macd_extended__hist_velocity
+- returns__zscore_20
+- levels__dist_frac_l
+- sequence_patterns__ll_count_10
+- volume__eom_14
+- sequence_patterns__dir_signature_8
+- multi_timeframe__4h_rsi_14
+- impulse__mfi_5
+- swing_position__dist_to_low_16
+- trend__dmn_14
+- prediction_proxy__ppx_consensus_12
+- sequence_patterns__bullish_share_8
+- swing_position__dist_to_low_48
+- sequence_patterns__same_dir_count_5
+- sequence_patterns__hh_count_10
+- volume__mfi_14
+- swing_position__dist_to_low_12
+- impulse__ema5_slope

@@ -1,0 +1,47 @@
+[
+  {
+    "target": "time_to_tp",
+    "params": {
+      "horizon": 24,
+      "TP_K": 3.0
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "ANCHOR",
+    "IC": 0.1275,
+    "IC_partial_vol": 0.1302,
+    "floor_p95": 0.1066,
+    "trivial_max": 0.2211,
+    "trivial_by": {
+      "reference": 0.2211,
+      "past_ret_H": 0.061,
+      "vol_percentile_200": 0.19,
+      "atr_pct": 0.2015,
+      "dist_atr": 0.1643
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": -0.1201,
+        "floor": 0.1671,
+        "ratio": -0.72
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.1745,
+        "floor": 0.1829,
+        "ratio": 0.95
+      },
+      "2025": {
+        "n": 58,
+        "IC": 0.2877,
+        "floor": 0.1238,
+        "ratio": 2.32
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 129
+  }
+]

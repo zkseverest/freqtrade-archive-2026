@@ -1,0 +1,29 @@
+name: t2_doge_slf24
+pair: DOGE/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 24
+    sl_mult: 2.0
+    mode: sl_first
+    tp_mult: 8.0
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_geometry__upper_wick
+- ma_cross_context__parkinson_20
+- ma_geometry_ext__bars_to_cross_est
+- ma_geometry__efficiency_20
+- ma_cross_context__dist_low_w2
+- ma_cross_context__bb_width_20
+- ma_cross_context__adx_14
+- ma_cross_context__vol_x_adx
+- ma_cross_context__cusum_fill_neg_f
+- ma_geometry_ext__slope_rank_short_100
+- ma_cross_context__dist_high_w2
+- ma_geometry_ext__px_above_short_frac_20
+- ma_cross_context__vol_rank_200
+- ma_cross_context__adx_fast_slow

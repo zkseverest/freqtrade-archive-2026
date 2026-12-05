@@ -1,0 +1,30 @@
+name: pp_near_ch_tp36
+pair: NEAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 2.0
+    tp_mult: 5.0
+    cost_frac: 0.0012
+    mode: tp_first
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_geometry__prev_state_len
+- ma_geometry_ext__curv_long_10
+- ma_geometry__dist_max_20
+- ma_geometry__dist_min_20
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__dist_low_w2
+- ma_geometry__body_to_range
+- ma_cross_context__bars_since_low_w1
+- ma_cross_context__cusum_rate_96
+- ma_geometry__bar_range
+- ma_geometry__dist_pct
+- ma_cross_context__dist_low_w1
+- ma_cross_context__dist_high_w1
+- ma_geometry_ext__mid_vs_long

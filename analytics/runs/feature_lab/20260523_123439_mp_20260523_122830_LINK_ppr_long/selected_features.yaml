@@ -1,0 +1,37 @@
+name: mp_20260523_122830_LINK_ppr_long
+pair: LINK/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volume__vol_ratio_20
+- regime__ret_kurt_50
+- ichimoku__tk_spread
+- microstructure__body_ratio
+- volume__vol_zscore_50
+- trend__macd
+- swing_position__dist_to_high_120
+- swing_position__dist_to_low_16
+- swing_position__dist_to_high_240
+- regime__vol_regime
+- regime__hurst_50
+- sequence_patterns__is_wr4
+- momentum__willr_14
+- swing_position__dist_to_high_16
+- time__month_cos
+- macd_extended__macd_zscore_50
+- sequence_patterns__inside_bar_density_20
+- time__dow_cos
+- time__is_weekend
+- microstructure__true_range_rel
+- microstructure__gap_filled
+- macd_extended__divergence_10
+- sequence_patterns__is_nr4
+- sequence_patterns__hl_count_10
+- time__hour_cos

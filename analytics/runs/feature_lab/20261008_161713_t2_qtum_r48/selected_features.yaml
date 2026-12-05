@@ -1,0 +1,30 @@
+name: t2_qtum_r48
+pair: QTUM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 48
+    sl_mult: 1.5
+    tp_mult: 3.0
+    cost_frac: 0.0012
+    mode: r
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_cross_context__adx_28
+- ma_geometry__upper_wick
+- ma_cross_context__bb_width_rank_200
+- ma_geometry__dist_z_50
+- ma_geometry_ext__dist_reg_slope_10
+- ma_cross_context__atr_change_10
+- ma_geometry__dist_std_20
+- ma_cross_context__dist_high_m1
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__range_w1
+- ma_cross_context__cusum_fill_pos_s
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__dist_low_w1
+- ma_geometry__n_cross_100

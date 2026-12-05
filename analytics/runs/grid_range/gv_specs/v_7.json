@@ -1,0 +1,88 @@
+{
+ "series": {
+  "F1а": {
+   "tf": "1h",
+   "nodes": "h_4s1",
+   "node": 0,
+   "ref": "h_6m1:0"
+  },
+  "К1": {
+   "tf": "2h",
+   "nodes": "h_1_2",
+   "node": 0,
+   "ref": "p_0c2:0"
+  },
+  "F4в": {
+   "tf": "4h",
+   "nodes": "h_4s4",
+   "node": 1,
+   "ref": "h_6m4:1"
+  }
+ },
+ "chains": [
+  {
+   "name": "K0·G2·N—·L3·wl",
+   "series": [
+    "F1а",
+    "К1",
+    "F4в"
+   ],
+   "join": "G2",
+   "limit": 0,
+   "prio": "wl",
+   "lev": "3",
+   "liq": "path",
+   "export": 1
+  },
+  {
+   "name": "K0·G2·N—·Ltf·wl",
+   "series": [
+    "F1а",
+    "К1",
+    "F4в"
+   ],
+   "join": "G2",
+   "limit": 0,
+   "prio": "wl",
+   "lev": {
+    "F1а": "atr10",
+    "К1": "atr10",
+    "F4в": "3"
+   },
+   "liq": "path",
+   "export": 1
+  },
+  {
+   "name": "K0·G2·N10·L3·wl",
+   "series": [
+    "F1а",
+    "К1",
+    "F4в"
+   ],
+   "join": "G2",
+   "limit": 10,
+   "prio": "wl",
+   "lev": "3",
+   "liq": "path",
+   "export": 1
+  },
+  {
+   "name": "K0·G2·N10·Ltf·wl",
+   "series": [
+    "F1а",
+    "К1",
+    "F4в"
+   ],
+   "join": "G2",
+   "limit": 10,
+   "prio": "wl",
+   "lev": {
+    "F1а": "atr10",
+    "К1": "atr10",
+    "F4в": "3"
+   },
+   "liq": "path",
+   "export": 1
+  }
+ ]
+}

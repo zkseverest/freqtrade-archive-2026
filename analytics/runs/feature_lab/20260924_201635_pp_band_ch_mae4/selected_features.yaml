@@ -1,0 +1,29 @@
+name: pp_band_ch_mae4
+pair: BAND/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 4
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_geometry__body_to_range
+- ma_cross_context__dist_low_m1
+- ma_cross_context__vol_x_adx
+- ma_geometry__dist_acc
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__bb_width_20
+- ma_geometry__bar_range
+- ma_cross_context__rvol_ratio_10_50
+- ma_geometry__slope_short_r2_10
+- ma_geometry__dist_std_20
+- ma_geometry__dist_lag5
+- ma_geometry__slope_long_r2_20
+- ma_geometry__slope_short_streak
+- ma_geometry__slope_short_10

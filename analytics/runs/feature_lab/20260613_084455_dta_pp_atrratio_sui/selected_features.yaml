@@ -1,0 +1,27 @@
+name: dta_pp_atrratio_sui
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- volatility__gk_vol_10
+- time__hours_to_friday_8utc
+- levels__dist_round_c
+- volatility__atr_ratio_200
+- returns__ret_lag_13
+- levels__dist_roll120h
+- multi_timeframe__1d_vs_1h_atr_ratio
+- regime__vol_regime
+- volatility__realized_vol_30
+- multi_timeframe__4h_atr_pct
+- sequence_patterns__range_expansion_10_50
+- swing_position__dist_to_high_240
+- smart_money__fvg_bear_resist_dist
+- time__is_sunday
+- strategy_metrics__ret_kurt_24
+- trend__macd_hist
+- strategy_metrics__vov_24

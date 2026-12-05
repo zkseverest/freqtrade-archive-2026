@@ -1,0 +1,10 @@
+{"series": {"№1w4": {"tf": "2h", "nodes": "d_2b", "node": 8, "years": "2022-2026"},
+            "№1w5": {"tf": "2h", "nodes": "d_2b", "node": 9, "years": "2022-2026"},
+            "К1w4": {"tf": "2h", "nodes": "d_2b", "node": 2, "years": "2022-2026"}},
+ "chains": [{"name": "№ 1 + ширина ≥ 4 · от ATR ≤ 10 · лимит 4", "series": ["№1w4"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank", "draws_a4": 200},
+            {"name": "№ 1 + ширина ≥ 4 · от ATR ≤ 10 · лимит 6", "series": ["№1w4"], "lev": "atr10", "liq": "path", "limit": 6, "prio": "rank", "draws_a4": 200},
+            {"name": "№ 1 + ширина ≥ 4 · от ATR ≤ 10 · без лимита", "series": ["№1w4"], "lev": "atr10", "liq": "path", "limit": 0, "prio": "rank", "draws_a4": 200},
+            {"name": "№ 1 + ширина ≥ 4 · фикс 5 · лимит 6", "series": ["№1w4"], "lev": "5", "liq": "path", "limit": 6, "prio": "rank"},
+            {"name": "№ 1 + ширина ≥ 5 · от ATR ≤ 10 · лимит 4", "series": ["№1w5"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank", "draws_a4": 200},
+            {"name": "К1 + ширина ≥ 4 · от ATR ≤ 10 · лимит 6", "series": ["К1w4"], "lev": "atr10", "liq": "path", "limit": 6, "prio": "rank", "draws_a4": 200},
+            {"name": "К1 + ширина ≥ 4 · от ATR ≤ 10 · лимит 8", "series": ["К1w4"], "lev": "atr10", "liq": "path", "limit": 8, "prio": "rank", "draws_a4": 200}]}

@@ -1,0 +1,25 @@
+name: orderflow_eth_1h
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20240701-20260501
+target:
+  module: atr_ratio
+  params:
+    horizon: 12
+    atr_period: 14
+features:
+- orderflow__cvd_spot_48
+- orderflow__ntr_z_spot_50
+- orderflow__ntr_z_spot_100
+- orderflow__vol_z_spot_50
+- orderflow__divergence_spot_24
+- orderflow__disp_z_spot
+- orderflow__cvd_spot_24
+- orderflow__effort_result
+- orderflow__vol_z_spot_100
+- orderflow__avgtr_z
+- orderflow__xm_cvd24_diff
+- orderflow__cvd_6
+- orderflow__delta_persist_spot_24
+- orderflow__delta_persist_spot_6
+- orderflow__cvd_spot_6

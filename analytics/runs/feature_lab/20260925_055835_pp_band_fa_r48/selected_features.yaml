@@ -1,0 +1,30 @@
+name: pp_band_fa_r48
+pair: BAND/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 48
+    sl_mult: 1.5
+    tp_mult: 4.0
+    cost_frac: 0.0012
+    mode: r
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_cross_context__bb_width_20
+- ma_cross_context__parkinson_20
+- ma_geometry__bar_range
+- ma_geometry__slope_short_10
+- ma_cross_context__pos_in_w2
+- ma_cross_context__natr_14
+- ma_geometry__bar_above_long
+- ma_geometry__dist_max_20
+- ma_geometry_ext__atr_vs_dist
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__atr_ratio_7_28
+- ma_geometry__approach_gap
+- ma_cross_context__gap_high_w1_m1
+- ma_cross_context__vol_rank_200

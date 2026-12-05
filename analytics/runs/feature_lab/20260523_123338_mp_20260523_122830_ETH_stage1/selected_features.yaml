@@ -1,0 +1,31 @@
+name: mp_20260523_122830_ETH_stage1
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volume__obv
+- volatility__realized_vol_60
+- regime__ret_kurt_50
+- multi_timeframe__1d_atr_pct
+- volatility__realized_vol_10
+- regime__ret_skew_50
+- sequence_patterns__outside_bar_density_20
+- multi_timeframe__4h_adx
+- swing_position__swing_pos_240
+- sequence_patterns__range_expansion_5_20
+- volatility__bb_width_50
+- trend__adx_28
+- swing_position__dist_to_low_48
+- time__hours_to_friday_8utc
+- multi_timeframe__1d_trend
+- swing_position__swing_pos_120
+- regime__trend_strength_50
+- microstructure__lower_wick_ratio
+- sequence_patterns__is_wr7

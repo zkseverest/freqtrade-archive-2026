@@ -1,0 +1,29 @@
+name: t3_1inch_mae36_w24
+pair: 1INCH/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 36
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__cusum_flips_96
+- ma_cross_context__cusum_dir_agree
+- ma_geometry__upper_wick
+- ma_geometry__bar_range
+- ma_geometry__body_to_range
+- ma_cross_context__expansion_age
+- ma_geometry__approach_gap
+- ma_cross_context__adx_slope_5
+- ma_geometry__dist_pct
+- ma_cross_context__dist_low_w1
+- ma_cross_context__cusum_bars_since_s
+- ma_cross_context__di_agree_dir

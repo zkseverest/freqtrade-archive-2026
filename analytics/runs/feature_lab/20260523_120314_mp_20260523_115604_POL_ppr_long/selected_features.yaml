@@ -1,0 +1,31 @@
+name: mp_20260523_115604_POL_ppr_long
+pair: POL/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- trend_agg_range
+- volume_agg_min
+- trend_agg_min
+- macd_extended_pca_pc2
+- ichimoku_agg_max
+- macd_extended_agg_range
+- multi_timeframe_agg_range
+- sequence_patterns_pca_pc1
+- swing_position_agg_mean
+- microstructure_pca_pc1
+- volume_pca_pc1
+- volatility_agg_min
+- momentum_agg_range
+- ichimoku_agg_range
+- regime_agg_mean
+- returns_agg_max
+- volume_pca_pc2
+- multi_timeframe_agg_min
+- swing_position_pca_pc2

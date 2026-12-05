@@ -1,0 +1,29 @@
+name: t2_enj_mfe12
+pair: ENJ/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mfe
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_cross_context__pos_in_w2
+- ma_cross_context__adx_28
+- ma_geometry_ext__ribbon_width
+- ma_geometry__close_pos_in_bar
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__cusum_rate_96
+- ma_geometry__body
+- ma_geometry__lower_wick
+- ma_cross_context__cusum_bars_since_f
+- ma_geometry__slope_long_3
+- ma_geometry__body_to_range
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__cusum_fill_neg_f
+- ma_geometry__dist_max_20

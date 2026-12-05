@@ -1,0 +1,29 @@
+name: t3_atom_mae36_w24
+pair: ATOM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 36
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 40
+    kind: sma
+features:
+- ma_cross_context__adx_slope_5
+- ma_geometry__lower_wick
+- ma_cross_context__bb_width_20
+- ma_geometry__dist_pct_rank_200
+- ma_cross_context__vol_rank_200
+- ma_geometry__dist_std_20
+- ma_cross_context__pos_in_w2
+- ma_geometry__dist
+- ma_cross_context__cusum_dir_agree
+- ma_cross_context__cusum_fill_pos_f
+- ma_cross_context__rvol_ratio_10_50
+- ma_cross_context__vol_x_adx
+- ma_geometry__dist_acc
+- ma_geometry_ext__ribbon_width

@@ -1,0 +1,30 @@
+name: pp_dot_ch_tp36_w24
+pair: DOT/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 2.5
+    tp_mult: 5.0
+    cost_frac: 0.0012
+    mode: tp_first
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_geometry__dist_std_20
+- ma_cross_context__adx_slope_5
+- ma_geometry__efficiency_20
+- ma_cross_context__dist_low_w2
+- ma_cross_context__atr_ratio_7_28
+- ma_cross_context__parkinson_20
+- ma_geometry__slope_short_r2_10
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__cusum_fill_pos_s
+- ma_geometry_ext__bars_to_cross_est
+- ma_geometry__dist_min_20
+- ma_geometry__dist_acc
+- ma_geometry__dist
+- ma_geometry__slope_short_streak

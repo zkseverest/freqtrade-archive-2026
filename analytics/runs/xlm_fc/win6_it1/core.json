@@ -1,0 +1,43 @@
+{
+ "pair": "XLM",
+ "cross": [
+  "ema",
+  5,
+  20
+ ],
+ "label": {
+  "sl": 1.5,
+  "tp": 3.0,
+  "h": 24
+ },
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "n_events": 376,
+ "pos_share": 0.4149,
+ "passed_strict": [
+  "ma_cross_context__cusum_fill_neg_s"
+ ],
+ "passed_any": [
+  "ma_geometry__close_pos_in_bar",
+  "ma_geometry__slope_long_r2_20",
+  "ma_cross_context__cusum_fill_neg_s",
+  "ma_cross_context__di_diff"
+ ],
+ "core": [
+  "ma_geometry__close_pos_in_bar",
+  "ma_geometry__slope_long_r2_20",
+  "ma_cross_context__cusum_fill_neg_s",
+  "ma_cross_context__di_diff"
+ ],
+ "corr_dropped": [],
+ "vif_dropped": [],
+ "engine_cols": [
+  "%-ma_geometry__close_pos_in_bar",
+  "%-ma_geometry__slope_long_r2_20",
+  "%-ma_cross_context__cusum_fill_neg_s",
+  "%-ma_cross_context__di_diff"
+ ]
+}

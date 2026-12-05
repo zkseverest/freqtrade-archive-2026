@@ -1,0 +1,29 @@
+name: t3_xmr_mae12_w24
+pair: XMR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_cross_context__bb_width_20
+- ma_cross_context__atr_change_10
+- ma_cross_context__vol_rank_200
+- ma_geometry__dist_pct_rank_200
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__cusum_flips_96
+- ma_cross_context__bb_width_rank_200
+- ma_geometry__slope_long_20
+- ma_geometry__slope_long_r2_20
+- ma_geometry__upper_wick
+- ma_cross_context__dist_low_w2
+- ma_cross_context__pos_in_m1
+- ma_geometry_ext__ribbon_width
+- ma_geometry__bar_range

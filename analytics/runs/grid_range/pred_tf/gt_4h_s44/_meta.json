@@ -1,0 +1,106 @@
+{
+ "id": "gt_4h_s44",
+ "tf": "4h",
+ "heads": [
+  "mae_10",
+  "maes_10",
+  "rg_k6t",
+  "rg_gwt"
+ ],
+ "set": "P",
+ "set_for": {},
+ "cadence": 30,
+ "train_days": 365,
+ "wmult": 1.0,
+ "sub": 1.0,
+ "mask_base": "any",
+ "masks": {
+  "mae_10": "m_any_l",
+  "maes_10": "m_any_s",
+  "rg_k6t": "m_k6t",
+  "rg_gwt": "m_gwt"
+ },
+ "seed": 44,
+ "threads": 3,
+ "start": "2021-07-01",
+ "end": "2026-10-01",
+ "pairs": 10,
+ "windows": 64,
+ "windows_total": 64,
+ "sec_per_window": 1.808428380638361,
+ "secs_total": 116.50756645202637,
+ "features": 42,
+ "head_feats": {
+  "mae_10": [
+   "time__hours_to_friday_8utc",
+   "grid_geometry__vol_rank_365",
+   "time__dom_sin",
+   "changepoint__cusum_h12_bars_since",
+   "grid_geometry__bbw_rank",
+   "regime_ext__donch_pos_50",
+   "time__dow_cos",
+   "momentum__roc_10",
+   "volatility__bb_width_50",
+   "time__is_friday",
+   "volatility__atr_ratio_50",
+   "regime_ext__past_range_atr_72",
+   "microstructure__vwap_dist_24",
+   "mr_geometry__htf_age",
+   "grid_geometry__dlev_dist_atr"
+  ],
+  "maes_10": [
+   "mr_geometry__htf_slope",
+   "regime_ext__vol_of_vol_50",
+   "grid_geometry__va_pos",
+   "volatility__realized_vol_60",
+   "regime_ext__donch_pos_50",
+   "time__hours_to_friday_8utc",
+   "momentum__willr_28",
+   "grid_geometry__g_pos",
+   "volatility__realized_vol_10",
+   "trend__ema_dist_50",
+   "grid_geometry__dist_poc_atr",
+   "regime_ext__vr_8_120",
+   "grid_geometry__vhf28",
+   "grid_geometry__cs_up_age"
+  ],
+  "rg_k6t": [],
+  "rg_gwt": [
+   "volatility__gk_vol_10",
+   "grid_geometry__g_w_atr",
+   "trend__ema_dist_20",
+   "trend__ema_dist_200",
+   "microstructure__true_range_rel",
+   "regime_ext__vr_2_120",
+   "changepoint__cusum_gap_fast_slow",
+   "regime_ext__vr_4_120",
+   "grid_geometry__reentry_lo_age",
+   "regime_ext__er_50",
+   "momentum__roc_20",
+   "time__dow_sin",
+   "changepoint__cusum_h12_net",
+   "grid_geometry__vol_ratio20",
+   "changepoint__cusum_h3_ratio"
+  ]
+ },
+ "rows_med": {
+  "mae_10": 21800.0,
+  "maes_10": 21800.0
+ },
+ "windows_trained": {
+  "mae_10": 64,
+  "maes_10": 64,
+  "rg_k6t": 0,
+  "rg_gwt": 0
+ },
+ "purge_gap_bars": {
+  "mae_10": {
+   "min": 11.0,
+   "label_horizon_bars": 10.0
+  },
+  "maes_10": {
+   "min": 11.0,
+   "label_horizon_bars": 10.0
+  }
+ }
+}

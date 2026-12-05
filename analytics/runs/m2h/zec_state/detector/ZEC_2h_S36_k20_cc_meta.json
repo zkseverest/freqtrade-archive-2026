@@ -1,0 +1,82 @@
+{
+ "stem": "ZEC_2h_S36_k20_cc",
+ "thresholds": {
+  "0.15": 0.5888517141342163,
+  "0.25": 0.5375553220510483,
+  "0.35": 0.490474297106266
+ },
+ "files": [
+  "ZEC_2h_S36_k20_cc_thr589.csv",
+  "ZEC_2h_S36_k20_cc_thr589_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr589_placebo1.csv",
+  "ZEC_2h_S36_k20_cc_thr589_placebo1_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr589_placebo2.csv",
+  "ZEC_2h_S36_k20_cc_thr589_placebo2_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr589_placebo3.csv",
+  "ZEC_2h_S36_k20_cc_thr589_placebo3_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr538.csv",
+  "ZEC_2h_S36_k20_cc_thr538_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr538_placebo1.csv",
+  "ZEC_2h_S36_k20_cc_thr538_placebo1_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr538_placebo2.csv",
+  "ZEC_2h_S36_k20_cc_thr538_placebo2_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr538_placebo3.csv",
+  "ZEC_2h_S36_k20_cc_thr538_placebo3_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr490.csv",
+  "ZEC_2h_S36_k20_cc_thr490_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr490_placebo1.csv",
+  "ZEC_2h_S36_k20_cc_thr490_placebo1_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr490_placebo2.csv",
+  "ZEC_2h_S36_k20_cc_thr490_placebo2_emv.csv",
+  "ZEC_2h_S36_k20_cc_thr490_placebo3.csv",
+  "ZEC_2h_S36_k20_cc_thr490_placebo3_emv.csv"
+ ],
+ "features": [
+  "tsmom_slow__dist_52w_low",
+  "regime_ext__er_50",
+  "volatility__realized_vol_60",
+  "ma_cross_context__di_ratio",
+  "changepoint__cusum_h3_flips",
+  "swing_position__swing_pos_120",
+  "regime_ext__vol_rank_365d",
+  "regime_ext__vr_2_120",
+  "regime_ext__run_mean_36",
+  "ma_cross_context__squeeze_age",
+  "trend__adx_28",
+  "regime__ret_skew_50",
+  "regime_ext__vol_of_vol_50",
+  "volume__cmf_20",
+  "swing_position__swing_pos_240",
+  "ma_cross_context__cusum_bars_since_s",
+  "ma_geometry__dist_min_20",
+  "changepoint__cusum_obv_last_sign",
+  "ma_geometry__max_div_since_cross",
+  "sequence_patterns__bullish_share_3"
+ ],
+ "train_on": "cross",
+ "calib": "cross",
+ "horizon": 36,
+ "cross_share": {
+  "0.15": {
+   "2022": 0.025925925925925925,
+   "2023": 0.1482758620689655,
+   "2024": 0.2890625,
+   "2025": 0.14634146341463414,
+   "2026": 0.03205128205128205
+  },
+  "0.25": {
+   "2022": 0.08148148148148149,
+   "2023": 0.2620689655172414,
+   "2024": 0.44140625,
+   "2025": 0.22357723577235772,
+   "2026": 0.08333333333333333
+  },
+  "0.35": {
+   "2022": 0.14444444444444443,
+   "2023": 0.3758620689655172,
+   "2024": 0.5546875,
+   "2025": 0.3333333333333333,
+   "2026": 0.1858974358974359
+  }
+ }
+}

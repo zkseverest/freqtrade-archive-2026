@@ -1,0 +1,26 @@
+name: pp_hbar_fa_rp24
+pair: HBAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_path
+  params:
+    horizon: 24
+    mode: regime_persist
+    short: 5
+    long: 20
+    kind: wma
+features:
+- ma_geometry__efficiency_20
+- ma_cross_context__bb_pos_20
+- ma_geometry__dist_z_50
+- ma_cross_context__atr_ratio_7_28
+- ma_cross_context__dist_high_w2
+- ma_geometry__dist_lag1
+- ma_geometry__n_cross_100
+- ma_cross_context__bars_since_high_w1
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__cusum_fill_pos_f
+- ma_cross_context__cusum_last_sign_f
+- ma_geometry_ext__px_above_short_frac_20
+- ma_cross_context__di_ratio

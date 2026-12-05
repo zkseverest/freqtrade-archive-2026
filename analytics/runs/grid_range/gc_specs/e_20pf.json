@@ -1,0 +1,27 @@
+{
+ "_comment": "Grid 1h ч.7 цикл 2, e·20 (бриф §2.6 п. 3): слои капитала правила g_pos (без ML) — F1а-фин: фикс 3 / фикс 5 без лимита (= bot52) / фикс 5 · лимит 12; GW8-фин: фикс 5 / от ATR ≤ 10 · лимит 8 (часть 5); опора и центр 0.5 / 0.5, F1а — сосед 0.3 / 0.3. ge_pf.py, ликвидации path, приоритет rank.",
+ "series": {
+  "F1аФ": {"tf": "1h", "nodes": "e_20a", "node": 0, "ref": "e_20a:0", "years": "2022-2026"},
+  "F1аg50": {"tf": "1h", "nodes": "e_20a", "node": 10, "ref": "e_20a:10", "years": "2022-2026"},
+  "F1аg30": {"tf": "1h", "nodes": "e_20a", "node": 5, "ref": "e_20a:5", "years": "2022-2026"},
+  "GW8Ф": {"tf": "1h", "nodes": "e_20b", "node": 0, "ref": "e_20b:0", "years": "2022-2026"},
+  "GW8g50": {"tf": "1h", "nodes": "e_20b", "node": 10, "ref": "e_20b:10", "years": "2022-2026"}
+ },
+ "chains": [
+  {"name": "F1аФ·3", "series": ["F1аФ"], "lev": "3", "liq": "path"},
+  {"name": "F1аФ·5", "series": ["F1аФ"], "lev": "5", "liq": "path"},
+  {"name": "F1аФ·L12·5", "series": ["F1аФ"], "lev": "5", "limit": 12, "prio": "rank", "liq": "path"},
+  {"name": "F1аg50·3", "series": ["F1аg50"], "lev": "3", "liq": "path"},
+  {"name": "F1аg50·5", "series": ["F1аg50"], "lev": "5", "liq": "path"},
+  {"name": "F1аg50·L12·5", "series": ["F1аg50"], "lev": "5", "limit": 12, "prio": "rank", "liq": "path"},
+  {"name": "F1аg30·3", "series": ["F1аg30"], "lev": "3", "liq": "path"},
+  {"name": "F1аg30·5", "series": ["F1аg30"], "lev": "5", "liq": "path"},
+  {"name": "F1аg30·L12·5", "series": ["F1аg30"], "lev": "5", "limit": 12, "prio": "rank", "liq": "path"},
+  {"name": "GW8Ф·3", "series": ["GW8Ф"], "lev": "3", "liq": "path"},
+  {"name": "GW8Ф·5", "series": ["GW8Ф"], "lev": "5", "liq": "path"},
+  {"name": "GW8Ф·L8·atr10", "series": ["GW8Ф"], "lev": "atr10", "limit": 8, "prio": "rank", "liq": "path"},
+  {"name": "GW8g50·3", "series": ["GW8g50"], "lev": "3", "liq": "path"},
+  {"name": "GW8g50·5", "series": ["GW8g50"], "lev": "5", "liq": "path"},
+  {"name": "GW8g50·L8·atr10", "series": ["GW8g50"], "lev": "atr10", "limit": 8, "prio": "rank", "liq": "path"}
+ ]
+}

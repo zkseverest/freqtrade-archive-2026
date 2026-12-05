@@ -1,0 +1,45 @@
+{
+ "pair": "BCH",
+ "horizon": 36,
+ "target": "er",
+ "features": [
+  "volatility__atr_28",
+  "levels__dist_round_c",
+  "changepoint__cusum_h12_bars_since",
+  "regime_ext__ncross_120",
+  "trend__ema_dist_200",
+  "tsmom_slow__ma200d_dist",
+  "swing_position__swing_pos_240",
+  "ichimoku__price_to_cloud_top"
+ ],
+ "yearly": [
+  {
+   "year": 2023,
+   "n_train": 6552,
+   "n_test": 4380,
+   "score": 0.04302370424482261,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2024,
+   "n_train": 10932,
+   "n_test": 4392,
+   "score": 0.16158273280197727,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2025,
+   "n_train": 15324,
+   "n_test": 4380,
+   "score": 0.035316536172191194,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2026,
+   "n_train": 19704,
+   "n_test": 2870,
+   "score": -0.005071436913559545,
+   "share_flag_p50": 0.5
+  }
+ ]
+}

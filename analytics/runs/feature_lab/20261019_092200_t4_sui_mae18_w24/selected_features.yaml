@@ -1,0 +1,15 @@
+name: t4_sui_mae18_w24
+pair: SUI/USDT:USDT
+timeframe: 2h
+timerange: 20240101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 18
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 40
+    kind: ema
+features: []

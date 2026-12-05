@@ -1,0 +1,34 @@
+name: tc_trajshort_ob_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: price_trajectory
+  params:
+    mode: slope
+    normalize: true
+    points:
+    - 8
+    - 16
+    - 24
+features:
+- levels__dist_round_c
+- volume__cmf_20
+- smart_money__ob_bull_age
+- time__hours_to_friday_8utc
+- prediction_proxy__ppx_momentum_96
+- sequence_patterns__inside_bar_density_20
+- smart_money__ob_bear_dist
+- impulse__ema3_dist
+- sequence_patterns__bullish_share_5
+- multi_timeframe__4h_price_vs_ema200
+- returns__cum_ret_50
+- prediction_proxy__ppx_uncertainty_12
+- ichimoku__cloud_thickness
+- impulse__wick_exhaustion_up
+- impulse__mom_atr_5
+- impulse__mom_atr_2
+- swing_position__swing_pos_120
+- impulse__vol_roc_3
+- trend__adx_14
+- regime__trend_strength_50

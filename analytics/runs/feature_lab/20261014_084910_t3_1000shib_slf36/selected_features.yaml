@@ -1,0 +1,29 @@
+name: t3_1000shib_slf36
+pair: 1000SHIB/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 36
+    sl_mult: 3.0
+    mode: sl_first
+    tp_mult: 4.0
+    short: 8
+    long: 34
+    kind: sma
+features:
+- ma_cross_context__vol_rank_200
+- ma_geometry_ext__px_vs_mid
+- ma_cross_context__gap_low_w1_m1
+- ma_geometry__px_vs_long_pct
+- ma_geometry__dist_pct
+- ma_cross_context__range_w1
+- ma_geometry__bar_above_long
+- ma_geometry__bar_range
+- ma_cross_context__gap_high_w1_m1
+- ma_cross_context__cusum_flips_96
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__cusum_net_s
+- ma_geometry__n_cross_100

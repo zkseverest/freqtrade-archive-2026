@@ -1,0 +1,29 @@
+name: t3_xrp_slf36_w24
+pair: XRP/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 36
+    sl_mult: 2.5
+    mode: sl_first
+    tp_mult: 5.0
+    short: 8
+    long: 34
+    kind: sma
+features:
+- ma_geometry_ext__bars_since_px_cross_short
+- ma_cross_context__gap_low_w1_m1
+- ma_cross_context__bb_width_20
+- ma_geometry__efficiency_20
+- ma_cross_context__parkinson_20
+- ma_geometry__dist_acc
+- ma_cross_context__bars_since_high_w1
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__cusum_align_f_s
+- ma_geometry__lower_wick
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry__close_pos_in_bar
+- ma_geometry__dist_z_50
+- ma_geometry_ext__xlong_slope_20

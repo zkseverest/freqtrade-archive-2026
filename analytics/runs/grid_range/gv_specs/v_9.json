@@ -1,0 +1,46 @@
+{
+ "series": {
+  "F1аML": {
+   "tf": "1h",
+   "nodes": "p_10s_1h",
+   "node": 2,
+   "pred": "gp_1h_s42",
+   "ref": "p_10s42:2"
+  },
+  "ftF1аSG": {
+   "post": "zip:backtest_results/grid_1h4h/gh_P6_A.zip@2021-01-01@2023-08-01+backtest_results/grid_1h4h/gh_P6_B.zip@2023-08-01@2025-03-03+backtest_results/grid_1h4h/gh_P6_C.zip@2025-03-03@2027-01-01",
+   "tf": "1h",
+   "stop_from": "F1а"
+  },
+  "F1а": {
+   "tf": "1h",
+   "nodes": "h_4s1",
+   "node": 0,
+   "ref": "h_6m1:0"
+  }
+ },
+ "chains": [
+  {
+   "name": "F1аML·N12·wl·5",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 12,
+   "prio": "wl",
+   "lev": "5",
+   "liq": "path",
+   "export": 1
+  },
+  {
+   "name": "ftF1аSG·N12·wl·5",
+   "series": [
+    "ftF1аSG"
+   ],
+   "limit": 12,
+   "prio": "wl",
+   "lev": "5",
+   "liq": "path",
+   "export": 1
+  }
+ ]
+}

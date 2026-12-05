@@ -1,0 +1,57 @@
+{
+ "pair": "1000SHIB",
+ "horizon": 36,
+ "target": "class_s",
+ "features": [
+  "volatility__realized_vol_60",
+  "ma_cross_context__parkinson_20",
+  "regime_ext__vr_8_120",
+  "regime__trend_strength_100",
+  "changepoint__cusum_h12_rate",
+  "interactions__i_energy_trend",
+  "tsmom_slow__dist_52w_low",
+  "volatility__atr_28",
+  "ma_geometry__dist_min_20",
+  "regime_ext__past_range_atr_72",
+  "macd_extended__signal_zscore_50",
+  "ma_geometry__max_div_since_cross",
+  "regime_ext__autocorr_1_72",
+  "momentum__roc_20",
+  "regime__trend_strength_50",
+  "changepoint__cusum_h12_net",
+  "ma_geometry__slope_long_r2_20",
+  "changepoint__cusum_h3_flips",
+  "levels__inzone_round_f",
+  "changepoint__cusum_h3_asym"
+ ],
+ "yearly": [
+  {
+   "year": 2023,
+   "n_train": 6552,
+   "n_test": 4380,
+   "score": 0.49012805595728165,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2024,
+   "n_train": 10932,
+   "n_test": 4392,
+   "score": 0.5632990407724116,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2025,
+   "n_train": 15324,
+   "n_test": 4380,
+   "score": 0.5397256089614946,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2026,
+   "n_train": 19704,
+   "n_test": 2870,
+   "score": 0.44810155092847614,
+   "share_flag_p50": 0.5
+  }
+ ]
+}

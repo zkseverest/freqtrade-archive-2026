@@ -1,0 +1,8 @@
+{"series": {"№1": {"tf": "2h", "nodes": "d_0r", "node": 0, "ref": "d_0r:0", "years": "2022-2026"},
+            "№1b": {"tf": "2h", "nodes": "d_0r", "node": 1, "ref": "d_0r:1", "years": "2022-2026"},
+            "ft№1": {"post": "zip:runs/grid_1h4h_p2/ref2h/backtest-result-2026-10-14_15-24-18.zip", "tf": "2h", "stop_from": "№1"},
+            "ftbot50": {"post": "zip:runs/grid_m8/backtest_results/grid/m10_refix2_n01_L4.zip", "tf": "2h", "stop_from": "№1b"}},
+ "chains": [{"name": "№1·3 (стенд slip 0)", "series": ["№1"], "lev": "3", "liq": "path"},
+            {"name": "ft№1·3", "series": ["ft№1"], "lev": "3", "liq": "off"},
+            {"name": "№1b·L4·atr10·rank (стенд slip 0, слои bot50)", "series": ["№1b"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank"},
+            {"name": "ft bot50 эталон", "series": ["ftbot50"], "lev": "3", "liq": "off"}]}

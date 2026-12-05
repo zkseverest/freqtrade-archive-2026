@@ -1,0 +1,37 @@
+name: mp_20260523_115604_OP_ppr_short
+pair: OP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- momentum_agg_range
+- swing_position_pca_pc2
+- volume_pca_pc1
+- time_pca_pc2
+- momentum_agg_max
+- multi_timeframe_agg_min
+- time_pca_pc1
+- swing_position_agg_mean
+- volatility_pca_pc2
+- multi_timeframe_pca_pc2
+- microstructure_agg_range
+- time_agg_range
+- returns_pca_pc2
+- macd_extended_agg_range
+- volatility_agg_max
+- time_agg_min
+- ichimoku_agg_min
+- multi_timeframe_agg_mean
+- swing_position_agg_range
+- regime_pca_pc1
+- regime_agg_max
+- multi_timeframe_agg_max
+- multi_timeframe_pca_pc1
+- macd_extended_pca_pc1
+- ichimoku_agg_max

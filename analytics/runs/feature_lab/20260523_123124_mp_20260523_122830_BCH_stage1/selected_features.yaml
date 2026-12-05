@@ -1,0 +1,29 @@
+name: mp_20260523_122830_BCH_stage1
+pair: BCH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- microstructure__cvd_change_50
+- volume__obv_change_50
+- multi_timeframe__4h_adx
+- ichimoku__chikou_vs_cloud_top_26
+- regime__trend_strength_100
+- regime__ret_kurt_50
+- volume__obv
+- volatility__bb_width_50
+- regime__hurst_50
+- macd_extended__hist_energy_20
+- regime__trend_strength_50
+- multi_timeframe__1d_trend
+- volatility__realized_vol_10
+- returns__ret_lag_3
+- time__is_weekend
+- regime__ret_skew_50
+- sequence_patterns__is_wr7

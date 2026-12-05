@@ -1,0 +1,27 @@
+name: pp_hbar_fa_fe24
+pair: HBAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_path
+  params:
+    horizon: 24
+    mode: fwd_eff
+    short: 5
+    long: 20
+    kind: wma
+features:
+- ma_cross_context__dist_high_w2
+- ma_cross_context__dist_high_m1
+- ma_geometry__dist_z_50
+- ma_geometry_ext__dist_reg_r2_10
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__atr_change_10
+- ma_cross_context__bb_width_20
+- ma_geometry__bar_above_long
+- ma_geometry__body
+- ma_geometry_ext__slope_short_std_20
+- ma_geometry_ext__bars_to_cross_est
+- ma_cross_context__adx_14
+- ma_geometry__prev_state_len
+- ma_geometry__dist_lag5

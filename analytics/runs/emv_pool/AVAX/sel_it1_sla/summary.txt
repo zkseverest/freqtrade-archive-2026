@@ -1,0 +1,42 @@
+PRIMARY признаков (как в движке): ema 10/50; крест события/метки: ema 5/20; метка sl1.5/tp3.0×12; пул 131 (лаб 129 + ['vol_rank', 'regime_bad_prob'])
+голова sl · выборка (a) · событий IS всего 336, в выборке 336
+  2023: событий 102 · в выборке 102 · tp-первым 29 (28.4%) · sl-первым 37 (36.3%)
+  2024: событий 102 · в выборке 102 · tp-первым 23 (22.5%) · sl-первым 38 (37.3%)
+  2025: событий 132 · в выборке 132 · tp-первым 34 (25.8%) · sl-первым 56 (42.4%)
+NaN на событиях выборки: max 0.000 (ma_geometry__px_vs_short), колонок с NaN>0: 0
+
+MI top-60 (события выборки, n=336): лидеры ma_cross_context__bars_since_high_w1 0.0791, ma_geometry_ext__px_vs_mid 0.0762, ma_cross_context__cusum_bars_since_f 0.0718, ma_geometry__body_to_range 0.0568, ma_cross_context__di_plus 0.0537, regime_bad_prob 0.0523, ma_geometry_ext__curv_long_10 0.0511, ma_cross_context__cusum_fill_neg_f 0.0475
+  состояние: vol_rank MI 0.0222 ранг 27, regime_bad_prob MI 0.0523 ранг 6
+
+базовый AUC головы sl на событиях выборки удержанного года (LOYO), по сидам [42, 43, 44]:
+  2023: 0.412 / 0.426 / 0.408 → mean 0.415 (n_ev 102)
+  2024: 0.449 / 0.509 / 0.480 → mean 0.480 (n_ev 102)
+  2025: 0.448 / 0.496 / 0.508 → mean 0.484 (n_ev 132)
+  pooled mean 0.460
+
+permutation-важность (падение AUC; среднее по сидам и повторам), top-15 из 60:
+                                         drop_2023  drop_2024  drop_2025  n_pos_years  drop_mean  drop_min  seed_year_pos_share     mi
+feature                                                                                                                               
+ma_geometry__slope_short_streak             0.0065     0.0114     0.0111            3     0.0097    0.0065               0.7778 0.0189
+ma_cross_context__pos_in_w1                 0.0029     0.0121     0.0090            3     0.0080    0.0029               0.8889 0.0254
+ma_geometry__body                          -0.0035     0.0162     0.0101            2     0.0076   -0.0035               0.7778 0.0290
+ma_cross_context__cusum_bars_since_f        0.0105     0.0017     0.0050            3     0.0057    0.0017               0.8889 0.0718
+ma_cross_context__range_w1                  0.0083    -0.0011     0.0089            2     0.0054   -0.0011               0.7778 0.0128
+ma_geometry__body_to_range                 -0.0035     0.0086     0.0067            2     0.0039   -0.0035               0.7778 0.0568
+ma_cross_context__bb_pos_20                 0.0065     0.0056    -0.0005            2     0.0039   -0.0005               0.7778 0.0049
+ma_geometry__bar_above_long                 0.0054     0.0008     0.0050            3     0.0037    0.0008               0.5556 0.0133
+ma_geometry__run_len_share                  0.0095     0.0014    -0.0023            2     0.0029   -0.0023               0.6667 0.0058
+regime_bad_prob                             0.0011     0.0005     0.0063            3     0.0026    0.0005               0.6667 0.0523
+ma_geometry_ext__curv_long_10               0.0033    -0.0003     0.0030            2     0.0020   -0.0003               0.6667 0.0511
+ma_geometry__bar_above_short                0.0074    -0.0069     0.0046            2     0.0017   -0.0069               0.5556 0.0067
+ma_geometry_ext__px_above_short_frac_20     0.0019     0.0010     0.0020            3     0.0016    0.0010               0.5556 0.0204
+ma_cross_context__bb_width_20               0.0068    -0.0050     0.0026            2     0.0015   -0.0050               0.5556 0.0052
+ma_cross_context__cusum_fill_neg_f          0.0086    -0.0100     0.0058            2     0.0015   -0.0100               0.6667 0.0475
+
+стабильные (падение > 0 в ≥ 2 из 3 фолдов И среднее > 0): 19
+дедуп |corr|>0.9: осталось 19, снято 0
+VIF>10.0: снято 2 [('ma_cross_context__bb_pos_20', 13.8), ('ma_cross_context__cusum_fill_neg_f', 10.41)]; после VIF 17
+усечение до max_core 14: снято 3 (хвост по среднему падению)
+max VIF ядра: 3.10
+
+ЯДРО (14): ma_geometry__slope_short_streak[0.0097/3], ma_cross_context__pos_in_w1[0.0080/3], ma_geometry__body[0.0076/2], ma_cross_context__cusum_bars_since_f[0.0057/3], ma_cross_context__range_w1[0.0054/2], ma_geometry__body_to_range[0.0039/2], ma_geometry__bar_above_long[0.0037/3], ma_geometry__run_len_share[0.0029/2], regime_bad_prob[0.0026/3], ma_geometry_ext__curv_long_10[0.0020/2], ma_geometry__bar_above_short[0.0017/2], ma_geometry_ext__px_above_short_frac_20[0.0016/3], ma_cross_context__bb_width_20[0.0015/2], ma_cross_context__dist_high_m1[0.0008/3]

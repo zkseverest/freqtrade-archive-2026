@@ -1,0 +1,29 @@
+name: t3_xrp_mae36_w24
+pair: XRP/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 36
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: sma
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__range_w1
+- ma_geometry__efficiency_20
+- ma_geometry__dist_pct
+- ma_cross_context__range_m1_over_w1
+- ma_cross_context__vol_rank_200
+- ma_geometry_ext__curv_long_10
+- ma_cross_context__dist_low_w2
+- ma_cross_context__bb_width_20
+- ma_geometry_ext__ma_long_env_pos
+- ma_cross_context__dist_low_m1
+- ma_geometry_ext__xlong_slope_20
+- ma_geometry__dist_std_20
+- ma_geometry_ext__dist_curv_10

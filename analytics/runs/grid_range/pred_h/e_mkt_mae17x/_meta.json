@@ -1,0 +1,56 @@
+{
+ "id": "e_mkt_mae17x",
+ "heads": [
+  "mae_17",
+  "maes_17"
+ ],
+ "set": "A15x",
+ "head_feats": {
+  "mae_17": [
+   "time__hours_to_friday_8utc",
+   "time__dom_sin",
+   "time__dom_cos",
+   "mk__dow_sin",
+   "fund__sum3d",
+   "htf__1d_ret1_atr",
+   "regime_ext__vol_rank_365d",
+   "htf__4h_dist_ema50",
+   "volatility__atr_ratio_200",
+   "volatility__vol_percentile_200",
+   "regime_ext__past_range_atr_36",
+   "grid_geometry__dlev_dist_atr",
+   "htf__1d_dist_ema50",
+   "volatility__gk_vol_30",
+   "grid_geometry__vol_rank_90"
+  ],
+  "maes_17": [
+   "time__dom_sin",
+   "mk__dow_sin",
+   "time__hours_to_friday_8utc",
+   "time__hour_vol_ratio",
+   "volatility__atr_ratio_200",
+   "mr_geometry__body_atr",
+   "htf__4h_atr_pct",
+   "grid_geometry__cs_dn_age",
+   "htf__1d_ret1_atr",
+   "htf__1d_dist_ema50",
+   "microstructure__wick_asym_12",
+   "grid_geometry__reentry_lo_age",
+   "htf__4h_ret5_atr",
+   "htf__4h_pos20",
+   "grid_geometry__vdecay"
+  ]
+ },
+ "model": "xgboost mr_pool.TRAIN_PARAMS, маска any (bot51)",
+ "seed": 42,
+ "train_days": 365,
+ "cadence": 30,
+ "start": "2021-07-01",
+ "end": "2026-10-16",
+ "windows": 65,
+ "windows_trained": {
+  "mae_17": 65,
+  "maes_17": 65
+ },
+ "secs": 1507.1
+}

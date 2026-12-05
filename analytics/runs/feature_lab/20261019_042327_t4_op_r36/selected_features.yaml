@@ -1,0 +1,29 @@
+name: t4_op_r36
+pair: OP/USDT:USDT
+timeframe: 2h
+timerange: 20230101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 3.0
+    tp_mult: 6.0
+    cost_frac: 0.0012
+    mode: r
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_geometry__upper_wick
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__di_agree_dir
+- ma_cross_context__bb_width_rank_200
+- ma_geometry_ext__bars_since_px_cross_short
+- ma_cross_context__cusum_rate_96
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__pos_in_m1
+- ma_cross_context__di_minus
+- ma_cross_context__gap_high_w1_m1
+- ma_cross_context__range_w1
+- ma_geometry__dist_max_20
+- ma_geometry_ext__mid_vs_long

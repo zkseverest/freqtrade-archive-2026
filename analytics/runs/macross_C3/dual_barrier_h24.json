@@ -1,0 +1,47 @@
+[
+  {
+    "target": "dual_barrier_atr_norm",
+    "params": {
+      "horizon": 24,
+      "mode": "profit"
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "ANCHOR",
+    "IC": 0.1763,
+    "IC_partial_vol": 0.1522,
+    "floor_p95": 0.0795,
+    "trivial_max": 0.2111,
+    "trivial_by": {
+      "reference": 0.2071,
+      "past_ret_H": 0.0636,
+      "vol_percentile_200": 0.2111,
+      "atr_pct": 0.183,
+      "dist_atr": 0.1966
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": 0.0232,
+        "floor": 0.2688,
+        "ratio": 0.09
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.3624,
+        "floor": 0.3196,
+        "ratio": 1.13
+      },
+      "2025": {
+        "n": 58,
+        "IC": 0.203,
+        "floor": 0.1322,
+        "ratio": 1.54
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 129
+  }
+]

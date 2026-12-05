@@ -1,0 +1,36 @@
+name: mp_20260523_115604_1000SHIB_ppr_long
+pair: 1000SHIB/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- returns_pca_pc2
+- time_pca_pc1
+- swing_position_pca_pc2
+- sequence_patterns_pca_pc2
+- returns_agg_std
+- macd_extended_agg_range
+- sequence_patterns_agg_min
+- multi_timeframe_pca_pc1
+- time_agg_range
+- time_pca_pc2
+- regime_pca_pc2
+- sequence_patterns_agg_mean
+- sequence_patterns_agg_range
+- trend_agg_min
+- swing_position_agg_range
+- returns_agg_range
+- volume_pca_pc2
+- volume_agg_max
+- momentum_agg_range
+- microstructure_agg_max
+- microstructure_agg_mean
+- multi_timeframe_agg_min
+- ichimoku_pca_pc2
+- volatility_pca_pc2

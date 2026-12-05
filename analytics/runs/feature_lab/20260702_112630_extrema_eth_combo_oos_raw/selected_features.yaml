@@ -1,0 +1,29 @@
+name: extrema_eth_combo_oos_raw
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20260101-20260623
+target:
+  module: extrema_smoothed
+  params:
+    order: 12
+features:
+- momentum__stoch_k_9
+- trend__macd
+- swing_position__dist_to_low_120
+- momentum__roc_10
+- trend__dmn_14
+- smart_money__fvg_bull_support_dist
+- macd_extended__macd_zscore_50
+- trend__macd_hist
+- swing_position__dist_to_low_24
+- smart_money__eqh_dist_50
+- swing_position__swing_pos_48
+- momentum__rsi_50
+- levels__dist_pdh
+- momentum__roc_20
+- smart_money__bos_low_dist_10
+- swing_position__dist_to_high_24
+- smart_money__eql_dist_50
+- levels__dist_frac_l
+- levels__dist_pdl
+- swing_position__dist_to_high_120

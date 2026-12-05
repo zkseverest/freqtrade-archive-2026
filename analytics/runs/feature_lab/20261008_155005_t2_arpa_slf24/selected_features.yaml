@@ -1,0 +1,29 @@
+name: t2_arpa_slf24
+pair: ARPA/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 24
+    sl_mult: 1.0
+    mode: sl_first
+    tp_mult: 6.0
+    short: 5
+    long: 20
+    kind: ema
+features:
+- ma_geometry__efficiency_20
+- ma_cross_context__di_plus
+- ma_cross_context__adx_14
+- ma_geometry__dist_lag5
+- ma_cross_context__cusum_flips_96
+- ma_geometry__close_pos_in_bar
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__atr_change_10
+- ma_cross_context__range_w1
+- ma_geometry__dist_lag3
+- ma_cross_context__cusum_bars_since_f
+- ma_cross_context__adx_28
+- ma_geometry__slope_long_r2_20
+- ma_geometry__bar_range

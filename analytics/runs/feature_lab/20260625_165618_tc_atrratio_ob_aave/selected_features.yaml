@@ -1,0 +1,29 @@
+name: tc_atrratio_ob_aave
+pair: AAVE/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- time__hours_to_friday_8utc
+- impulse__atr_pct_5
+- volatility__realized_vol_30
+- regime__vol_regime
+- multi_timeframe__1d_vs_1h_atr_ratio
+- levels__dist_pwh
+- volatility__bb_width_20
+- levels__dist_pwl
+- ichimoku__chikou_vs_cloud_top_26
+- swing_position__dist_to_low_120
+- macd_extended__hist_energy_20
+- impulse__wick_exhaustion_up
+- strategy_metrics__vov_168
+- macd_extended__macd_zscore_50
+- volatility__atr_ratio_200
+- smart_money__fvg_bull_count_50
+- levels__dist_pml
+- momentum__rsi_21
+- multi_timeframe__4h_rsi_14

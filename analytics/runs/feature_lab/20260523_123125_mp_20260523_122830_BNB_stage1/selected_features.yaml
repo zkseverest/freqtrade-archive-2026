@@ -1,0 +1,26 @@
+name: mp_20260523_122830_BNB_stage1
+pair: BNB/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- time__dom_sin
+- multi_timeframe__1d_trend
+- multi_timeframe__1d_atr_pct
+- microstructure__cvd_change_50
+- regime__trend_strength_50
+- momentum__roc_10
+- volatility__gk_vol_30
+- time__hours_to_friday_8utc
+- multi_timeframe__4h_rsi_14
+- multi_timeframe__4h_adx
+- multi_timeframe__1d_ema_dist_20
+- time__is_weekend
+- volume__obv
+- time__dow_cos

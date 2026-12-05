@@ -1,0 +1,25 @@
+name: tc_trajshort_ob_xrp
+pair: XRP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: price_trajectory
+  params:
+    mode: slope
+    normalize: true
+    points:
+    - 8
+    - 16
+    - 24
+features:
+- swing_position__dist_to_low_120
+- sequence_patterns__range_expansion_10_50
+- strategy_metrics__cur_dd_168
+- time__hours_to_friday_8utc
+- macd_extended__price_macd_corr_10
+- impulse__accel_3
+- strategy_metrics__calmar_24
+- impulse__rv_ratio_5_20
+- returns__autocorr_1_50
+- momentum__rsi_7
+- smart_money__fvg_bear_count_10

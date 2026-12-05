@@ -1,0 +1,31 @@
+name: tc_regimepers_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: regime_persistence
+  params:
+    ema_fast: 50
+    ema_slow: 200
+    horizon: 24
+features:
+- strategy_metrics__cur_dd_168
+- levels__dist_pwh
+- smart_money__fvg_bull_count_50
+- strategy_metrics__kelly_168
+- regime__trend_strength_100
+- strategy_metrics__ret_skew_168
+- regime__trend_strength_50
+- strategy_metrics__max_dd_72
+- strategy_metrics__calmar_168
+- swing_position__swing_pos_240
+- multi_timeframe__1d_atr_pct
+- multi_timeframe__1d_vs_1h_atr_ratio
+- prediction_proxy__ppx_consensus_96
+- momentum__cci_21
+- multi_timeframe__4h_ema_cross
+- regime__hurst_50
+- time__dom_cos
+- swing_position__dist_to_high_240
+- strategy_metrics__max_dd_168
+- strategy_metrics__vov_168

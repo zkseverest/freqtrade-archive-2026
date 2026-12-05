@@ -1,0 +1,29 @@
+name: mp_20260523_122830_ZEC_stage1
+pair: ZEC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volatility__realized_vol_60
+- multi_timeframe__1d_trend
+- microstructure__cvd_change_50
+- volatility__atr_ratio_200
+- regime__choppiness_28
+- trend__ema_spread_50_200
+- sequence_patterns__hl_count_20
+- multi_timeframe__1d_vs_1h_atr_ratio
+- volume__mfi_14
+- volume__obv_change_50
+- multi_timeframe__4h_ema_dist_20
+- volume__mfi_28
+- volatility__bb_width_50
+- regime__vol_regime
+- time__dom_sin
+- microstructure__gap_open
+- swing_position__swing_pos_48

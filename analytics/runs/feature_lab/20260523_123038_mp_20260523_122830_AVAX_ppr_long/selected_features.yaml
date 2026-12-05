@@ -1,0 +1,36 @@
+name: mp_20260523_122830_AVAX_ppr_long
+pair: AVAX/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- macd_extended__bars_since_macd_zero_cross
+- volatility__realized_vol_60
+- returns__logret_lag_1
+- returns__autocorr_1_50
+- returns__autocorr_1_20
+- time__hour_sin
+- volatility__gk_vol_10
+- sequence_patterns__range_expansion_10_50
+- momentum__cci_14
+- momentum__willr_28
+- trend__macd_hist
+- returns__logret_lag_13
+- swing_position__dist_to_high_120
+- swing_position__dist_to_low_240
+- trend__ema_spread_50_200
+- sequence_patterns__hl_count_5
+- swing_position__dist_to_low_120
+- microstructure__gap_filled
+- volatility__realized_vol_10
+- multi_timeframe__4h_rsi_14
+- volatility__atr_ratio_200
+- macd_extended__hist_persistence
+- sequence_patterns__same_dir_count_3
+- time__is_us

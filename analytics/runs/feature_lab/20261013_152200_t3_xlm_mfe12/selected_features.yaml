@@ -1,0 +1,29 @@
+name: t3_xlm_mfe12
+pair: XLM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mfe
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__vol_rank_200
+- ma_geometry__efficiency_20
+- ma_cross_context__cusum_net_f
+- ma_cross_context__vol_x_adx
+- ma_cross_context__squeeze_age
+- ma_cross_context__bars_since_high_w1
+- ma_geometry__slope_short_r2_10
+- ma_geometry__n_cross_100
+- ma_cross_context__cusum_flips_96
+- ma_geometry__upper_wick
+- ma_cross_context__parkinson_20
+- ma_cross_context__cusum_rate_96
+- ma_geometry__dist

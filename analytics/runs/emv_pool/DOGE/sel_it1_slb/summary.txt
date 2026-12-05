@@ -1,0 +1,44 @@
+PRIMARY признаков (как в движке): ema 10/50; крест события/метки: ema 10/50; метка sl1.5/tp3.0×36; пул 131 (лаб 129 + ['vol_rank', 'regime_bad_prob'])
+голова sl · выборка (b) · событий IS всего 186, в выборке 167
+  2023: событий 70 · в выборке 70 · tp-первым 20 (28.6%) · sl-первым 43 (61.4%)
+  2024: событий 60 · в выборке 55 · tp-первым 18 (32.7%) · sl-первым 32 (58.2%)
+  2025: событий 56 · в выборке 42 · tp-первым 14 (33.3%) · sl-первым 25 (59.5%)
+NaN на событиях выборки: max 0.000 (ma_geometry__px_vs_short), колонок с NaN>0: 0
+
+MI top-60 (события выборки, n=167): лидеры ma_geometry__dist_pct_rank_200 0.0965, ma_cross_context__dist_high_w2 0.0897, ma_geometry__body 0.0795, ma_cross_context__di_diff 0.0784, ma_cross_context__pos_in_w1 0.0745, ma_cross_context__range_w1 0.0731, ma_cross_context__adx_slope_5 0.0675, ma_geometry__bar_above_long 0.0639
+  состояние: vol_rank MI 0.0000 ранг 130, regime_bad_prob MI 0.0000 ранг 131
+
+базовый AUC головы sl на событиях выборки удержанного года (LOYO), по сидам [42, 43, 44]:
+  2023: 0.500 / 0.511 / 0.503 → mean 0.504 (n_ev 70)
+  2024: 0.606 / 0.594 / 0.629 → mean 0.610 (n_ev 55)
+  2025: 0.638 / 0.593 / 0.609 → mean 0.613 (n_ev 42)
+  pooled mean 0.576
+
+permutation-важность (падение AUC; среднее по сидам и повторам), top-15 из 60:
+                                    drop_2023  drop_2024  drop_2025  n_pos_years  drop_mean  drop_min  seed_year_pos_share     mi
+feature                                                                                                                          
+ma_cross_context__dist_low_w2          0.0070     0.0249     0.0177            3     0.0165    0.0070               0.8889 0.0460
+ma_geometry_ext__atr_vs_dist          -0.0006     0.0253     0.0147            2     0.0131   -0.0006               0.7778 0.0122
+ma_cross_context__dist_low_w1          0.0191     0.0034     0.0140            3     0.0121    0.0034               1.0000 0.0437
+ma_cross_context__cusum_fill_neg_s     0.0100     0.0030     0.0188            3     0.0106    0.0030               0.8889 0.0082
+ma_cross_context__cusum_align_f_s      0.0075     0.0163     0.0033            3     0.0090    0.0033               0.7778 0.0197
+ma_geometry__efficiency_20             0.0016     0.0115     0.0102            3     0.0078    0.0016               0.7778 0.0363
+ma_cross_context__dist_low_m1          0.0060    -0.0091     0.0220            2     0.0063   -0.0091               0.5556 0.0168
+ma_cross_context__adx_fast_slow        0.0060     0.0035     0.0074            3     0.0056    0.0035               0.8889 0.0197
+ma_cross_context__gap_low_w1_m1        0.0083    -0.0042     0.0125            2     0.0056   -0.0042               0.6667 0.0122
+ma_cross_context__di_minus             0.0064     0.0024     0.0066            3     0.0051    0.0024               0.6667 0.0253
+ma_cross_context__pos_in_w2           -0.0069     0.0041     0.0140            2     0.0037   -0.0069               0.5556 0.0616
+ma_geometry__px_vs_short_pct           0.0018     0.0045     0.0025            3     0.0030    0.0018               0.8889 0.0384
+ma_cross_context__vol_rank_200        -0.0044     0.0130     0.0003            2     0.0029   -0.0044               0.5556 0.0255
+ma_geometry_ext__px_vs_mid            -0.0002     0.0078     0.0005            2     0.0027   -0.0002               0.6667 0.0185
+ma_geometry__dist_acc                  0.0003     0.0042     0.0030            3     0.0025    0.0003               0.6667 0.0056
+
+стабильные (падение > 0 в ≥ 2 из 3 фолдов И среднее > 0): 21
+дедуп |corr|>0.9: осталось 19, снято 2
+  − ma_geometry_ext__px_vs_mid (corr 0.91 c ma_geometry__px_vs_short_pct)
+  − ma_geometry__body (corr 0.953 c ma_geometry__dist_acc)
+VIF>10.0: снято 1 [('ma_cross_context__dist_low_m1', 86.55)]; после VIF 18
+усечение до max_core 14: снято 4 (хвост по среднему падению)
+max VIF ядра: 4.26
+
+ЯДРО (14): ma_cross_context__dist_low_w2[0.0165/3], ma_geometry_ext__atr_vs_dist[0.0131/2], ma_cross_context__dist_low_w1[0.0121/3], ma_cross_context__cusum_fill_neg_s[0.0106/3], ma_cross_context__cusum_align_f_s[0.0090/3], ma_geometry__efficiency_20[0.0078/3], ma_cross_context__adx_fast_slow[0.0056/3], ma_cross_context__gap_low_w1_m1[0.0056/2], ma_cross_context__di_minus[0.0051/3], ma_cross_context__pos_in_w2[0.0037/2], ma_geometry__px_vs_short_pct[0.0030/3], ma_cross_context__vol_rank_200[0.0029/2], ma_geometry__dist_acc[0.0025/3], ma_geometry_ext__bars_since_px_cross_short[0.0018/2]

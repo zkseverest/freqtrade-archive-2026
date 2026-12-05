@@ -1,0 +1,22 @@
+name: tc_fwdsharpe_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: forward_sharpe
+  params:
+    horizon: 24
+features:
+- strategy_metrics__max_dd_72
+- swing_position__swing_pos_48
+- multi_timeframe__4h_adx
+- volume__obv
+- smart_money__bos_low_dist_10
+- strategy_metrics__win_rate_24
+- strategy_metrics__tail_ratio_168
+- smart_money__bos_high_dist_10
+- smart_money__fvg_bull_support_dist
+- time__month_cos
+- strategy_metrics__cur_dd_168
+- momentum__rsi_7
+- volume__cmf_20

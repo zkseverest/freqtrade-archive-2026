@@ -1,0 +1,57 @@
+{
+ "pair": "BTC",
+ "horizon": 36,
+ "target": "class_s",
+ "features": [
+  "trend__ema_dist_200",
+  "regime_ext__vr_4_120",
+  "microstructure__cvd_change_50",
+  "time__dom_sin",
+  "tsmom_slow__ma200d_dist",
+  "ma_geometry__max_div_since_cross",
+  "volatility__realized_vol_60",
+  "volatility__realized_vol_30",
+  "trend__ema_spread_50_200",
+  "changepoint__cusum_obv_run",
+  "ma_geometry__dist_z_50",
+  "regime_ext__vr_8_120",
+  "ma_cross_context__di_ratio",
+  "ma_cross_context__natr_14",
+  "regime_ext__vol_rank_365d",
+  "macd_extended__macd_zscore_50",
+  "ma_cross_context__cusum_flips_96",
+  "trend__supertrend_dir",
+  "ma_geometry__bars_since_cross",
+  "ma_geometry_ext__xlong_slope_20"
+ ],
+ "yearly": [
+  {
+   "year": 2023,
+   "n_train": 6552,
+   "n_test": 4380,
+   "score": 0.5725228254122923,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2024,
+   "n_train": 10932,
+   "n_test": 4392,
+   "score": 0.5416520086064727,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2025,
+   "n_train": 15324,
+   "n_test": 4380,
+   "score": 0.48599451519459635,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2026,
+   "n_train": 19704,
+   "n_test": 2870,
+   "score": 0.48916253944723337,
+   "share_flag_p50": 0.5
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "_comment": "Grid 1h ч.7 цикл 2, e·20: сверка freqtrade ↔ стенд правила g_pos 0.5 / 0.5 на F1а-фин — цепочки ge_pf.py при slip 0, приоритет wl (порядок белого списка, как freqtrade), ликвидации stand; имена цепочек = подписи zip (gc_k4cmp.py).",
+ "series": {
+  "F1аg50": {"tf": "1h", "nodes": "e_20a", "node": 10, "years": "2022-2026"}
+ },
+ "chains": [
+  {"name": "R1", "series": ["F1аg50"], "lev": "5", "limit": 0, "prio": "wl", "liq": "stand"},
+  {"name": "R2", "series": ["F1аg50"], "lev": "3", "limit": 0, "prio": "wl", "liq": "stand"}
+ ]
+}

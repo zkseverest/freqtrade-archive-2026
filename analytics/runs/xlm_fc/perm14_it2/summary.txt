@@ -1,0 +1,31 @@
+пара XLM · крест ema 5/20 · метка sl (стоп раньше тейка) sl1.5/tp3.0×24 · признаков 14 · годы [2023, 2024, 2025] · сиды [42, 43, 44] · повторов 10 · вес события ×30
+  2023: событий 120 · стоп-первым 65 (54.2%)
+  2024: событий 132 · стоп-первым 73 (55.3%)
+  2025: событий 124 · стоп-первым 67 (54.0%)
+
+базовый AUC sl-головы на удержанном годе (LOYO), по сидам:
+  2023: 0.573 / 0.547 / 0.545 → mean 0.555
+  2024: 0.521 / 0.547 / 0.519 → mean 0.529
+  2025: 0.603 / 0.570 / 0.598 → mean 0.590
+  pooled mean 0.558
+
+permutation-важность (падение AUC при перестановке; среднее по сидам и повторам):
+                                     drop_2023  drop_2024  drop_2025  n_pos_years  drop_mean  drop_min  seed_year_pos_share
+feature                                                                                                                    
+ma_cross_context__bb_width_20           0.0440     0.0383     0.0278            3     0.0367    0.0278               1.0000
+ma_cross_context__dist_low_w2           0.0307     0.0310     0.0463            3     0.0360    0.0307               1.0000
+ma_cross_context__range_w1              0.0027     0.0058     0.0138            3     0.0074    0.0027               0.5556
+ma_geometry__dist_abs                   0.0353    -0.0043    -0.0090            1     0.0073   -0.0090               0.4444
+ma_cross_context__dist_low_w1           0.0048     0.0070     0.0101            3     0.0073    0.0048               0.8889
+ma_cross_context__cusum_last_sign_f     0.0006     0.0074     0.0084            3     0.0055    0.0006               0.7778
+ma_cross_context__rvol_20               0.0123    -0.0233     0.0271            2     0.0054   -0.0233               0.6667
+ma_cross_context__dist_high_m1          0.0165    -0.0125     0.0111            2     0.0050   -0.0125               0.6667
+ma_cross_context__cusum_rate_96         0.0082     0.0031     0.0019            3     0.0044    0.0019               0.8889
+ma_cross_context__squeeze_age          -0.0019     0.0041    -0.0005            1     0.0006   -0.0019               0.6667
+ma_cross_context__cusum_flips_96        0.0026     0.0043    -0.0106            2    -0.0012   -0.0106               0.4444
+ma_cross_context__natr_14               0.0012    -0.0087     0.0010            2    -0.0022   -0.0087               0.3333
+ma_cross_context__parkinson_20         -0.0171     0.0010     0.0060            2    -0.0033   -0.0171               0.3333
+ma_cross_context__vol_rank_200         -0.0150     0.0044    -0.0166            1    -0.0091   -0.0166               0.3333
+
+lean-strict (падение > 0 во всех 3 годах): 6 → ['ma_cross_context__bb_width_20', 'ma_cross_context__dist_low_w2', 'ma_cross_context__range_w1', 'ma_cross_context__dist_low_w1', 'ma_cross_context__cusum_last_sign_f', 'ma_cross_context__cusum_rate_96']
+lean-soft (≥2 из 3 лет И среднее > 0): 8 → ['ma_cross_context__bb_width_20', 'ma_cross_context__dist_low_w2', 'ma_cross_context__range_w1', 'ma_cross_context__dist_low_w1', 'ma_cross_context__cusum_last_sign_f', 'ma_cross_context__rvol_20', 'ma_cross_context__dist_high_m1', 'ma_cross_context__cusum_rate_96']

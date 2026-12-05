@@ -1,0 +1,45 @@
+PRIMARY признаков (как в движке): ema 10/50; крест события/метки: ema 10/50; метка sl1.5/tp3.0×36; пул 131 (лаб 129 + ['vol_rank', 'regime_bad_prob'])
+голова sl · выборка (a) · событий IS всего 186, в выборке 186
+  2023: событий 70 · в выборке 70 · tp-первым 20 (28.6%) · sl-первым 43 (61.4%)
+  2024: событий 60 · в выборке 60 · tp-первым 20 (33.3%) · sl-первым 34 (56.7%)
+  2025: событий 56 · в выборке 56 · tp-первым 20 (35.7%) · sl-первым 33 (58.9%)
+NaN на событиях выборки: max 0.000 (ma_geometry__px_vs_short), колонок с NaN>0: 0
+
+MI top-60 (события выборки, n=186): лидеры ma_geometry__body 0.1143, ma_cross_context__cusum_dir_agree 0.0977, ma_cross_context__range_w1 0.0789, ma_geometry__dist_pct_rank_200 0.0745, ma_geometry__slope_short_streak 0.0703, ma_geometry_ext__ribbon_order 0.0632, ma_cross_context__di_diff 0.0560, ma_geometry__slope_agree 0.0542
+  состояние: vol_rank MI 0.0000 ранг 130, regime_bad_prob MI 0.0000 ранг 131
+
+базовый AUC головы sl на событиях выборки удержанного года (LOYO), по сидам [42, 43, 44]:
+  2023: 0.500 / 0.539 / 0.522 → mean 0.520 (n_ev 70)
+  2024: 0.611 / 0.597 / 0.572 → mean 0.594 (n_ev 60)
+  2025: 0.598 / 0.607 / 0.628 → mean 0.611 (n_ev 56)
+  pooled mean 0.575
+
+permutation-важность (падение AUC; среднее по сидам и повторам), top-15 из 60:
+                                            drop_2023  drop_2024  drop_2025  n_pos_years  drop_mean  drop_min  seed_year_pos_share     mi
+feature                                                                                                                                  
+ma_cross_context__dist_low_w2                 -0.0046     0.0532     0.0165            2     0.0217   -0.0046               0.6667 0.0227
+ma_geometry__dist_std_20                       0.0061     0.0327     0.0126            3     0.0171    0.0061               1.0000 0.0105
+ma_geometry__efficiency_20                     0.0007     0.0259     0.0197            3     0.0155    0.0007               0.8889 0.0491
+ma_geometry_ext__bars_since_px_cross_short     0.0141     0.0294    -0.0016            2     0.0140   -0.0016               0.7778 0.0486
+ma_cross_context__pos_in_w2                    0.0011     0.0213     0.0164            3     0.0130    0.0011               0.8889 0.0464
+ma_cross_context__dist_low_w1                  0.0222     0.0050     0.0063            3     0.0112    0.0050               0.8889 0.0488
+ma_geometry__max_div_since_cross              -0.0039     0.0095     0.0271            2     0.0109   -0.0039               0.5556 0.0230
+ma_geometry__bar_range                         0.0077     0.0053     0.0120            3     0.0083    0.0053               0.8889 0.0185
+ma_geometry__body                             -0.0005     0.0084     0.0129            2     0.0070   -0.0005               0.7778 0.1143
+ma_geometry__dist_abs                         -0.0033     0.0087     0.0120            2     0.0058   -0.0033               0.6667 0.0230
+ma_cross_context__cusum_net_f                 -0.0008     0.0104     0.0076            2     0.0057   -0.0008               0.6667 0.0169
+ma_cross_context__di_minus                    -0.0007    -0.0006     0.0174            1     0.0053   -0.0007               0.7778 0.0173
+ma_cross_context__cusum_fill_neg_s             0.0044     0.0063     0.0054            3     0.0053    0.0044               0.8889 0.0300
+ma_cross_context__pos_in_m1                    0.0007     0.0125     0.0013            3     0.0048    0.0007               0.6667 0.0249
+ma_geometry__px_vs_short_pct                   0.0007     0.0110     0.0014            3     0.0044    0.0007               0.7778 0.0270
+
+стабильные (падение > 0 в ≥ 2 из 3 фолдов И среднее > 0): 27
+дедуп |corr|>0.9: осталось 24, снято 3
+  − ma_geometry__dist_abs (corr 1.0 c ma_geometry__max_div_since_cross)
+  − ma_geometry_ext__dist_vs_expected (corr 1.0 c ma_geometry__max_div_since_cross)
+  − ma_geometry__dist_z_50 (corr 0.959 c ma_geometry_ext__px_above_long_frac_50)
+VIF>10.0: снято 0 []; после VIF 24
+усечение до max_core 14: снято 10 (хвост по среднему падению)
+max VIF ядра: 4.75
+
+ЯДРО (14): ma_cross_context__dist_low_w2[0.0217/2], ma_geometry__dist_std_20[0.0171/3], ma_geometry__efficiency_20[0.0155/3], ma_geometry_ext__bars_since_px_cross_short[0.0140/2], ma_cross_context__pos_in_w2[0.0130/3], ma_cross_context__dist_low_w1[0.0112/3], ma_geometry__max_div_since_cross[0.0109/2], ma_geometry__bar_range[0.0083/3], ma_geometry__body[0.0070/2], ma_cross_context__cusum_net_f[0.0057/2], ma_cross_context__cusum_fill_neg_s[0.0053/3], ma_cross_context__pos_in_m1[0.0048/3], ma_geometry__px_vs_short_pct[0.0044/3], ma_geometry_ext__px_above_long_frac_50[0.0041/2]

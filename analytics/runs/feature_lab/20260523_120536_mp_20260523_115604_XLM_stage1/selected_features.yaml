@@ -1,0 +1,32 @@
+name: mp_20260523_115604_XLM_stage1
+pair: XLM/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- multi_timeframe_pca_pc1
+- volume_pca_pc2
+- swing_position_agg_range
+- regime_agg_min
+- trend_agg_max
+- multi_timeframe_agg_mean
+- swing_position_agg_mean
+- volatility_agg_std
+- ichimoku_agg_min
+- volatility_pca_pc2
+- returns_agg_std
+- time_agg_min
+- regime_agg_max
+- volatility_agg_min
+- ichimoku_agg_max
+- swing_position_agg_min
+- macd_extended_pca_pc1
+- macd_extended_agg_min
+- sequence_patterns_agg_min
+- volume_pca_pc1

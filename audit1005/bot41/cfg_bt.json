@@ -1,0 +1,133 @@
+{
+ "bot_name": "a1005_bot41",
+ "max_open_trades": 30,
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 0.99,
+ "dry_run": true,
+ "dry_run_wallet": 20000,
+ "timeframe": "2h",
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "fee": 0.0006,
+ "unfilledtimeout": {
+  "entry": 10,
+  "exit": 10,
+  "unit": "minutes"
+ },
+ "order_types": {
+  "entry": "market",
+  "exit": "market",
+  "emergency_exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1,
+  "price_last_balance": 0.0,
+  "check_depth_of_market": {
+   "enabled": false,
+   "bids_to_ask_delta": 1
+  }
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {},
+  "ccxt_async_config": {},
+  "pair_whitelist": [
+   "1000SHIB/USDT:USDT",
+   "1INCH/USDT:USDT",
+   "AAVE/USDT:USDT",
+   "ADA/USDT:USDT",
+   "ARPA/USDT:USDT",
+   "ATOM/USDT:USDT",
+   "AVAX/USDT:USDT",
+   "BAND/USDT:USDT",
+   "BCH/USDT:USDT",
+   "BNB/USDT:USDT",
+   "BTC/USDT:USDT",
+   "DASH/USDT:USDT",
+   "DOGE/USDT:USDT",
+   "DOT/USDT:USDT",
+   "EGLD/USDT:USDT",
+   "ENJ/USDT:USDT",
+   "ETH/USDT:USDT",
+   "FIL/USDT:USDT",
+   "HBAR/USDT:USDT",
+   "IOTA/USDT:USDT",
+   "LINK/USDT:USDT",
+   "LTC/USDT:USDT",
+   "NEAR/USDT:USDT",
+   "OP/USDT:USDT",
+   "POL/USDT:USDT",
+   "QTUM/USDT:USDT",
+   "SOL/USDT:USDT",
+   "SUI/USDT:USDT",
+   "TAO/USDT:USDT",
+   "TRX/USDT:USDT",
+   "UNI/USDT:USDT",
+   "XLM/USDT:USDT",
+   "XMR/USDT:USDT",
+   "XRP/USDT:USDT",
+   "ZEC/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "dataformat_ohlcv": "feather",
+ "bot_loop_start_timeout": 60,
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "startup_candle_count": 2494,
+ "position_adjustment_enable": false,
+ "mr": {
+  "frame": "K2",
+  "entry": {
+   "hi": 75,
+   "lo": 25
+  },
+  "state": "off",
+  "thr": null,
+  "sl": 2.0,
+  "hb": 24,
+  "ts": 1,
+  "fund": 0,
+  "sides": "both",
+  "leverage": 10,
+  "no_reentry_same_bar": true,
+  "vol": 0.8,
+  "htf": "off",
+  "adx_min": 0.0,
+  "side": "long",
+  "be": 0.0,
+  "trail": 0.0,
+  "size": "natri",
+  "xf": 3,
+  "hist_days": 400,
+  "trade_from": "2026-10-01 12:00"
+ },
+ "_meta": {
+  "journal": "user-data-ai/strategies/MR_Range_Research.md §6 «R9», «R10», «R11»",
+  "construction": "F3 + выход по EMA3 = K2·388 (RSI 25/75 · стоп 2 ATR · барьер 24 ч · тайм-стоп 12 ч · vol ≥ 0.8 · лонг) + сайзинг natri + выход по пересечению средней EMA3; 35 пар без SUSHI",
+  "engine_md5": "5fc41959a4eb399b64d1a6a3e2e3ebc6",
+  "backtest_reference": "r10_m30 (окна 365 дн): IS 2022–2025 PF 1.80/2.03/1.64/2.90, +35 824 USDT, maxDD 6231, 39 ликвидаций; OOS 2026 +2703 (PF 1.74), 137 сделок",
+  "history_note": "startup 2494 (максимум Binance для 2h) + история 2h с диска user_data/data (hist_days 400) → окна vol_rank_365 / natr_ref = 365 дней, как в бэктесте; данные с диска кэшируются до рестарта, живой кадр ≈ 249 дн → обновить данные и перезапустить до ~2027-05",
+  "capital": "пиковая маржа ≈ 6.0 тыс., K необходимый ≈ 12.2 тыс., достаточный ≈ 18.5 тыс. USDT (кошелёк dry 20 000)",
+  "frequi": "через туннель ВПС1 → https://freq.kos2ai.ru/bot41/"
+ },
+ "timerange": "20250401-20261005"
+}

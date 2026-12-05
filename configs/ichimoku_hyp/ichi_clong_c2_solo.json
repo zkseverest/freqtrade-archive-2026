@@ -1,0 +1,237 @@
+{
+ "max_open_trades": 1,
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 0.99,
+ "dry_run": true,
+ "dry_run_wallet": 5000,
+ "stoploss": -0.1,
+ "use_custom_stoploss": true,
+ "order_types": {
+  "entry": "limit",
+  "exit": "limit",
+  "emergency_exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "order_time_in_force": {
+  "entry": "GTC",
+  "exit": "GTC"
+ },
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {
+   "enableRateLimit": true,
+   "options": {
+    "defaultType": "future"
+   }
+  },
+  "pair_whitelist": [
+   "ETH/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "bot_name": "ichi_clong_c2_solo",
+ "initial_state": "running",
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "freqai": {
+  "enabled": true,
+  "purge_old_models": 2,
+  "save_backtest_models": true,
+  "freqaimodel": "XGBoostRegressorMultiTarget",
+  "identifier": "ichi_clong_c2_solo",
+  "trade_leverage": 3.0,
+  "train_period_days": 365,
+  "backtest_period_days": 14,
+  "live_retrain_hours": 48,
+  "expiration_hours": 96,
+  "fl_groups": [
+   "ichimoku_ext",
+   "interactions",
+   "levels",
+   "macd_extended",
+   "multi_timeframe",
+   "prediction_proxy",
+   "regime",
+   "returns",
+   "smart_money",
+   "strategy_metrics",
+   "swing_position",
+   "time",
+   "trend",
+   "volatility"
+  ],
+  "feature_keep": [
+   "ichimoku_ext__bars_since_tk_cross",
+   "ichimoku_ext__kijun_slope_6",
+   "ichimoku_ext__thickness_change_12",
+   "interactions__i_clong_atr1d_dom",
+   "levels__dist_pmh",
+   "levels__dist_pwh",
+   "levels__dist_pwl",
+   "macd_extended__bars_since_macd_zero_cross",
+   "multi_timeframe__1d_atr_pct",
+   "multi_timeframe__1d_ema_dist_20",
+   "multi_timeframe__4h_adx",
+   "multi_timeframe__4h_rsi_14",
+   "multi_timeframe__4h_trend",
+   "prediction_proxy__ppx_consensus_48",
+   "prediction_proxy__ppx_uncertainty_48",
+   "regime__is_strong_trend",
+   "returns__autocorr_1_20",
+   "smart_money__fvg_bear_resist_dist",
+   "strategy_metrics__calmar_168",
+   "strategy_metrics__ret_skew_168",
+   "strategy_metrics__ulcer_168",
+   "strategy_metrics__vov_168",
+   "swing_position__dist_to_low_240",
+   "swing_position__swing_pos_240",
+   "time__dom_sin",
+   "time__dow_cos",
+   "time__is_friday",
+   "time__is_monday",
+   "trend__ema_dist_100",
+   "trend__ema_spread_20_50",
+   "volatility__atr_ratio_200"
+  ],
+  "dt_params": {
+   "horizon": 72,
+   "meta_horizon": 24,
+   "atr_period": 14,
+   "vol_denom_bars": 24,
+   "vol_rank_win": 200,
+   "vol_target_mode": "percentile",
+   "feature_lags": 0,
+   "use_mae_target": true,
+   "mae_horizon": 12,
+   "use_dual_family": true,
+   "use_regime_target": true
+  },
+  "entry_params": {
+   "vol_gate_min": -999.0,
+   "vol_gate_max": null,
+   "entry_style": "state",
+   "meta_min_r": -999.0,
+   "max_trade_hours": 36,
+   "sl_atr_mult": 1.5,
+   "tp_atr_mult": 3.75,
+   "vol_gate_mode": "abs",
+   "mae_veto_max": null,
+   "cls_tp_min": 0.0,
+   "dual_gate_logic": "and",
+   "side_mode": "long_only"
+  },
+  "feature_parameters": {
+   "include_timeframes": [
+    "1h"
+   ],
+   "indicator_periods_candles": [
+    1
+   ],
+   "label_period_candles": 72,
+   "include_shifted_candles": 0,
+   "DI_threshold": 1.5,
+   "use_SVM_to_remove_outliers": false,
+   "weight_factor": 0.9,
+   "plot_feature_importances": 0,
+   "noise_standard_deviation": 0.0,
+   "principal_component_analysis": false,
+   "include_corr_pairlist": []
+  },
+  "data_split_parameters": {
+   "test_size": 0.15,
+   "shuffle": false
+  },
+  "model_training_parameters": {
+   "n_estimators": 400,
+   "learning_rate": 0.02,
+   "max_depth": 6,
+   "min_child_weight": 100,
+   "subsample": 0.7,
+   "colsample_bytree": 0.7,
+   "reg_alpha": 0.5,
+   "reg_lambda": 2.0,
+   "tree_method": "hist",
+   "eval_metric": "rmse",
+   "verbosity": 1,
+   "n_jobs": 3,
+   "seed": 42,
+   "seed_ensemble_k": 3
+  },
+  "activate_tensorboard": true,
+  "primary_target": "meta_outcome",
+  "ppr_sample_weight_multiplier": 3.0,
+  "cls_sample_weight_multiplier": 3.0,
+  "cls_expected_classes": [
+   "tp",
+   "sl",
+   "timeout"
+  ],
+  "cascade_params": {
+   "s1_heads": [
+    "&-regime"
+   ],
+   "s1_features": [
+    "multi_timeframe__4h_trend",
+    "strategy_metrics__calmar_168",
+    "swing_position__swing_pos_240",
+    "levels__dist_pwh",
+    "multi_timeframe__1d_ema_dist_20",
+    "multi_timeframe__4h_rsi_14",
+    "multi_timeframe__4h_adx",
+    "levels__dist_pmh",
+    "strategy_metrics__ret_skew_168",
+    "volatility__atr_ratio_200",
+    "trend__ema_dist_100",
+    "strategy_metrics__ulcer_168",
+    "levels__dist_pwl",
+    "trend__ema_spread_20_50",
+    "swing_position__dist_to_low_240"
+   ],
+   "s2_features": [
+    "multi_timeframe__1d_atr_pct",
+    "time__dow_cos",
+    "returns__autocorr_1_20",
+    "smart_money__fvg_bear_resist_dist",
+    "macd_extended__bars_since_macd_zero_cross",
+    "time__dom_sin",
+    "ichimoku_ext__kijun_slope_6",
+    "prediction_proxy__ppx_uncertainty_48",
+    "ichimoku_ext__bars_since_tk_cross",
+    "time__is_friday",
+    "strategy_metrics__ret_skew_168",
+    "time__is_monday",
+    "regime__is_strong_trend",
+    "ichimoku_ext__thickness_change_12",
+    "strategy_metrics__vov_168",
+    "prediction_proxy__ppx_consensus_48"
+   ],
+   "k_folds": 3,
+   "embargo": 48,
+   "min_meta_samples": 300
+  }
+ },
+ "strategy": "IchimokuFreqAI_1h_ETH",
+ "timerange": "20250101-20260101"
+}

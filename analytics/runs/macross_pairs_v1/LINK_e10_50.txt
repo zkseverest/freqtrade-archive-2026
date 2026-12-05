@@ -1,0 +1,190 @@
+2026-08-18 15:23:03,369 - freqtrade - INFO - freqtrade 2026.4
+2026-08-18 15:23:03,827 - numexpr.utils - INFO - NumExpr defaulting to 6 threads.
+2026-08-18 15:23:06,619 - freqtrade.configuration.load_config - INFO - Using config: /freqtrade/user_data/configs/pairs/v1/LINK_e10_50.json ...
+2026-08-18 15:23:06,622 - freqtrade.loggers - INFO - Enabling colorized output.
+2026-08-18 15:23:06,623 - freqtrade.loggers - INFO - Logfile configured
+2026-08-18 15:23:06,623 - freqtrade.loggers - INFO - Verbosity set to 0
+2026-08-18 15:23:06,624 - freqtrade.configuration.configuration - INFO - Using additional Strategy lookup path: /freqtrade/user_data/strategies_macross
+2026-08-18 15:23:06,624 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 1 ...
+2026-08-18 15:23:06,625 - freqtrade.configuration.configuration - INFO - Parameter --timerange detected: 20230101- ...
+2026-08-18 15:23:07,368 - freqtrade.configuration.configuration - INFO - Using user-data directory: /freqtrade/user_data ...
+2026-08-18 15:23:07,369 - freqtrade.configuration.configuration - INFO - Using data directory: /freqtrade/user_data/data/binance ...
+2026-08-18 15:23:07,369 - freqtrade.configuration.configuration - INFO - Storing backtest results to /freqtrade/user_data/backtest_results/pairs_v1/LINK_e10_50.json ...
+2026-08-18 15:23:07,370 - freqtrade.configuration.configuration - WARNING - DEPRECATED: Using `--export-filename` has no impact when backtesting. Please use `--notes` to annotate backtest results and 
+`--backtest-directory` to specify the output directory. 
+2026-08-18 15:23:07,371 - freqtrade.configuration.configuration - INFO - Parameter --export detected: trades ...
+2026-08-18 15:23:07,371 - freqtrade.configuration.configuration - INFO - Parameter --cache=none detected ...
+2026-08-18 15:23:07,372 - freqtrade.configuration.configuration - INFO - Filter trades by timerange: 20230101-
+2026-08-18 15:23:07,374 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
+2026-08-18 15:23:07,387 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
+2026-08-18 15:23:07,387 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
+2026-08-18 15:23:07,388 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-08-18 15:23:07,391 - freqtrade.commands.optimize_commands - INFO - Starting freqtrade in Backtesting mode
+2026-08-18 15:23:07,392 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
+2026-08-18 15:23:07,393 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.50
+2026-08-18 15:23:07,394 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'options': {'defaultType': 'swap'}}
+2026-08-18 15:23:07,416 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'options': {'defaultType': 'swap'}}
+2026-08-18 15:23:07,432 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
+2026-08-18 15:23:09,661 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange 'Binance'...
+2026-08-18 15:23:09,721 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy MACrossBaseline_4h from '/freqtrade/user_data/strategies_macross/MACrossBaseline_4h.py'...
+2026-08-18 15:23:09,722 - freqtrade.strategy.hyper - INFO - Found no parameter file.
+2026-08-18 15:23:09,723 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 4h.
+2026-08-18 15:23:09,724 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'market', 'exit': 'market', 'emergency_exit': 
+'market', 'stoploss': 'market', 'stoploss_on_exchange': False}.
+2026-08-18 15:23:09,725 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
+2026-08-18 15:23:09,726 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: 100.
+2026-08-18 15:23:09,727 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 10, 'exit': 10, 'unit': 'minutes', 
+'exit_timeout_count': 0}.
+2026-08-18 15:23:09,728 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 1.
+2026-08-18 15:23:09,729 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {'0': 100.0}
+2026-08-18 15:23:09,729 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 4h
+2026-08-18 15:23:09,730 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.99
+2026-08-18 15:23:09,730 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: False
+2026-08-18 15:23:09,731 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.0
+2026-08-18 15:23:09,731 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: False
+2026-08-18 15:23:09,732 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: True
+2026-08-18 15:23:09,732 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
+2026-08-18 15:23:09,732 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'market', 'exit': 'market', 'emergency_exit': 'market', 'stoploss': 'market', 
+'stoploss_on_exchange': False}
+2026-08-18 15:23:09,733 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
+2026-08-18 15:23:09,734 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
+2026-08-18 15:23:09,734 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: 100
+2026-08-18 15:23:09,735 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 250
+2026-08-18 15:23:09,735 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 10, 'exit': 10, 'unit': 'minutes', 'exit_timeout_count': 0}
+2026-08-18 15:23:09,736 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
+2026-08-18 15:23:09,736 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
+2026-08-18 15:23:09,737 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: False
+2026-08-18 15:23:09,737 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
+2026-08-18 15:23:09,738 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
+2026-08-18 15:23:09,738 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
+2026-08-18 15:23:09,739 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: False
+2026-08-18 15:23:09,739 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
+2026-08-18 15:23:09,740 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 1
+2026-08-18 15:23:09,741 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-08-18 15:23:09,751 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist StaticPairList from '/freqtrade/freqtrade/plugins/pairlist/StaticPairList.py'...
+2026-08-18 15:23:09,765 - freqtrade.optimize.backtesting - INFO - Using fee 0.0600% from config.
+2026-08-18 15:23:09,846 - freqtrade.optimize.backtesting - INFO - Loading data from 2022-11-20 08:00:00 up to 2026-08-18 08:00:00 (1367 days).
+2026-08-18 15:23:10,061 - freqtrade.optimize.backtesting - INFO - Dataload complete. Calculating indicators
+2026-08-18 15:23:10,063 - freqtrade.optimize.backtesting - WARNING - Backtest result caching disabled due to use of open-ended timerange.
+2026-08-18 15:23:10,064 - freqtrade.optimize.backtesting - INFO - Running backtesting for Strategy MACrossBaseline_4h
+2026-08-18 15:23:10,159 - freqtrade.optimize.backtesting - INFO - Backtesting with data from 2023-01-01 00:00:00 up to 2026-08-18 08:00:00 (1325 days).
+2026-08-18 15:23:28,136 - freqtrade.misc - INFO - dumping json to "/freqtrade/user_data/backtest_results/backtest-result-2026-08-18_15-23-28.meta.json"
+Result for strategy MACrossBaseline_4h
+                                                  BACKTESTING REPORT                                                  
+┏━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃           Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ LINK/USDT:USDT │    201 │          0.5 │         101.000 │         10.1 │ 1 day, 20:18:00 │   76     0   125  37.8 │
+│          TOTAL │    201 │          0.5 │         101.000 │         10.1 │ 1 day, 20:18:00 │   76     0   125  37.8 │
+└────────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                         LEFT OPEN TRADES REPORT                                          
+┏━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃ Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ TOTAL │      0 │          0.0 │           0.000 │          0.0 │         0:00 │    0     0     0     0 │
+└───────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────┴────────────────────────┘
+                                                 ENTER TAG STATS                                                  
+┏━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃ Entries ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│  cross_dn │     102 │          0.8 │          81.102 │         8.11 │ 2 days, 0:42:00 │   39     0    63  38.2 │
+│  cross_up │      99 │          0.2 │          19.898 │         1.99 │ 1 day, 15:45:00 │   37     0    62  37.4 │
+│     TOTAL │     201 │          0.5 │         101.000 │         10.1 │ 1 day, 20:18:00 │   76     0   125  37.8 │
+└───────────┴─────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                                    EXIT REASON STATS                                                    
+┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Exit Reason ┃ Exits ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        take_profit │    48 │        22.67 │        1087.885 │       108.79 │ 1 day, 15:50:00 │   48     0     0   100 │
+│       time_barrier │    41 │         6.18 │         253.397 │        25.34 │ 4 days, 0:00:00 │   28     0    13  68.3 │
+│ trailing_stop_loss │     1 │        -8.05 │          -8.048 │         -0.8 │  1 day, 0:00:00 │    0     0     1     0 │
+│          stop_loss │   111 │        -11.1 │       -1232.235 │      -123.22 │  1 day, 3:19:00 │    0     0   111     0 │
+│              TOTAL │   201 │          0.5 │         101.000 │         10.1 │ 1 day, 20:18:00 │   76     0   125  37.8 │
+└────────────────────┴───────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                                           MIXED TAG STATS                                                            
+┏━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃        Exit Reason ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│  cross_dn │        take_profit │     20 │        27.51 │         549.675 │        54.97 │ 1 day, 20:48:00 │   20     0     0   100 │
+│  cross_up │        take_profit │     28 │        19.21 │         538.210 │        53.82 │ 1 day, 12:17:00 │   28     0     0   100 │
+│  cross_dn │       time_barrier │     25 │         8.49 │         212.075 │        21.21 │ 4 days, 0:00:00 │   19     0     6  76.0 │
+│  cross_up │       time_barrier │     16 │         2.58 │          41.322 │         4.13 │ 4 days, 0:00:00 │    9     0     7  56.2 │
+│  cross_dn │ trailing_stop_loss │      1 │        -8.05 │          -8.048 │         -0.8 │  1 day, 0:00:00 │    0     0     1     0 │
+│  cross_up │          stop_loss │     55 │       -10.17 │        -559.634 │       -55.96 │  1 day, 1:10:00 │    0     0    55     0 │
+│  cross_dn │          stop_loss │     56 │       -12.02 │        -672.601 │       -67.26 │  1 day, 5:26:00 │    0     0    56     0 │
+│     TOTAL │                    │    201 │          0.5 │         101.000 │         10.1 │ 1 day, 20:18:00 │   76     0   125  37.8 │
+└───────────┴────────────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                   SUMMARY METRICS                                    
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃ Value                                     ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Backtesting from                       │ 2023-01-01 00:00:00                       │
+│ Backtesting to                         │ 2026-08-18 08:00:00                       │
+│ Trading Mode                           │ Isolated Futures                          │
+│ Max open trades                        │ 1                                         │
+│                                        │                                           │
+│ Total/Daily Avg Trades                 │ 201 / 0.15                                │
+│ Starting balance                       │ 1000 USDT                                 │
+│ Final balance                          │ 1101 USDT                                 │
+│ Absolute profit                        │ 101 USDT                                  │
+│ Total profit %                         │ 10.10%                                    │
+│ CAGR %                                 │ 2.69%                                     │
+│ Sharpe (closed trades)                 │ 0.09                                      │
+│ Sortino (closed trades)                │ 0.29                                      │
+│ Calmar (closed trades)                 │ 0.82                                      │
+│ SQN                                    │ 0.44                                      │
+│ Profit factor                          │ 1.08                                      │
+│ Expectancy (Ratio)                     │ 0.50 (0.05)                               │
+│ Avg. daily profit                      │ 0.076 USDT                                │
+│ Avg. stake amount                      │ 99.977 USDT                               │
+│ Market change                          │ 70.07%                                    │
+│ Total trade volume                     │ 120611.425 USDT                           │
+│                                        │                                           │
+│ Long / Short trades                    │ 99 / 102                                  │
+│ Long / Short profit %                  │ 1.99% / 8.11%                             │
+│ Long / Short profit USDT               │ 19.898 / 81.102                           │
+│                                        │                                           │
+│ Best Pair                              │ LINK/USDT:USDT 10.10%                     │
+│ Worst Pair                             │ LINK/USDT:USDT 10.10%                     │
+│ Best trade                             │ LINK/USDT:USDT 68.34%                     │
+│ Worst trade                            │ LINK/USDT:USDT -37.05%                    │
+│ Best day                               │ 68.257 USDT                               │
+│ Worst day                              │ -41.356 USDT                              │
+│ Days win/draw/lose                     │ 76 / 1122 / 117                           │
+│ Min/Max/Avg. Duration Winners          │ 0d 04:00 / 4d 00:00 / 2d 12:32            │
+│ Min/Max/Avg. Duration Losers           │ 0d 00:00 / 4d 00:00 / 1d 10:26            │
+│ Max Consecutive Wins / Loss            │ 4 / 7                                     │
+│ Rejected Entry signals                 │ 0                                         │
+│ Entry/Exit Timeouts                    │ 0 / 0                                     │
+│                                        │                                           │
+│ Min/Max balance (closed trades)        │ 884.704 USDT / 1322.48 USDT               │
+│ Max % of account underwater            │ 17.67%                                    │
+│ Absolute drawdown                      │ 233.616 USDT (17.67%)                     │
+│ Drawdown duration                      │ 540 days 20:00:00                         │
+│ Profit at drawdown start               │ 322.48 USDT                               │
+│ Profit at drawdown end                 │ 88.864 USDT                               │
+│ Drawdown start                         │ 2025-02-03 04:00:00                       │
+│ Drawdown end                           │ 2026-07-29 00:00:00                       │
+│                                        │                                           │
+│ Wallet based Metrics                   │                                           │
+│ Min/Max balance (wallet balance)       │ 884.704 USDT / 1322.48 USDT               │
+│ Min/Max balance dates (wallet balance) │ 2023-11-28 20:00:00 / 2025-02-03 08:00:00 │
+│ Max % of account underwater (balance)  │ 17.67%                                    │
+│ Absolute drawdown (wallet balance)     │ 233.616 USDT (17.67%)                     │
+│ Drawdown duration                      │ 540 days 20:00:00                         │
+│ Profit at drawdown start               │ 322.48 USDT                               │
+│ Profit at drawdown end                 │ 88.864 USDT                               │
+│ Drawdown start                         │ 2025-02-03 08:00:00                       │
+│ Drawdown end                           │ 2026-07-29 04:00:00                       │
+│ Sharpe (daily wallet balance)          │ 0.29                                      │
+│ Sortino (daily wallet balance)         │ 0.32                                      │
+│ Calmar (daily wallet balance)          │ 0.82                                      │
+└────────────────────────────────────────┴───────────────────────────────────────────┘
+
+Backtested 2023-01-01 00:00:00 -> 2026-08-18 08:00:00 | Max open trades : 1
+                                                                STRATEGY SUMMARY                                                                 
+┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
+┃           Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃             Drawdown ┃
+┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━┩
+│ MACrossBaseline_4h │    201 │         0.50 │         101.000 │         10.1 │ 1 day, 20:18:00 │   76     0   125  37.8 │ 233.616 USDT  17.67% │
+└────────────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┴──────────────────────┘

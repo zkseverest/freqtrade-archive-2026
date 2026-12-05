@@ -1,0 +1,53 @@
+=== SUSHI 2h, баров 26243, окно H=36 ===
+  группа momentum          :  21 признаков,   0.2 с
+  группа trend             :  17 признаков,   1.4 с
+  группа volatility        :  21 признаков,   0.1 с
+  группа volume            :  13 признаков,   0.0 с
+  группа returns           :  22 признаков,  19.7 с
+  группа regime            :  11 признаков,   0.9 с
+  группа regime_ext        :  37 признаков,   6.9 с
+  группа changepoint       :  43 признаков,   1.3 с
+  группа fracdiff          :   5 признаков,   0.0 с
+  группа speed             :   5 признаков,   0.0 с
+  группа swing_position    :  21 признаков,   0.0 с
+  группа sequence_patterns :  40 признаков,  16.1 с
+  группа macd_extended     :  12 признаков,   5.6 с
+  группа divergence        :  48 признаков,   0.4 с
+  группа ichimoku          :  12 признаков,   0.0 с
+  группа time_features     :  21 признаков,   0.1 с
+  группа tsmom_slow        :   8 признаков,   0.1 с
+  группа interactions      :  16 признаков,   0.2 с
+  группа ma_geometry       :  51 признаков,   0.2 с
+  группа ma_geometry_ext   :  22 признаков,   0.1 с
+  группа ma_cross_context  :  56 признаков,   0.5 с
+  группа microstructure    :  17 признаков,   0.0 с
+  группа impulse           :  31 признаков,   0.1 с
+  группа levels            :  42 признаков,   0.1 с
+признаков всего: 592
+
+##### цель er (reg), баров 22610, доля/среднее цели 0.171
+после качества и дедупа corr>0.95: 493 признаков (снято 99)
+MI top-80: первые 10 — max_div_since_cross 0.060, prev_state_len 0.056, ma200d_dist 0.050, vol_of_vol_50 0.049, dist_52w_low 0.047, ema_spread_50_200 0.047, realized_vol_60 0.046, realized_vol_30 0.043, dist_min_20 0.041, trend_strength_100 0.039
+walk-forward по годам (обучение до года, purge H): 2023: +0.178 (n_tr 6552) · 2024: +0.080 (n_tr 10932) · 2025: +0.087 (n_tr 15324) · 2026: +0.109 (n_tr 19704)
+purged 5-fold: базовые скоры фолдов +0.129, +0.192, +0.074, +0.126, +0.084
+кластеров 14; кластерный MDA (топ-8): c2 +0.0636 [13: realized_vol_60, realized_vol_30, bb_width_50…] · c3 +0.0254 [6: max_div_since_cross, ribbon_atr, range_w1…] · c0 +0.0123 [13: dist_min_20, dist_max_20, dist_pct…] · c8 +0.0046 [3: ret_skew_50, gap_low_w1_m1, dist_pwl] · c10 +0.0046 [5: vol_of_vol_50, ret_kurt_50, past_range_atr_72…] · c4 +0.0039 [6: ma200d_dist, dist_pml, dist_pmh…] · c5 +0.0035 [1: range_m1_over_w1] · c1 +0.0016 [3: cusum_obv_rate, cusum_h3_rate, autocorr_2_72]
+MDA по признакам (топ-15): realized_vol_60 +0.0270 (5/5) · donchian_pos_720 +0.0140 (5/5) · cum_ret_336 +0.0123 (5/5) · gk_vol_30 +0.0115 (5/5) · range_w1 +0.0097 (5/5) · chikou_vs_cloud_top_26 +0.0088 (5/5) · bb_width_50 +0.0085 (5/5) · atr_28 +0.0083 (5/5) · adx_28 +0.0063 (5/5) · dist_pml +0.0045 (4/5) · range_m1_over_w1 +0.0043 (4/5) · cum_ret_50 +0.0041 (4/5) · max_div_since_cross +0.0039 (5/5) · cum_ret_168 +0.0037 (2/5) · vol_rank_365d +0.0036 (5/5)
+ОТОБРАНО 20: realized_vol_60, donchian_pos_720, cum_ret_336, gk_vol_30, range_w1, chikou_vs_cloud_top_26, bb_width_50, atr_28, adx_28, dist_pml, range_m1_over_w1, cum_ret_50, max_div_since_cross, cusum_h3_rate, dom_sin, dist_pwl, atr_ratio_50, past_range_atr_36, past_range_atr_72, ema_spread_20_50
+
+##### цель range (reg), баров 22610, доля/среднее цели 6.827
+после качества и дедупа corr>0.95: 493 признаков (снято 99)
+MI top-80: первые 10 — max_div_since_cross 0.237, prev_state_len 0.204, realized_vol_60 0.196, range_m1_over_w1 0.192, vol_of_vol_50 0.191, atr_ratio_200 0.184, gk_vol_30 0.178, parkinson_20 0.159, vol_rank_365d 0.159, atr_28 0.156
+walk-forward по годам (обучение до года, purge H): 2023: +0.311 (n_tr 6552) · 2024: +0.259 (n_tr 10932) · 2025: +0.370 (n_tr 15324) · 2026: +0.214 (n_tr 19704)
+purged 5-fold: базовые скоры фолдов +0.318, +0.264, +0.295, +0.367, +0.293
+кластеров 2; кластерный MDA (топ-8): c1 +0.2755 [29: max_div_since_cross, realized_vol_60, vol_of_vol_50…] · c0 +0.0475 [51: prev_state_len, range_m1_over_w1, ema_spread_50_200…]
+MDA по признакам (топ-15): gk_vol_30 +0.0622 (5/5) · atr_28 +0.0375 (5/5) · vol_rank_365d +0.0264 (5/5) · realized_vol_60 +0.0195 (4/5) · vol_of_vol_50 +0.0192 (5/5) · adx_28 +0.0151 (5/5) · dist_52w_low +0.0141 (5/5) · ma200d_dist +0.0078 (3/5) · dist_pml +0.0071 (4/5) · autocorr_3_72 +0.0071 (4/5) · cum_ret_336 +0.0061 (5/5) · cum_ret_168 +0.0061 (4/5) · past_range_atr_72 +0.0054 (4/5) · i_atr_adx +0.0035 (4/5) · prev_state_len +0.0031 (3/5)
+ОТОБРАНО 8: gk_vol_30, atr_28, vol_rank_365d, realized_vol_60, dist_52w_low, ma200d_dist, dist_pml, autocorr_3_72
+
+##### цель class_s (clf), баров 22610, доля/среднее цели 0.505
+после качества и дедупа corr>0.95: 493 признаков (снято 99)
+MI top-80: первые 10 — range_m1_over_w1 0.225, max_div_since_cross 0.175, di_ratio 0.059, ent_sign_72 0.033, dist_52w_low 0.026, vol_of_vol_50 0.022, prev_state_len 0.020, donchian_pos_720 0.019, rvol_20 0.017, realized_vol_60 0.017
+walk-forward по годам (обучение до года, purge H): 2023: +0.582 (n_tr 6552) · 2024: +0.508 (n_tr 10932) · 2025: +0.540 (n_tr 15324) · 2026: +0.531 (n_tr 19704)
+purged 5-fold: базовые скоры фолдов +0.552, +0.575, +0.526, +0.516, +0.521
+кластеров 3; кластерный MDA (топ-8): c0 +0.0376 [23: max_div_since_cross, vol_of_vol_50, rvol_20…] · c1 +0.0031 [27: di_ratio, donchian_pos_720, trend_strength_100…] · c2 -0.0097 [30: range_m1_over_w1, ent_sign_72, dist_52w_low…]
+MDA по признакам (топ-15): gk_vol_30 +0.0106 (5/5) · bb_width_50 +0.0054 (4/5) · ribbon_atr +0.0032 (5/5) · swing_pos_120 +0.0030 (4/5) · realized_vol_60 +0.0029 (4/5) · cloud_thickness +0.0027 (4/5) · xlong_slope_20 +0.0024 (5/5) · dist_pwl +0.0023 (3/5) · max_div_since_cross +0.0022 (3/5) · slope_short_streak +0.0019 (5/5) · dist_high_w2 +0.0019 (4/5) · range_w1 +0.0016 (3/5) · vol_of_vol_50 +0.0015 (4/5) · ema_spread_20_50 +0.0014 (4/5) · atr_ratio_50 +0.0014 (4/5)
+ОТОБРАНО 12: gk_vol_30, bb_width_50, ribbon_atr, swing_pos_120, realized_vol_60, cloud_thickness, xlong_slope_20, dist_pwl, slope_short_streak, i_energy_dead, range_m1_over_w1, cusum_h12_last_sign

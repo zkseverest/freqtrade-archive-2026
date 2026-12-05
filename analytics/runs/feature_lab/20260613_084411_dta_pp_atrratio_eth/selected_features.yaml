@@ -1,0 +1,29 @@
+name: dta_pp_atrratio_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- time__is_sunday
+- volatility__realized_vol_30
+- time__hours_to_friday_8utc
+- volume__obv
+- trend__adx_28
+- momentum__cci_14
+- smart_money__bos_low_dist_10
+- multi_timeframe__1d_vs_1h_atr_ratio
+- strategy_metrics__tail_ratio_72
+- momentum__cci_21
+- momentum__willr_28
+- volatility__bb_width_20
+- volatility__realized_vol_10
+- impulse__range_expansion
+- smart_money__fvg_bull_support_dist
+- momentum__cci_28
+- impulse__atr_pct_5
+- strategy_metrics__ret_skew_72
+- swing_position__dist_to_low_8

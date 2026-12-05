@@ -1,0 +1,29 @@
+name: dt_fl_compete_absret_btc
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: abs_return
+  params:
+    horizon: 24
+    atr_period: 14
+features:
+- multi_timeframe__1d_atr_pct
+- strategy_metrics__ret_skew_72
+- time__hours_to_friday_8utc
+- impulse__atr_pct_5
+- swing_position__dist_to_low_120
+- time__dow_sin
+- strategy_metrics__calmar_168
+- regime__trend_strength_50
+- multi_timeframe__1d_vs_1h_atr_ratio
+- prediction_proxy__ppx_uncertainty_96
+- levels__dist_pdh
+- volume__mfi_28
+- ichimoku__cloud_thickness
+- levels__dist_pmh
+- regime__vol_regime
+- smart_money__eql_dist_50
+- volume__vol_zscore_50
+- volatility__bb_width_50
+- swing_position__swing_pos_240

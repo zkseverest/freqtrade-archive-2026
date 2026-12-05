@@ -1,0 +1,26 @@
+name: ppr_h5_dow
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    horizon: 12
+    TP_K: 2.0
+    SL_K: 1.0
+    atr_period: 14
+features:
+- momentum__roc_20
+- returns__zscore_100
+- trend__adx_14
+- trend__dmn_28
+- returns__logret_lag_3
+- time__is_europe
+- time__dow_sin
+- momentum__roc_10
+- volatility__realized_vol_60
+- momentum__rsi_50
+- momentum__stoch_d_14
+- time__is_friday
+- regime__trend_strength_50
+- time__month_cos

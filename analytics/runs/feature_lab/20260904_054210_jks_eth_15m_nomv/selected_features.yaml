@@ -1,0 +1,26 @@
+name: jks_eth_15m_nomv
+pair: ETH/USDT:USDT
+timeframe: 15m
+timerange: 20230701-20250101
+target:
+  module: atr_hit_21
+  params:
+    horizon: 96
+    TP_K: 2.0
+    SL_K: 3.0
+    atr_period: 14
+features:
+- regime_agg_max
+- returns_pca_pc2
+- returns_pca_pc1
+- trend_agg_range
+- time_agg_range
+- returns_agg_std
+- momentum_agg_min
+- volatility_agg_mean
+- time_pca_pc1
+- returns_agg_max
+- time_agg_min
+- volatility_agg_max
+- regime_pca_pc1
+- trend_agg_min

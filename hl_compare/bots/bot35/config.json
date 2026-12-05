@@ -1,0 +1,186 @@
+{
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "tradable_balance_ratio": 0.99,
+  "fiat_display_currency": "USD",
+  "timeframe": "2h",
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "fee": 0.0006,
+  "unfilledtimeout": {
+    "entry": 10,
+    "exit": 10,
+    "unit": "minutes"
+  },
+  "order_types": {
+    "entry": "market",
+    "exit": "market",
+    "emergency_exit": "market",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": {
+      "enabled": false,
+      "bids_to_ask_delta": 1
+    }
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "dataformat_ohlcv": "feather",
+  "bot_loop_start_timeout": 60,
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "startup_candle_count": 2400,
+  "bot_name": "MACross-2H-base9",
+  "max_open_trades": 9,
+  "dry_run": true,
+  "dry_run_wallet": 1800,
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {},
+    "ccxt_async_config": {},
+    "pair_whitelist": [
+      "DASH/USDT:USDT",
+      "IOTA/USDT:USDT",
+      "AVAX/USDT:USDT",
+      "LTC/USDT:USDT",
+      "DOT/USDT:USDT",
+      "XLM/USDT:USDT",
+      "BNB/USDT:USDT",
+      "SOL/USDT:USDT",
+      "1INCH/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "macross": {},
+  "macross_pairs": {
+    "DASH/USDT:USDT": {
+      "kind": "ema",
+      "short": 8,
+      "long": 34,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 96
+    },
+    "IOTA/USDT:USDT": {
+      "kind": "wma",
+      "short": 20,
+      "long": 100,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 48
+    },
+    "AVAX/USDT:USDT": {
+      "kind": "ema",
+      "short": 10,
+      "long": 40,
+      "sl_mult": 2.0,
+      "tp_mult": 6.0,
+      "max_bars": 72
+    },
+    "LTC/USDT:USDT": {
+      "kind": "wma",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 96
+    },
+    "DOT/USDT:USDT": {
+      "kind": "sma",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 2.5,
+      "tp_mult": 5.0,
+      "max_bars": 72
+    },
+    "XLM/USDT:USDT": {
+      "kind": "ema",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 2.5,
+      "tp_mult": 5.0,
+      "max_bars": 48
+    },
+    "BNB/USDT:USDT": {
+      "kind": "ema",
+      "short": 8,
+      "long": 34,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 96
+    },
+    "SOL/USDT:USDT": {
+      "kind": "ema",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 3.0,
+      "tp_mult": 6.0,
+      "max_bars": 96
+    },
+    "1INCH/USDT:USDT": {
+      "kind": "ema",
+      "short": 8,
+      "long": 34,
+      "sl_mult": 3.0,
+      "tp_mult": 6.0,
+      "max_bars": 72
+    }
+  },
+  "initial_state": "running",
+  "db_url": "sqlite:////freqtrade/user_data/tradesv3.dryrun.sqlite",
+  "telegram": {
+    "enabled": false,
+    "token": "",
+    "chat_id": ""
+  },
+  "api_server": {
+    "enabled": true,
+    "listen_ip_address": "0.0.0.0",
+    "listen_port": 8080,
+    "verbosity": "error",
+    "enable_openapi": false,
+    "jwt_secret_key": "<REDACTED>",
+    "CORS_origins": [
+      "http://localhost:8126",
+      "https://freq.kos2ai.ru"
+    ],
+    "username": "ft",
+    "password": "<REDACTED>",
+    "ws_token": "<REDACTED>"
+  },
+  "_meta": {
+    "journal": "user-data-ai/strategies/MACross_2h_Research.md §28–§28.1",
+    "constructions": {
+      "DASH/USDT:USDT": "v2b_dash_prev",
+      "IOTA/USDT:USDT": "v2b_iota_r1",
+      "AVAX/USDT:USDT": "v2b_avax_r1",
+      "LTC/USDT:USDT": "v2b_ltc_r2",
+      "DOT/USDT:USDT": "v2b_dot_r1",
+      "XLM/USDT:USDT": "v2b_xlm_prev",
+      "BNB/USDT:USDT": "v2b_bnb_r2",
+      "SOL/USDT:USDT": "v2b_sol_prev",
+      "1INCH/USDT:USDT": "v2b_1inch_r1"
+    },
+    "weights": "равные",
+    "leverage": "x3 (leverage_value движка; бэктест на x3)",
+    "frequi": "https://freq.kos2ai.ru/bot35/ (порт 8126)",
+    "note": "без ML; startup 2400; движок MACrossBaseline_2h с macross_pairs"
+  }
+}

@@ -1,0 +1,30 @@
+name: tc_emaslope_ib_sui
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: ema_slope_angle
+  params:
+    ema_period: 50
+    horizon: 24
+features:
+- multi_timeframe__4h_atr_pct
+- momentum__rsi_21
+- multi_timeframe__1d_atr_pct
+- microstructure__cvd_change_50
+- strategy_metrics__tail_ratio_72
+- smart_money__ob_bull_dist
+- levels__dist_pwl
+- swing_position__swing_pos_120
+- strategy_metrics__calmar_72
+- strategy_metrics__kelly_72
+- smart_money__bos_low_dist_20
+- macd_extended__macd_zscore_50
+- levels__dist_roll120h
+- swing_position__dist_to_low_240
+- smart_money__fvg_bear_count_50
+- microstructure__cvd_change_20
+- microstructure__cvd_rel_20
+- momentum__roc_20
+- trend__ema_dist_200
+- prediction_proxy__ppx_momentum_96

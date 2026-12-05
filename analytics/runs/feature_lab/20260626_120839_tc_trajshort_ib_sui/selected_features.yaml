@@ -1,0 +1,33 @@
+name: tc_trajshort_ib_sui
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: price_trajectory
+  params:
+    mode: slope
+    normalize: true
+    points:
+    - 8
+    - 16
+    - 24
+features:
+- levels__dist_pml
+- time__dom_sin
+- time__hours_to_friday_8utc
+- volatility__atr_ratio_200
+- smart_money__fvg_bear_count_30
+- volatility__bb_width_50
+- volume__mfi_28
+- momentum__cci_21
+- ichimoku__tk_spread
+- strategy_metrics__tail_ratio_72
+- strategy_metrics__ret_kurt_168
+- volume__cmf_20
+- trend__adx_28
+- levels__dist_pwl
+- strategy_metrics__ret_skew_72
+- strategy_metrics__tail_ratio_24
+- levels__dist_round_c
+- levels__dist_pmh
+- time__month_sin

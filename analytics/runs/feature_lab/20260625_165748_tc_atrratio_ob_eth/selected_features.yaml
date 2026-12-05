@@ -1,0 +1,30 @@
+name: tc_atrratio_ob_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- volatility__realized_vol_10
+- strategy_metrics__ret_kurt_168
+- impulse__atr_pct_5
+- volatility__atr_ratio_200
+- levels__dist_round_c
+- smart_money__fvg_bull_count_50
+- time__hours_to_friday_8utc
+- volatility__bb_width_50
+- swing_position__dist_to_high_240
+- impulse__vol_roc_3
+- strategy_metrics__calmar_72
+- microstructure__cvd_change_50
+- momentum__rsi_21
+- multi_timeframe__1d_vs_1h_atr_ratio
+- regime__trend_strength_100
+- volatility__realized_vol_30
+- prediction_proxy__ppx_consensus_96
+- sequence_patterns__trend_structure_10
+- volume__cmf_50
+- strategy_metrics__vov_168

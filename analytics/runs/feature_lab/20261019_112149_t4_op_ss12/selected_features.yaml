@@ -1,0 +1,30 @@
+name: t4_op_ss12
+pair: OP/USDT:USDT
+timeframe: 2h
+timerange: 20230101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 12
+    sl_mult: 3.0
+    mode: margin
+    clip: 6.0
+    tp_mult: 6.0
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_cross_context__adx_28
+- ma_cross_context__pos_in_w2
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__range_w1
+- ma_cross_context__cusum_net_s
+- ma_geometry_ext__ribbon_width
+- ma_geometry__prev_cross_dir
+- ma_cross_context__di_minus
+- ma_geometry__dist_lag1
+- ma_cross_context__dist_high_w1
+- ma_geometry__body
+- ma_cross_context__di_plus
+- ma_cross_context__dist_low_m1
+- ma_cross_context__cusum_rate_96

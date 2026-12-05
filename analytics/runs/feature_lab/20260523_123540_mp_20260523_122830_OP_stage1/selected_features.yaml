@@ -1,0 +1,30 @@
+name: mp_20260523_122830_OP_stage1
+pair: OP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- regime__ret_kurt_50
+- time__hours_to_friday_8utc
+- volume__obv
+- multi_timeframe__4h_atr_pct
+- swing_position__swing_pos_120
+- multi_timeframe__1d_trend
+- macd_extended__signal_zscore_50
+- volume__cmf_50
+- regime__trend_strength_20
+- momentum__stoch_d_9
+- volatility__realized_vol_10
+- ichimoku__senkou_a_vs_b
+- regime__choppiness_14
+- returns__zscore_100
+- time__hour_sin
+- sequence_patterns__outside_bar_density_10
+- regime__trend_strength_100
+- multi_timeframe__1d_atr_pct

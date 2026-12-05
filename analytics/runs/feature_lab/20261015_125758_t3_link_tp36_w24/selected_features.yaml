@@ -1,0 +1,30 @@
+name: t3_link_tp36_w24
+pair: LINK/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 2.0
+    tp_mult: 3.0
+    cost_frac: 0.0012
+    mode: tp_first
+    short: 10
+    long: 40
+    kind: sma
+features:
+- ma_cross_context__rvol_ratio_10_50
+- ma_cross_context__cusum_rate_96
+- ma_geometry__upper_wick
+- ma_geometry__dist_z_50
+- ma_geometry__prev_state_len
+- ma_cross_context__gap_high_w1_m1
+- ma_geometry_ext__dist_reg_r2_10
+- ma_geometry__body_to_range
+- ma_cross_context__pos_in_m1
+- ma_geometry__dist_acc
+- ma_cross_context__cusum_align_f_s
+- ma_geometry__slope_long_20
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__cusum_fill_pos_s

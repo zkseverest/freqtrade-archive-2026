@@ -1,0 +1,29 @@
+name: t2_egld_slf18_w24
+pair: EGLD/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 18
+    sl_mult: 2.5
+    mode: sl_first
+    tp_mult: 6.0
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_cross_context__bb_width_20
+- ma_cross_context__dist_high_w2
+- ma_cross_context__gap_low_w1_m1
+- ma_geometry__dist_std_20
+- ma_geometry__slope_short_r2_10
+- ma_geometry__dist_max_20
+- ma_geometry__dist_pct_rank_200
+- ma_geometry__bar_range
+- ma_cross_context__cusum_bars_since_f
+- ma_cross_context__adx_change_1
+- ma_cross_context__cusum_bars_since_s
+- ma_geometry__lower_wick
+- ma_geometry__slope_short_streak
+- ma_geometry__n_cross_100

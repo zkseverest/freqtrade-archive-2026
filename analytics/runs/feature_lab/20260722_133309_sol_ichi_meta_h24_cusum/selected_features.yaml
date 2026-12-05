@@ -1,0 +1,26 @@
+name: sol_ichi_meta_h24_cusum
+pair: SOL/USDT:USDT
+timeframe: 1h
+timerange: 20230101-20250101
+target:
+  module: ichimoku_meta_outcome
+  params:
+    horizon: 24
+    sl_mult: 1.5
+    tp_mult: 3.0
+features:
+- regime__ret_skew_50
+- strategy_metrics__vov_168
+- strategy_metrics__tail_ratio_168
+- strategy_metrics__max_dd_24
+- regime__ret_kurt_50
+- strategy_metrics__max_dd_168
+- volatility__realized_vol_60
+- time__month_cos
+- strategy_metrics__ret_skew_168
+- strategy_metrics__vov_72
+- time__dom_sin
+- strategy_metrics__max_dd_72
+- strategy_metrics__ret_kurt_72
+- strategy_metrics__ret_kurt_168
+- volatility__realized_vol_10

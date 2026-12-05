@@ -1,0 +1,34 @@
+name: mp_20260523_122830_BNB_ppr_long
+pair: BNB/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- sequence_patterns__dir_signature_8
+- regime__vol_regime
+- volume__eom_14
+- swing_position__dist_to_low_120
+- momentum__cci_21
+- volatility__bb_width_20
+- multi_timeframe__1d_atr_pct
+- returns__logret_lag_2
+- momentum__cci_28
+- time__dom_cos
+- multi_timeframe__4h_price_vs_ema200
+- volume__vol_zscore_100
+- sequence_patterns__inside_bar_density_10
+- returns__zscore_20
+- multi_timeframe__1d_vs_1h_atr_ratio
+- sequence_patterns__range_expansion_10_50
+- swing_position__dist_to_low_8
+- regime__trend_strength_100
+- returns__logret_lag_5
+- macd_extended__divergence_10
+- regime__choppiness_28
+- swing_position__swing_pos_16

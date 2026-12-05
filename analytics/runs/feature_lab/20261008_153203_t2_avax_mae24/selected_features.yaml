@@ -1,0 +1,29 @@
+name: t2_avax_mae24
+pair: AVAX/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 24
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry__approach_gap
+- ma_cross_context__dist_high_w2
+- ma_geometry__dist_pct_rank_200
+- ma_geometry__upper_wick
+- ma_geometry__close_pos_in_bar
+- ma_geometry_ext__bars_since_px_cross_long
+- ma_cross_context__cusum_bars_since_f
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__di_agree_dir
+- ma_geometry__slope_long_10
+- ma_geometry__lower_wick
+- ma_geometry__prev_state_len
+- ma_geometry__dist_lag1

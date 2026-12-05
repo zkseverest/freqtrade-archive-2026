@@ -1,0 +1,29 @@
+name: t2_doge_mae6
+pair: DOGE/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 6
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_cross_context__dist_high_w2
+- ma_geometry_ext__slope_rank_short_100
+- ma_geometry__dist_std_20
+- ma_cross_context__bars_since_low_w1
+- ma_geometry__dist
+- ma_cross_context__di_ratio
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__squeeze_age
+- ma_geometry_ext__px_vs_xlong
+- ma_cross_context__adx_14
+- ma_cross_context__cusum_net_f
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__parkinson_20

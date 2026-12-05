@@ -1,0 +1,30 @@
+name: t4_sui_r24
+pair: SUI/USDT:USDT
+timeframe: 2h
+timerange: 20240101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 24
+    sl_mult: 3.0
+    tp_mult: 8.0
+    cost_frac: 0.0012
+    mode: r
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_cross_context__dist_high_w2
+- ma_cross_context__adx_rank_200
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__pos_in_w2
+- ma_geometry__n_cross_100
+- ma_geometry_ext__bars_to_cross_est
+- ma_cross_context__dist_low_w2
+- ma_cross_context__adx_change_1
+- ma_cross_context__rvol_20
+- ma_cross_context__dist_low_w1
+- ma_geometry__dist_z_50
+- ma_cross_context__cusum_net_f
+- ma_geometry_ext__bars_since_px_cross_short
+- ma_cross_context__dist_high_w1

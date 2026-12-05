@@ -1,0 +1,193 @@
+{
+ "bot_name": "zst_m_p14_m3_f15_to_bk",
+ "max_open_trades": 1,
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 0.99,
+ "dry_run": true,
+ "dry_run_wallet": 10000,
+ "fiat_display_currency": "USD",
+ "timeframe": "2h",
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "fee": 0.0006,
+ "unfilledtimeout": {
+  "entry": 10,
+  "exit": 10,
+  "unit": "minutes"
+ },
+ "order_types": {
+  "entry": "market",
+  "exit": "market",
+  "emergency_exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1,
+  "price_last_balance": 0.0,
+  "check_depth_of_market": {
+   "enabled": false,
+   "bids_to_ask_delta": 1
+  }
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {},
+  "ccxt_async_config": {},
+  "pair_whitelist": [
+   "ZEC/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "dataformat_ohlcv": "feather",
+ "bot_loop_start_timeout": 60,
+ "initial_state": "stopped",
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "macross": {
+  "kind": "ema",
+  "short": 5,
+  "long": 20,
+  "sl_mult": 3.0,
+  "tp_mult": 6.0,
+  "max_bars": 72,
+  "gate": "score",
+  "pred_quantile": 0.4,
+  "pred_window": 100,
+  "pred_min_events": 15,
+  "feature_bars_scale": 1,
+  "features_use_pair_cross": true,
+  "cost_frac": 0.0012,
+  "label_bars": 12,
+  "thr_mask_do_predict": true,
+  "score_lam": 0.0,
+  "sizing": {
+   "wtrend": {
+    "up": 2.0,
+    "down": 0.5
+   }
+  },
+  "intra": {
+   "enabled": true,
+   "pullback_atr": 0.35,
+   "target_atr": 2.0,
+   "trigger": "rate"
+  },
+  "leverage": 3,
+  "st": {
+   "period": 14,
+   "mult": 3.0,
+   "act": "mfe:1.5",
+   "tp": "off",
+   "bar": "keep"
+  }
+ },
+ "freqai": {
+  "enabled": true,
+  "identifier": "zst_m_p14_m3_f15_to_bk",
+  "train_period_days": 365,
+  "backtest_period_days": 14,
+  "live_retrain_hours": 336,
+  "fit_live_predictions_candles": 0,
+  "purge_old_models": 2,
+  "macross_feature_blocks": [
+   "geometry",
+   "ext",
+   "context"
+  ],
+  "macross_sample_weight_multiplier": 30,
+  "feature_parameters": {
+   "include_timeframes": [
+    "2h"
+   ],
+   "include_corr_pairlist": [],
+   "label_period_candles": 12,
+   "include_shifted_candles": 0,
+   "indicator_periods_candles": [
+    1
+   ],
+   "DI_threshold": 0,
+   "weight_factor": 0,
+   "principal_component_analysis": false,
+   "use_SVM_to_remove_outliers": false,
+   "noise_standard_deviation": 0,
+   "plot_feature_importances": 0
+  },
+  "data_split_parameters": {
+   "test_size": 0.15,
+   "shuffle": false
+  },
+  "model_training_parameters": {
+   "n_estimators": 400,
+   "learning_rate": 0.02,
+   "max_depth": 6,
+   "min_child_weight": 10,
+   "subsample": 0.7,
+   "colsample_bytree": 0.7,
+   "gamma": 0,
+   "reg_alpha": 0.5,
+   "reg_lambda": 2.0,
+   "tree_method": "hist",
+   "n_jobs": 2,
+   "verbosity": 0,
+   "seed": 42
+  },
+  "macross_heads": [
+   "mae",
+   "sl"
+  ],
+  "macross_head_cols": {
+   "&-mae": [
+    "%-ma_cross_context__atr_change_10",
+    "%-ma_geometry__px_vs_long_pct",
+    "%-ma_geometry__dist_lag3",
+    "%-ma_geometry__body",
+    "%-ma_cross_context__atr_ratio_7_28",
+    "%-ma_geometry_ext__curv_short_5",
+    "%-ma_geometry__approach_gap",
+    "%-ma_cross_context__bb_width_20",
+    "%-ma_cross_context__vol_rank_200",
+    "%-ma_geometry__dist_min_20",
+    "%-ma_geometry__dist_std_20",
+    "%-ma_geometry_ext__px_above_short_frac_20",
+    "%-ma_cross_context__dist_high_w2",
+    "%-ma_cross_context__cusum_bars_since_f"
+   ],
+   "&-sl": [
+    "%-ma_cross_context__atr_change_10",
+    "%-ma_geometry__px_vs_long_pct",
+    "%-ma_geometry__dist_lag3",
+    "%-ma_geometry__body",
+    "%-ma_cross_context__atr_ratio_7_28",
+    "%-ma_geometry_ext__curv_short_5",
+    "%-ma_geometry__approach_gap",
+    "%-ma_cross_context__bb_width_20",
+    "%-ma_cross_context__vol_rank_200",
+    "%-ma_geometry__dist_min_20",
+    "%-ma_geometry__dist_std_20",
+    "%-ma_geometry_ext__px_above_short_frac_20",
+    "%-ma_cross_context__dist_high_w2",
+    "%-ma_cross_context__cusum_bars_since_f"
+   ]
+  },
+  "label_period_candles": 12
+ },
+ "startup_candle_count": 2400,
+ "position_adjustment_enable": true
+}

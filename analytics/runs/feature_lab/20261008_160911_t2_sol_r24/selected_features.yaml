@@ -1,0 +1,30 @@
+name: t2_sol_r24
+pair: SOL/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 24
+    sl_mult: 3.0
+    tp_mult: 6.0
+    cost_frac: 0.0012
+    mode: r
+    short: 12
+    long: 48
+    kind: ema
+features:
+- ma_geometry__slope_long_r2_20
+- ma_geometry__upper_wick
+- ma_cross_context__cusum_net_f
+- ma_geometry_ext__ribbon_width
+- ma_cross_context__range_w1
+- ma_geometry__dist_std_20
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__parkinson_20
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__vol_rank_200
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry__dist_lag1
+- ma_geometry_ext__px_vs_mid
+- ma_geometry__dist_min_20

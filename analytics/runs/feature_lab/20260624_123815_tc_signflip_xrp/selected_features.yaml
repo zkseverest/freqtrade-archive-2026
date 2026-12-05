@@ -1,0 +1,29 @@
+name: tc_signflip_xrp
+pair: XRP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: sign_flip_rate
+  params:
+    horizon: 24
+features:
+- prediction_proxy__ppx_uncertainty_96
+- strategy_metrics__calmar_168
+- prediction_proxy__ppx_consensus_96
+- strategy_metrics__ret_kurt_72
+- returns__ret_lag_13
+- volume__obv
+- swing_position__dist_to_low_120
+- smart_money__fvg_bull_count_50
+- multi_timeframe__4h_price_vs_ema200
+- microstructure__cvd_change_50
+- speed__move_speed_atr_12
+- macd_extended__price_macd_corr_20
+- divergence__div_corr_rsi14_20
+- returns__logret_lag_3
+- prediction_proxy__ppx_flip_rate_24
+- prediction_proxy__ppx_momentum_96
+- trend__dmn_14
+- swing_position__dist_to_low_240
+- sequence_patterns__trend_structure_5
+- strategy_metrics__win_rate_72

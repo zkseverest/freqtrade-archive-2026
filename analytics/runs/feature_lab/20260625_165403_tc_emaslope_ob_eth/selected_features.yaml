@@ -1,0 +1,28 @@
+name: tc_emaslope_ob_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: ema_slope_angle
+  params:
+    ema_period: 50
+    horizon: 24
+features:
+- ichimoku__chikou_dist
+- smart_money__fvg_bear_resist_dist
+- returns__cum_ret_50
+- prediction_proxy__ppx_consensus_96
+- swing_position__swing_pos_48
+- levels__dist_pdh
+- smart_money__eql_dist_50
+- regime__ret_skew_50
+- strategy_metrics__tail_ratio_168
+- volume__mfi_28
+- strategy_metrics__win_rate_24
+- levels__dist_pdl
+- time__dom_cos
+- strategy_metrics__max_dd_24
+- smart_money__bos_low_dist_10
+- trend__dmn_14
+- ichimoku__tk_spread
+- multi_timeframe__4h_price_vs_ema200

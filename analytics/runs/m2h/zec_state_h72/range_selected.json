@@ -1,0 +1,49 @@
+{
+ "pair": "ZEC",
+ "horizon": 72,
+ "target": "range",
+ "features": [
+  "regime_ext__vol_rank_90d",
+  "regime_ext__vol_rank_365d",
+  "ma_cross_context__parkinson_20",
+  "volatility__realized_vol_60",
+  "time__dom_sin",
+  "tsmom_slow__dist_52w_high",
+  "time__dom_cos",
+  "regime_ext__vr_2_120",
+  "changepoint__cusum_h12_bars_since",
+  "swing_position__dist_to_low_240",
+  "changepoint__cusum_obv_asym",
+  "levels__dist_pwh"
+ ],
+ "yearly": [
+  {
+   "year": 2023,
+   "n_train": 6516,
+   "n_test": 4380,
+   "score": 0.20081664049664533,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2024,
+   "n_train": 10896,
+   "n_test": 4392,
+   "score": 0.27833076602192874,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2025,
+   "n_train": 15288,
+   "n_test": 4380,
+   "score": 0.3265582382869619,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2026,
+   "n_train": 19668,
+   "n_test": 2834,
+   "score": 0.16426695882297349,
+   "share_flag_p50": 0.5
+  }
+ ]
+}

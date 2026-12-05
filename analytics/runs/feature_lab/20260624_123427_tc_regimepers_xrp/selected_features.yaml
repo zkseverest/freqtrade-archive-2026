@@ -1,0 +1,28 @@
+name: tc_regimepers_xrp
+pair: XRP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: regime_persistence
+  params:
+    ema_fast: 50
+    ema_slow: 200
+    horizon: 24
+features:
+- volume__mfi_14
+- swing_position__swing_pos_240
+- prediction_proxy__ppx_consensus_96
+- speed__move_efficiency_24
+- regime__ret_skew_50
+- prediction_proxy__ppx_momentum_12
+- strategy_metrics__kelly_168
+- strategy_metrics__calmar_168
+- swing_position__dist_to_high_240
+- impulse__mom_atr_3
+- prediction_proxy__ppx_uncertainty_12
+- multi_timeframe__1d_trend
+- regime__trend_strength_50
+- smart_money__eqh_count_50
+- strategy_metrics__ret_skew_72
+- levels__dist_pmh
+- sequence_patterns__same_dir_count_5

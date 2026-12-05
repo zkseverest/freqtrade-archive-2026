@@ -1,0 +1,30 @@
+name: dta_pp_atrratio_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- volatility__atr_ratio_200
+- divergence__div_corr_rsi14_20
+- impulse__rv_ratio_5_20
+- volatility__bb_width_20
+- levels__dist_frac_l
+- multi_timeframe__1d_trend
+- levels__dist_pmh
+- time__hour_cos
+- levels__dist_pml
+- time__hours_to_friday_8utc
+- momentum__cci_21
+- multi_timeframe__1d_atr_pct
+- volume__cmf_50
+- strategy_metrics__tail_ratio_72
+- regime__vol_regime
+- levels__dist_roll24l
+- sequence_patterns__dir_signature_4
+- prediction_proxy__ppx_consensus_48
+- strategy_metrics__cur_dd_168
+- strategy_metrics__ret_skew_168

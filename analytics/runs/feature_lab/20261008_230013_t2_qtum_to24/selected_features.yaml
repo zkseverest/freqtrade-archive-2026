@@ -1,0 +1,30 @@
+name: t2_qtum_to24
+pair: QTUM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 24
+    sl_mult: 1.5
+    tp_mult: 3.0
+    cost_frac: 0.0012
+    mode: timeout
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_cross_context__natr_14
+- ma_cross_context__vol_rank_200
+- ma_cross_context__adx_change_1
+- ma_geometry__bar_range
+- ma_geometry__dist_acc
+- ma_cross_context__cusum_net_s
+- ma_cross_context__parkinson_20
+- ma_cross_context__pos_in_w2
+- ma_cross_context__adx_fast_slow
+- ma_geometry__dist_z_50
+- ma_cross_context__cusum_bars_since_f
+- ma_geometry_ext__px_vs_mid
+- ma_geometry__dist_min_20
+- ma_cross_context__dist_high_m1

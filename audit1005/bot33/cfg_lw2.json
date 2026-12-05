@@ -1,0 +1,143 @@
+{
+ "bot_name": "a1005_bot33",
+ "max_open_trades": 4,
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 0.99,
+ "dry_run": true,
+ "dry_run_wallet": 2457,
+ "timeframe": "4h",
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "fee": 0.0006,
+ "unfilledtimeout": {
+  "entry": 10,
+  "exit": 10,
+  "unit": "minutes"
+ },
+ "order_types": {
+  "entry": "market",
+  "exit": "market",
+  "emergency_exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1,
+  "price_last_balance": 0.0,
+  "check_depth_of_market": {
+   "enabled": false,
+   "bids_to_ask_delta": 1
+  }
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {},
+  "ccxt_async_config": {},
+  "pair_whitelist": [
+   "ADA/USDT:USDT",
+   "AVAX/USDT:USDT",
+   "DASH/USDT:USDT",
+   "ATOM/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "dataformat_ohlcv": "feather",
+ "bot_loop_start_timeout": 60,
+ "macross": {
+  "leverage": 10
+ },
+ "position_adjustment_enable": true,
+ "startup_candle_count": 2300,
+ "config_files": [
+  "/freqtrade/user_data/configs/pairs/cd6_ada_k075m15.json"
+ ],
+ "macross_pairs": {
+  "ADA/USDT:USDT": {
+   "kind": "ema",
+   "short": 5,
+   "long": 20,
+   "sl_mult": 1.5,
+   "tp_mult": 3.0,
+   "max_bars": 12,
+   "dtrend_gate": {
+    "max_q": 0.75
+   },
+   "runner_mode": "trailc",
+   "runner_trail_atr": 3.0,
+   "runner_cap_bars": 90,
+   "intra": {
+    "enabled": true,
+    "trigger": "closed_bar",
+    "pullback_atr": 0.75,
+    "target_atr": 1.5
+   }
+  },
+  "AVAX/USDT:USDT": {
+   "kind": "ema",
+   "short": 5,
+   "long": 20,
+   "sl_mult": 1.5,
+   "tp_mult": 3.0,
+   "max_bars": 36,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 3.0,
+   "runner_cap_bars": 90
+  },
+  "DASH/USDT:USDT": {
+   "kind": "ema",
+   "short": 5,
+   "long": 20,
+   "sl_mult": 2.0,
+   "tp_mult": 4.0,
+   "max_bars": 36,
+   "sizing": {
+    "wtrend": {
+     "up": 1.75,
+     "down": 0.5
+    }
+   }
+  },
+  "ATOM/USDT:USDT": {
+   "kind": "ema",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 1.0,
+   "tp_mult": 3.0,
+   "max_bars": 36,
+   "intra": {
+    "enabled": true,
+    "trigger": "closed_bar",
+    "pullback_atr": 0.5,
+    "target_atr": 1.5
+   }
+  }
+ },
+ "_meta": {
+  "journal": "user-data-ai/strategies/MACross_SixPairs_Research.md §13 (портфельный бот)",
+  "pairs": "ADA/AVAX/DASH/ATOM 4h, конструкции пер-парно в macross_pairs",
+  "constructions": "ADA s1.5/3x12+q75+tc30+интра0.75/1.5 · AVAX s1.5/3x36+tc30 · DASH-wa s2/4x36+wtrend1.75/0.5 · ATOM e10/50 s1/3x36+интра0.5/1.5",
+  "backtest": "портфель x10: SIS 2022-25 +11399, PF 1.46, maxDD 1781 (73% депо); x3-версия +3405.5/1.47/568; регрессия pfr 40/40 бит-в-бит",
+  "mot": "4 (решение пользователя 08.09)",
+  "frequi": "https://freq.kos2ai.ru/bot33/",
+  "note": "startup_candle_count 2300 обязателен (dtrend-гейт ADA + недельный сайзинг DASH); БЕЗ ML",
+  "leverage": "x10 через macross.leverage (решение пользователя 08.09); бэктест x10: SIS +11399, PF 1.46, maxDD 1781, 16 ликвидаций (12 DASH-wa)",
+  "deposit": "2457 = пик маржи 675 + буфер maxDD 1781 (расчёт pf4lev10 07.09)"
+ },
+ "timerange": "20260908-20261005",
+ "r1005_stop_ref_open": true
+}

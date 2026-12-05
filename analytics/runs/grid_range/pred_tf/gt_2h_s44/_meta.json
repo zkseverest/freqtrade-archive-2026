@@ -1,0 +1,131 @@
+{
+ "id": "gt_2h_s44",
+ "tf": "2h",
+ "heads": [
+  "mae_16",
+  "maes_16",
+  "rg_k6t",
+  "rg_gwt"
+ ],
+ "set": "P",
+ "set_for": {},
+ "cadence": 30,
+ "train_days": 365,
+ "wmult": 1.0,
+ "sub": 1.0,
+ "mask_base": "any",
+ "masks": {
+  "mae_16": "m_any_l",
+  "maes_16": "m_any_s",
+  "rg_k6t": "m_k6t",
+  "rg_gwt": "m_gwt"
+ },
+ "seed": 44,
+ "threads": 3,
+ "start": "2021-07-01",
+ "end": "2026-10-01",
+ "pairs": 10,
+ "windows": 64,
+ "windows_total": 64,
+ "sec_per_window": 2.567767895758152,
+ "secs_total": 165.50338125228882,
+ "features": 40,
+ "head_feats": {
+  "mae_16": [
+   "time__hours_to_friday_8utc",
+   "volatility__realized_vol_60",
+   "trend__dmp_14",
+   "mr_geometry__htf_slope",
+   "grid_geometry__atr_pct",
+   "grid_geometry__g_pos",
+   "time__dow_cos",
+   "grid_geometry__vol_rank_365",
+   "mr_geometry__htf_age",
+   "microstructure__vwap_dist_24",
+   "volatility__vol_percentile_200",
+   "grid_geometry__g_age",
+   "volatility__bb_width_20",
+   "regime_ext__vr_2_120",
+   "regime_ext__vr_4_120"
+  ],
+  "maes_16": [
+   "mr_geometry__htf_slope",
+   "trend__dmp_14",
+   "time__hours_to_friday_8utc",
+   "volatility__realized_vol_60",
+   "grid_geometry__cs_dn_age",
+   "regime_ext__vol_of_vol_50",
+   "grid_geometry__dist_val_atr",
+   "grid_geometry__va_width_atr",
+   "grid_geometry__g_age",
+   "grid_geometry__pierce_bb_lo_atr",
+   "grid_geometry__g_pos",
+   "changepoint__cusum_gap_fast_slow",
+   "trend__ema_spread_20_50",
+   "time__dom_sin",
+   "mr_geometry__htf_age"
+  ],
+  "rg_k6t": [
+   "time__dom_sin",
+   "momentum__roc_5",
+   "microstructure__true_range_rel",
+   "grid_geometry__atr_pct",
+   "regime_ext__past_range_atr_36",
+   "time__hours_to_friday_8utc",
+   "regime_ext__hurst_100",
+   "volatility__atr_ratio_200",
+   "momentum__cci_21",
+   "microstructure__wick_asym_12",
+   "grid_geometry__reentry_up_age",
+   "volatility__realized_vol_60",
+   "trend__ema_dist_10",
+   "grid_geometry__vol_rank_365",
+   "grid_geometry__vdecay"
+  ],
+  "rg_gwt": [
+   "microstructure__true_range_rel",
+   "volatility__realized_vol_10",
+   "regime_ext__vr_4_120",
+   "volatility__realized_vol_30",
+   "grid_geometry__g_age",
+   "regime_ext__past_range_atr_36",
+   "volatility__bb_width_20",
+   "grid_geometry__cs_dn_age",
+   "volatility__gk_vol_30",
+   "grid_geometry__in_va_age",
+   "regime_ext__ncross_120",
+   "trend__ema_dist_200",
+   "trend__macd_hist"
+  ]
+ },
+ "rows_med": {
+  "mae_16": 43640.0,
+  "maes_16": 43640.0,
+  "rg_k6t": 201.0,
+  "rg_gwt": 258.5
+ },
+ "windows_trained": {
+  "mae_16": 64,
+  "maes_16": 64,
+  "rg_k6t": 1,
+  "rg_gwt": 28
+ },
+ "purge_gap_bars": {
+  "mae_16": {
+   "min": 17.0,
+   "label_horizon_bars": 16.0
+  },
+  "maes_16": {
+   "min": 17.0,
+   "label_horizon_bars": 16.0
+  },
+  "rg_k6t": {
+   "min": 52.0,
+   "label_horizon_bars": 48.0
+  },
+  "rg_gwt": {
+   "min": 49.0,
+   "label_horizon_bars": 48.0
+  }
+ }
+}

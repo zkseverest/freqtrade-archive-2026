@@ -1,0 +1,27 @@
+name: mp_20260523_122830_XMR_stage1
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- time__hour_cos
+- regime__ret_kurt_50
+- regime__trend_strength_100
+- swing_position__dist_to_high_240
+- volume__obv
+- volatility__bb_width_20
+- volatility__bb_width_50
+- regime__choppiness_14
+- multi_timeframe__4h_ema_dist_20
+- multi_timeframe__4h_adx
+- volume__eom_14
+- sequence_patterns__hl_count_5
+- volume__cmf_50
+- returns__autocorr_1_50
+- volatility__gk_vol_30

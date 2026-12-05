@@ -1,0 +1,29 @@
+name: pp_near_ch_slf12
+pair: NEAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 12
+    sl_mult: 2.0
+    mode: sl_first
+    tp_mult: 5.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_cross_context__dist_low_w2
+- ma_geometry__close_pos_in_bar
+- ma_geometry__dist_pct_rank_200
+- ma_cross_context__bars_since_high_w1
+- ma_cross_context__range_w1
+- ma_cross_context__range_m1_over_w1
+- ma_geometry_ext__short_vs_mid
+- ma_geometry_ext__px_vs_xlong
+- ma_geometry__slope_short_r2_10
+- ma_geometry_ext__curv_long_10
+- ma_cross_context__vol_x_adx
+- ma_cross_context__adx_fast_slow
+- ma_geometry__n_cross_100
+- ma_geometry__dist_max_20

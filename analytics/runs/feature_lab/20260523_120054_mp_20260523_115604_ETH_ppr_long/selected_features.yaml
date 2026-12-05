@@ -1,0 +1,38 @@
+name: mp_20260523_115604_ETH_ppr_long
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- swing_position_pca_pc2
+- sequence_patterns_agg_mean
+- multi_timeframe_pca_pc2
+- returns_agg_min
+- time_agg_range
+- momentum_agg_min
+- regime_pca_pc1
+- volume_pca_pc1
+- macd_extended_pca_pc1
+- ichimoku_agg_range
+- regime_agg_max
+- swing_position_agg_min
+- sequence_patterns_pca_pc1
+- volume_agg_min
+- microstructure_agg_min
+- momentum_agg_max
+- volatility_pca_pc1
+- sequence_patterns_agg_std
+- regime_pca_pc2
+- swing_position_agg_mean
+- time_pca_pc1
+- multi_timeframe_agg_min
+- multi_timeframe_agg_range
+- volatility_agg_min
+- trend_pca_pc2
+- macd_extended_agg_min

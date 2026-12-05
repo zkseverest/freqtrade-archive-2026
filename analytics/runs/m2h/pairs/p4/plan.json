@@ -1,0 +1,485 @@
+{
+ "IOTA": {
+  "A": {
+   "src": "pp3_iota_sl24_c30",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  },
+  "B": {
+   "src": "pp3b_iota_ch_D_r36c25_m6c25",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  }
+ },
+ "HBAR": {
+  "A": {
+   "src": "pp3x_hbar_r36_c50",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  },
+  "B": {
+   "src": "pp3b_hbar_ch_D_r36c50_m12c25",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  }
+ },
+ "BCH": {
+  "A": {
+   "src": "pp3_bch_sl24_c20",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  },
+  "B": {
+   "src": "pp3b_bch_ch_E_argmax24_c50",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  }
+ },
+ "DOT": {
+  "A": {
+   "src": "pp3_dot_sl12_c40",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  },
+  "B": {
+   "src": "pp3c_pp3b_dot_ch_D_tp36c40_m12c25_tr540",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  }
+ },
+ "NEAR": {
+  "A": {
+   "src": "pp3_near_mae12_c70",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  },
+  "B": {
+   "src": "pp3c_pp3b_near_ch_D_r24c25_m12c50_vs67",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  }
+ },
+ "BAND": {
+  "A": {
+   "src": "pp3_band_r24_c25",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  },
+  "B": {
+   "src": "pp3b_band_ch_D_r24c25_m6c25",
+   "axes": [
+    "S",
+    "I",
+    "X"
+   ]
+  }
+ },
+ "combos": {
+  "BAND": {
+   "A": {
+    "S": {
+     "wtrend": {
+      "up": 3.0,
+      "down": 0.25
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.25,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "mb": [
+     96,
+     72
+    ],
+    "X": {},
+    "_points": {
+     "S": "w3_0.25",
+     "I": "i0.15m3r",
+     "X": "tt0.25"
+    }
+   },
+   "B": {
+    "S": null,
+    "I": {
+     "enabled": true,
+     "pullback_atr": 0.15,
+     "target_atr": 3.0,
+     "trigger": "rate"
+    },
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.25,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "mb": [
+     96,
+     72
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "v1.5_1_0.5",
+     "I": "i0.15m3r",
+     "X": "tt0.25"
+    }
+   }
+  },
+  "BCH": {
+   "A": {
+    "S": {
+     "wtrend": {
+      "up": 3.0,
+      "down": 0.25
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.5,
+     "target_atr": 0.75,
+     "trigger": "rate"
+    },
+    "mb": [
+     96,
+     72
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "w3_0.25",
+     "I": "i0.25m2c",
+     "X": "tt0.25"
+    }
+   },
+   "B": {
+    "S": {
+     "vol": {
+      "lo": 0.5,
+      "mid": 1.0,
+      "hi": 2.0
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.5,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "mb": [
+     96,
+     48
+    ],
+    "X": {
+     "runner_mode": "trailc",
+     "runner_trail_atr": 4.0
+    },
+    "_points": {
+     "S": "v0.5_1_2",
+     "I": "i0.35m3r",
+     "X": "tr4"
+    }
+   }
+  },
+  "DOT": {
+   "A": {
+    "S": {
+     "wtrend": {
+      "up": 1.5,
+      "down": 1.0
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.25,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "mb": [
+     72,
+     96
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "w1.5_1",
+     "I": "i0.15m3r",
+     "X": "tt0.25"
+    }
+   },
+   "B": {
+    "S": {
+     "wtrend": {
+      "up": 2.0,
+      "down": 0.25
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.75,
+     "target_atr": 1.5,
+     "trigger": "rate"
+    },
+    "mb": [
+     96,
+     120
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "w2_0.25",
+     "I": "i1m2c",
+     "X": "tt0.25"
+    }
+   }
+  },
+  "HBAR": {
+   "A": {
+    "S": {
+     "natr_target": 0.03
+    },
+    "I": {
+     "enabled": true,
+     "pullback_atr": 0.25,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.15,
+     "target_atr": 3.0,
+     "trigger": "rate"
+    },
+    "mb": [
+     72,
+     120
+    ],
+    "X": {
+     "runner_mode": "trailc",
+     "runner_trail_atr": 5.0
+    },
+    "_points": {
+     "S": "n0.03",
+     "I": "i0.25m2c",
+     "X": "tr5"
+    }
+   },
+   "B": {
+    "S": {
+     "wtrend": {
+      "up": 2.0,
+      "down": 0.25
+     }
+    },
+    "I": {
+     "enabled": true,
+     "pullback_atr": 0.25,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.15,
+     "target_atr": 1.5,
+     "trigger": "rate"
+    },
+    "mb": [
+     72,
+     120
+    ],
+    "X": {
+     "runner_mode": "trailc",
+     "runner_trail_atr": 4.0
+    },
+    "_points": {
+     "S": "w2_0.25",
+     "I": "i0.25m2c",
+     "X": "tr4"
+    }
+   }
+  },
+  "IOTA": {
+   "A": {
+    "S": {
+     "wtrend": {
+      "up": 2.0,
+      "down": 0.25
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.15,
+     "target_atr": 3.0,
+     "trigger": "rate"
+    },
+    "mb": [
+     72,
+     120
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "w2_0.25",
+     "I": "i0.25m1c",
+     "X": "tt0.25"
+    }
+   },
+   "B": {
+    "S": {
+     "wtrend": {
+      "up": 2.0,
+      "down": 0.25
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.35,
+     "target_atr": 1.5,
+     "trigger": "rate"
+    },
+    "mb": [
+     72,
+     120
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "w2_0.25",
+     "I": "i0.25m1c",
+     "X": "tt0.25"
+    }
+   }
+  },
+  "NEAR": {
+   "A": {
+    "S": {
+     "wtrend": {
+      "up": 0.5,
+      "down": 2.0
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.5,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "mb": [
+     72,
+     120
+    ],
+    "X": {
+     "tp_trail_atr": 0.25
+    },
+    "_points": {
+     "S": "w0.5_2",
+     "I": "i0.35m3r",
+     "X": "tt0.25"
+    }
+   },
+   "B": {
+    "S": {
+     "wtrend": {
+      "up": 2.0,
+      "down": 0.25
+     }
+    },
+    "I": null,
+    "I2": {
+     "enabled": true,
+     "pullback_atr": 0.25,
+     "target_atr": 2.0,
+     "trigger": "closed_bar"
+    },
+    "mb": [
+     120,
+     96
+    ],
+    "X": {
+     "runner_mode": "trailc",
+     "runner_trail_atr": 3.0
+    },
+    "_points": {
+     "S": "w2_0.25",
+     "I": "i0.25m3r",
+     "X": "tr3"
+    }
+   }
+  }
+ },
+ "_combos_note": "01.10.2026 директор: комбо из p4screen --evals pp4a1+pp4a2 (без pp4d — вариант (б) до решения пользователя по эскалации 30.09 16:15); S/I = null, если у оси нет точки выше носителя при PF мин ≥ носителя",
+ "seeds": [
+  "pp4b_band_B_c1",
+  "pp4b_band_A_c2",
+  "pp4b_band_B_c3",
+  "pp4b_band_B_c7",
+  "pp4b_bch_B_c5",
+  "pp4b_bch_B_c9",
+  "pp4b_bch_B_c10",
+  "pp4b_bch_B_c2",
+  "pp4b_dot_B_c3",
+  "pp4b_dot_B_c4",
+  "pp4b_dot_B_c1",
+  "pp4b_dot_B_c2",
+  "pp4b_hbar_B_c2",
+  "pp4b_hbar_B_c9",
+  "pp4b_hbar_B_c5",
+  "pp4b_hbar_A_c2",
+  "pp4b_iota_A_c1",
+  "pp4b_iota_A_c5",
+  "pp4b_iota_B_c1",
+  "pp4b_iota_B_c3",
+  "pp4b_near_B_c6",
+  "pp4b_near_B_c11",
+  "pp4b_near_B_c3",
+  "pp4b_near_B_c10"
+ ]
+}

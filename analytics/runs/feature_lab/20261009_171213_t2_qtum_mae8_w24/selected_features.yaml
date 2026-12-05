@@ -1,0 +1,29 @@
+name: t2_qtum_mae8_w24
+pair: QTUM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 8
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 5
+    long: 20
+    kind: sma
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__pos_in_w1
+- ma_geometry__dist_pct_rank_200
+- ma_cross_context__atr_change_10
+- ma_cross_context__bb_width_20
+- ma_geometry__body
+- ma_geometry__dist_acc
+- ma_geometry__dist_lag5
+- ma_cross_context__dist_low_m1
+- ma_cross_context__di_minus
+- ma_geometry__close_pos_in_bar
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__pos_in_m1
+- ma_cross_context__vol_x_adx

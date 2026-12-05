@@ -1,0 +1,520 @@
+{
+ "series": {
+  "F1а": {
+   "tf": "1h",
+   "nodes": "h_4s1",
+   "node": 0,
+   "ref": "h_6m1:0"
+  },
+  "F1аП": {
+   "tf": "1h",
+   "nodes": "h_4s1",
+   "node": 0,
+   "pause": "sh:pr:K3:W24:win:s",
+   "ref": "h_14_1h:4"
+  },
+  "F1аL": {
+   "tf": "1h",
+   "nodes": "p_3_1h",
+   "node": 4,
+   "ref": "p_3_1h:4"
+  },
+  "F1аML": {
+   "tf": "1h",
+   "nodes": "p_10s_1h",
+   "node": 2,
+   "pred": "gp_1h_s42",
+   "ref": "p_10s42:2"
+  },
+  "К1": {
+   "tf": "2h",
+   "nodes": "h_1_2",
+   "node": 0,
+   "ref": "p_0c2:0"
+  },
+  "F4в": {
+   "tf": "4h",
+   "nodes": "h_4s4",
+   "node": 1,
+   "ref": "h_6m4:1"
+  },
+  "F4вML": {
+   "post": "stand:h_13_4h_k6v:13",
+   "tf": "4h",
+   "stop_from": "F4в"
+  },
+  "ft№1": {
+   "post": "zip:runs/grid_1h4h_p2/ref2h/backtest-result-2026-10-14_15-24-18.zip",
+   "tf": "2h",
+   "stop_from": "К1"
+  },
+  "ftF1аSG": {
+   "post": "zip:backtest_results/grid_1h4h/gh_P6_A.zip@2021-01-01@2023-08-01+backtest_results/grid_1h4h/gh_P6_B.zip@2023-08-01@2025-03-03+backtest_results/grid_1h4h/gh_P6_C.zip@2025-03-03@2027-01-01",
+   "tf": "1h",
+   "stop_from": "F1а"
+  },
+  "ftF4в": {
+   "post": "zip:backtest_results/grid_1h4h/gh_F4v.zip",
+   "tf": "4h",
+   "stop_from": "F4в"
+  }
+ },
+ "chains": [
+  {
+   "name": "F1аП·N4·rank",
+   "series": [
+    "F1аП"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аП·N6·rank",
+   "series": [
+    "F1аП"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аП·N8·rank",
+   "series": [
+    "F1аП"
+   ],
+   "limit": 8,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аП·N12·rank",
+   "series": [
+    "F1аП"
+   ],
+   "limit": 12,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аП·N6·first",
+   "series": [
+    "F1аП"
+   ],
+   "limit": 6,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аП·N6·depth",
+   "series": [
+    "F1аП"
+   ],
+   "limit": 6,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аL·N4·rank",
+   "series": [
+    "F1аL"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аL·N6·rank",
+   "series": [
+    "F1аL"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аL·N8·rank",
+   "series": [
+    "F1аL"
+   ],
+   "limit": 8,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аL·N12·rank",
+   "series": [
+    "F1аL"
+   ],
+   "limit": 12,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аL·N6·first",
+   "series": [
+    "F1аL"
+   ],
+   "limit": 6,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аL·N6·depth",
+   "series": [
+    "F1аL"
+   ],
+   "limit": 6,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аML·N4·rank",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аML·N6·rank",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аML·N8·rank",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 8,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аML·N12·rank",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 12,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аML·N6·first",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 6,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F1аML·N6·depth",
+   "series": [
+    "F1аML"
+   ],
+   "limit": 6,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "К1·N4·rank",
+   "series": [
+    "К1"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "К1·N6·rank",
+   "series": [
+    "К1"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "К1·N8·rank",
+   "series": [
+    "К1"
+   ],
+   "limit": 8,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "К1·N6·first",
+   "series": [
+    "К1"
+   ],
+   "limit": 6,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "К1·N6·depth",
+   "series": [
+    "К1"
+   ],
+   "limit": 6,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "ft№1·N4·rank",
+   "series": [
+    "ft№1"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "ft№1·N6·rank",
+   "series": [
+    "ft№1"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "ft№1·N8·rank",
+   "series": [
+    "ft№1"
+   ],
+   "limit": 8,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "ft№1·N6·first",
+   "series": [
+    "ft№1"
+   ],
+   "limit": 6,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "ft№1·N6·depth",
+   "series": [
+    "ft№1"
+   ],
+   "limit": 6,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4в·N3·rank",
+   "series": [
+    "F4в"
+   ],
+   "limit": 3,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4в·N4·rank",
+   "series": [
+    "F4в"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4в·N6·rank",
+   "series": [
+    "F4в"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4в·N4·first",
+   "series": [
+    "F4в"
+   ],
+   "limit": 4,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4в·N4·depth",
+   "series": [
+    "F4в"
+   ],
+   "limit": 4,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4вML·N3·rank",
+   "series": [
+    "F4вML"
+   ],
+   "limit": 3,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4вML·N4·rank",
+   "series": [
+    "F4вML"
+   ],
+   "limit": 4,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4вML·N6·rank",
+   "series": [
+    "F4вML"
+   ],
+   "limit": 6,
+   "prio": "rank",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4вML·N4·first",
+   "series": [
+    "F4вML"
+   ],
+   "limit": 4,
+   "prio": "first",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  },
+  {
+   "name": "F4вML·N4·depth",
+   "series": [
+    "F4вML"
+   ],
+   "limit": 4,
+   "prio": "depth",
+   "lev": "3",
+   "liq": "path",
+   "draws_skip": 200,
+   "decomp": 1
+  }
+ ]
+}

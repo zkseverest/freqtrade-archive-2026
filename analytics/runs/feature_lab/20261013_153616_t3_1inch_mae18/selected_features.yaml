@@ -1,0 +1,29 @@
+name: t3_1inch_mae18
+pair: 1INCH/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 18
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__vol_x_adx
+- ma_geometry__body
+- ma_cross_context__cusum_align_f_s
+- ma_cross_context__cusum_fill_neg_f
+- ma_geometry_ext__short_vs_mid
+- ma_geometry__dist_pct
+- ma_geometry_ext__slope_short_std_20
+- ma_geometry__upper_wick
+- ma_cross_context__dist_low_w2
+- ma_geometry__slope_long_10
+- ma_geometry__bar_range
+- ma_geometry__efficiency_20
+- ma_cross_context__di_plus

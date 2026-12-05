@@ -1,0 +1,40 @@
+# F03 extrema — финальный набор фич
+# Источник: батч 31 пара (order=8, ts=24) + BTC (order=16, ts=36)
+# Критерий отбора: freq_pct > 50% в батче + сильные фичи из BTC-прогона
+# Вердикт: MODEL_LAB (31/31 пар, все ≥ 15 финальных фич)
+
+name: F03_extrema_31p
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: extrema_smoothed
+  params:
+    order: 8           # для популяции пар (order=8 лучший по числу MODEL_LAB)
+    time_stop_h: 24    # BTC отдельно: order=16, time_stop_h=36
+mask: always_on
+
+# Топ-16 универсальных фич (freq_pct: 51–100%)
+features:
+  - returns__cum_ret_5              # 100% пар — абсолютный лидер
+  - momentum__roc_10                # 96.8% пар
+  - trend__dmn_14                   # 96.8% пар — DI-minus (сила нисходящего движения)
+  - trend__macd_hist                # 93.5% пар
+  - microstructure__streak          # 83.9% пар — серия однонаправленных свечей
+  - volume__mfi_28                  # 74.2% пар
+  - swing_position__dist_to_low_8   # 67.7% пар — ATR-нормированная дистанция до rolling low
+  - momentum__willr_28              # 61.3% пар
+  - returns__logret_lag_3           # 58.1% пар
+  - returns__logret_lag_5           # 58.1% пар
+  - volume__mfi_14                  # 58.1% пар
+  - swing_position__dist_to_low_16  # 58.1% пар
+  - time__hours_to_friday_8utc      # 58.1% пар
+  - returns__logret_lag_2           # 51.6% пар
+  - returns__cum_ret_50             # 48.4% пар + #10 в BTC order=16
+  - swing_position__dist_to_high_24 # 32.3% пар + #4 в BTC order=16
+
+# Примечание для FreqAI Agent:
+# - target вычисляется на ВСЕХ барах (без NaN-маски)
+# - mask (always_on) применяется только для аналитики (Target Lab / Feature Lab)
+# - populate_entry_trend: вход при ML_prediction < -threshold (лонг) или > +threshold (шорт)
+# - swing_position группа: импортировать из analytics/feature_lab/features/swing_position.py
+#   либо переписать формулы напрямую в feature_engineering_expand_all

@@ -1,0 +1,53 @@
+=== ZEC 2h, баров 27386, окно H=72 ===
+  группа momentum          :  21 признаков,   0.2 с
+  группа trend             :  17 признаков,   1.8 с
+  группа volatility        :  21 признаков,   0.1 с
+  группа volume            :  13 признаков,   0.0 с
+  группа returns           :  22 признаков,  23.7 с
+  группа regime            :  11 признаков,   1.1 с
+  группа regime_ext        :  37 признаков,   9.9 с
+  группа changepoint       :  43 признаков,   1.7 с
+  группа fracdiff          :   5 признаков,   0.0 с
+  группа speed             :   5 признаков,   0.0 с
+  группа swing_position    :  21 признаков,   0.0 с
+  группа sequence_patterns :  40 признаков,  20.8 с
+  группа macd_extended     :  12 признаков,   7.7 с
+  группа divergence        :  48 признаков,   0.3 с
+  группа ichimoku          :  12 признаков,   0.0 с
+  группа time_features     :  21 признаков,   0.1 с
+  группа tsmom_slow        :   8 признаков,   0.1 с
+  группа interactions      :  16 признаков,   0.2 с
+  группа ma_geometry       :  51 признаков,   0.3 с
+  группа ma_geometry_ext   :  22 признаков,   0.1 с
+  группа ma_cross_context  :  56 признаков,   0.6 с
+  группа microstructure    :  17 признаков,   0.0 с
+  группа impulse           :  31 признаков,   0.1 с
+  группа levels            :  42 признаков,   0.1 с
+признаков всего: 592
+
+##### цель er (reg), баров 22574, доля/среднее цели 0.126
+после качества и дедупа corr>0.95: 494 признаков (снято 98)
+MI top-80: первые 10 — dist_52w_low 0.116, ma200d_dist 0.087, max_div_since_cross 0.081, range_m1_over_w1 0.075, vol_of_vol_50 0.074, prev_state_len 0.069, realized_vol_60 0.068, ema_spread_50_200 0.066, gk_vol_30 0.052, ret_skew_50 0.051
+walk-forward по годам (обучение до года, purge H): 2023: -0.116 (n_tr 6516) · 2024: -0.029 (n_tr 10896) · 2025: +0.289 (n_tr 15288) · 2026: +0.089 (n_tr 19668)
+purged 5-fold: базовые скоры фолдов +0.085, +0.028, +0.059, +0.159, +0.176
+кластеров 10; кластерный MDA (топ-8): c0 +0.0354 [5: dist_52w_low, ma200d_dist, cum_ret_720…] · c5 +0.0310 [10: realized_vol_60, gk_vol_30, atr_28…] · c2 +0.0219 [8: max_div_since_cross, vol_of_vol_50, ret_kurt_50…] · c7 +0.0104 [3: range_m1_over_w1, gap_high_w1_m1, dist_to_high_240] · c9 +0.0087 [8: ema_spread_50_200, trend_strength_100, cum_ret_168…] · c3 +0.0079 [9: cusum_h12_bars_since, ent_sign_72, dist_round_c…] · c1 +0.0022 [17: trend_strength_50, dist_pwl, ema_dist_200…] · c4 +0.0008 [13: prev_state_len, vr_2_120, vr_8_120…]
+MDA по признакам (топ-15): cusum_h6_flips +0.0198 (4/5) · dist_52w_low +0.0185 (4/5) · adx_28 +0.0151 (4/5) · vol_rank_90d +0.0146 (5/5) · cusum_h12_bars_since +0.0108 (5/5) · realized_vol_60 +0.0101 (3/5) · cum_ret_720 +0.0100 (4/5) · vol_rank_365d +0.0094 (4/5) · cusum_h6_run +0.0086 (5/5) · cum_ret_168 +0.0085 (4/5) · gap_high_w1_m1 +0.0057 (4/5) · vol_of_vol_50 +0.0056 (3/5) · dist_to_high_240 +0.0050 (4/5) · max_div_since_cross +0.0029 (4/5) · dom_sin +0.0027 (2/5)
+ОТОБРАНО 20: cusum_h6_flips, dist_52w_low, adx_28, vol_rank_90d, cusum_h12_bars_since, realized_vol_60, cum_ret_720, vol_rank_365d, cusum_h6_run, cum_ret_168, gap_high_w1_m1, vol_of_vol_50, dist_to_high_240, max_div_since_cross, donchian_pos_720, px_above_long_frac_50, dist_round_c, range_m1_over_w1, choppiness_28, ema_dist_100
+
+##### цель range (reg), баров 22574, доля/среднее цели 9.923
+после качества и дедупа corr>0.95: 494 признаков (снято 98)
+MI top-80: первые 10 — max_div_since_cross 0.299, atr_ratio_200 0.260, range_m1_over_w1 0.250, realized_vol_60 0.249, vol_of_vol_50 0.244, gk_vol_30 0.220, vol_rank_365d 0.210, atr_ratio_14_100 0.198, ema_spread_50_200 0.197, prev_state_len 0.194
+walk-forward по годам (обучение до года, purge H): 2023: +0.201 (n_tr 6516) · 2024: +0.278 (n_tr 10896) · 2025: +0.327 (n_tr 15288) · 2026: +0.164 (n_tr 19668)
+purged 5-fold: базовые скоры фолдов +0.372, +0.328, +0.227, +0.241, +0.229
+кластеров 3; кластерный MDA (топ-8): c1 +0.2797 [26: max_div_since_cross, atr_ratio_200, realized_vol_60…] · c0 -0.0019 [29: ema_spread_50_200, trend_strength_100, ma200d_dist…] · c2 -0.0168 [25: range_m1_over_w1, prev_state_len, dist_52w_low…]
+MDA по признакам (топ-15): vol_rank_90d +0.0496 (5/5) · vol_rank_365d +0.0250 (4/5) · parkinson_20 +0.0181 (5/5) · realized_vol_60 +0.0175 (5/5) · gk_vol_30 +0.0173 (5/5) · vol_of_vol_50 +0.0166 (5/5) · dom_sin +0.0097 (5/5) · dist_52w_high +0.0082 (3/5) · adx_28 +0.0080 (4/5) · bb_width_50 +0.0054 (4/5) · atr_28 +0.0049 (5/5) · dom_cos +0.0045 (3/5) · vr_2_120 +0.0036 (4/5) · dist_pmh +0.0027 (2/5) · cusum_h12_bars_since +0.0027 (3/5)
+ОТОБРАНО 12: vol_rank_90d, vol_rank_365d, parkinson_20, realized_vol_60, dom_sin, dist_52w_high, dom_cos, vr_2_120, cusum_h12_bars_since, dist_to_low_240, cusum_obv_asym, dist_pwh
+
+##### цель class_s (clf), баров 22574, доля/среднее цели 0.649
+после качества и дедупа corr>0.95: 494 признаков (снято 98)
+MI top-80: первые 10 — max_div_since_cross 0.272, range_m1_over_w1 0.265, di_ratio 0.064, dist_52w_low 0.037, ent_sign_72 0.028, ma200d_dist 0.027, realized_vol_60 0.027, prev_state_len 0.022, donchian_pos_720 0.022, ema_spread_50_200 0.021
+walk-forward по годам (обучение до года, purge H): 2023: +0.452 (n_tr 6516) · 2024: +0.465 (n_tr 10896) · 2025: +0.579 (n_tr 15288) · 2026: +0.553 (n_tr 19668)
+purged 5-fold: базовые скоры фолдов +0.552, +0.444, +0.552, +0.554, +0.576
+кластеров 8; кластерный MDA (топ-8): c2 +0.0124 [6: vol_of_vol_50, ret_kurt_50, cusum_h6_run…] · c6 +0.0101 [8: dist_52w_low, ma200d_dist, donchian_pos_720…] · c0 +0.0082 [9: realized_vol_60, vol_rank_365d, gk_vol_30…] · c7 +0.0020 [20: range_m1_over_w1, ent_sign_72, prev_state_len…] · c3 +0.0009 [7: max_div_since_cross, bars_since_px_cross_long, bb_width_rank_200…] · c5 -0.0000 [7: div_bear_macd_24, cusum_net_f, div_bear_rsi21_24…] · c1 -0.0025 [20: di_ratio, ema_spread_50_200, dist_min_20…] · c4 -0.0072 [3: vr_4_120, vr_2_120, vr_8_120]
+MDA по признакам (топ-15): dist_52w_low +0.0060 (5/5) · dom_sin +0.0057 (4/5) · dist_pmh +0.0052 (5/5) · adx_28 +0.0040 (3/5) · cum_ret_720 +0.0038 (3/5) · realized_vol_60 +0.0037 (4/5) · vol_rank_365d +0.0037 (3/5) · cusum_h6_run +0.0033 (4/5) · ma200d_dist +0.0030 (3/5) · vol_of_vol_50 +0.0027 (3/5) · dist_pml +0.0024 (2/5) · gap_high_w1_m1 +0.0024 (5/5) · swing_pos_48 +0.0021 (5/5) · ret_kurt_50 +0.0015 (4/5) · bb_width_rank_200 +0.0015 (5/5)
+ОТОБРАНО 20: dist_52w_low, dom_sin, dist_pmh, adx_28, cum_ret_720, realized_vol_60, vol_rank_365d, cusum_h6_run, ma200d_dist, vol_of_vol_50, gap_high_w1_m1, swing_pos_48, ret_kurt_50, bb_width_rank_200, dist_max_20, range_m1_over_w1, hours_to_friday_8utc, bb_width_50, bars_since_px_cross_long, max_div_since_cross

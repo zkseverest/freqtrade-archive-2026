@@ -1,0 +1,36 @@
+name: mp_20260523_122830_ZEC_ppr_short
+pair: ZEC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volume__cmf_50
+- volume__vol_ratio_100
+- swing_position__swing_pos_48
+- regime__hurst_50
+- swing_position__dist_to_low_16
+- returns__ret_lag_13
+- volume__obv_change_10
+- sequence_patterns__outside_bar_density_10
+- returns__cum_ret_5
+- regime__ret_skew_50
+- swing_position__dist_to_low_120
+- microstructure__gap_filled
+- sequence_patterns__close_pos_in_3_range
+- regime__choppiness_28
+- momentum__rsi_50
+- sequence_patterns__trend_structure_10
+- sequence_patterns__is_nr4
+- sequence_patterns__inside_bar_density_10
+- sequence_patterns__is_wr7
+- sequence_patterns__hl_count_5
+- time__dow_sin
+- multi_timeframe__1d_vs_1h_atr_ratio
+- ichimoku__chikou_above_price
+- time__month_sin

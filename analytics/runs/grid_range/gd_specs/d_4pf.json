@@ -1,0 +1,10 @@
+{"series": {"№1b": {"tf": "2h", "nodes": "d_4a", "node": 0, "years": "2022-2026"},
+            "№1bP": {"post": "stand:d_4as:0", "tf": "2h", "stop_from": "№1b"},
+            "№1bMAJP": {"post": "stand:d_4as:1", "tf": "2h", "stop_from": "№1b"},
+            "№1bBTCP": {"post": "stand:d_4as:2", "tf": "2h", "stop_from": "№1b"}},
+ "chains": [{"name": "№1b · лимит 4 · от ATR ≤ 10 (слои bot50; готовые сделки стенда с перезаходами)", "series": ["№1bP"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank", "draws_a4": 200},
+            {"name": "№1b + вето MAJ · лимит 4 · от ATR ≤ 10", "series": ["№1bMAJP"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank", "draws_a4": 200},
+            {"name": "№1b + вето BTC · лимит 4 · от ATR ≤ 10", "series": ["№1bBTCP"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank", "draws_a4": 200},
+            {"name": "№1b · плечо 3", "series": ["№1bP"], "lev": "3", "liq": "path"},
+            {"name": "№1b + вето MAJ · плечо 3", "series": ["№1bMAJP"], "lev": "3", "liq": "path"},
+            {"name": "№1b + вето BTC · плечо 3", "series": ["№1bBTCP"], "lev": "3", "liq": "path"}]}

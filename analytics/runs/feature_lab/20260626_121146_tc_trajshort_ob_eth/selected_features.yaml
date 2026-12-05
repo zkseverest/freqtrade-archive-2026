@@ -1,0 +1,30 @@
+name: tc_trajshort_ob_eth
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: price_trajectory
+  params:
+    mode: slope
+    normalize: true
+    points:
+    - 8
+    - 16
+    - 24
+features:
+- smart_money__fvg_bull_count_50
+- volume__obv_change_10
+- microstructure__cvd_change_20
+- volume__mfi_28
+- impulse__ema5_slope
+- microstructure__cvd_change_50
+- prediction_proxy__ppx_flip_rate_24
+- returns__cum_ret_50
+- volatility__bb_width_50
+- ichimoku__price_to_cloud_bot
+- multi_timeframe__4h_adx
+- trend__adx_14
+- returns__autocorr_1_50
+- levels__dist_pwh
+- ichimoku__price_vs_cloud
+- divergence__div_corr_rsi14_24

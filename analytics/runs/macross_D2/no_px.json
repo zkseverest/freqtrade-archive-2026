@@ -1,0 +1,46 @@
+[
+  {
+    "target": "ma_cross_outcome",
+    "params": {
+      "horizon": 24
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "NOISE",
+    "IC": 0.1058,
+    "IC_partial_vol": 0.0433,
+    "floor_p95": 0.1777,
+    "trivial_max": 0.358,
+    "trivial_by": {
+      "reference": 0.1059,
+      "past_ret_H": 0.1099,
+      "vol_percentile_200": 0.3207,
+      "atr_pct": 0.358,
+      "dist_atr": 0.1059
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": -0.0841,
+        "floor": 0.3335,
+        "ratio": -0.25
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.1714,
+        "floor": 0.306,
+        "ratio": 0.56
+      },
+      "2025": {
+        "n": 58,
+        "IC": 0.1497,
+        "floor": 0.2811,
+        "ratio": 0.53
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 123
+  }
+]

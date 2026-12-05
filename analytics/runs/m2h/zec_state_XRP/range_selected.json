@@ -1,0 +1,53 @@
+{
+ "pair": "XRP",
+ "horizon": 36,
+ "target": "range",
+ "features": [
+  "regime_ext__vol_rank_365d",
+  "volatility__gk_vol_30",
+  "volatility__atr_28",
+  "swing_position__dist_to_high_240",
+  "time__hours_to_friday_8utc",
+  "volatility__realized_vol_60",
+  "tsmom_slow__dist_52w_low",
+  "time__dom_sin",
+  "changepoint__cusum_h12_bars_since",
+  "tsmom_slow__donchian_pos_720",
+  "regime_ext__vr_8_120",
+  "tsmom_slow__cum_ret_336",
+  "regime_ext__ent_sign_36",
+  "tsmom_slow__ma200d_dist",
+  "macd_extended__signal_zscore_50",
+  "interactions__i_zec_calm_trend28"
+ ],
+ "yearly": [
+  {
+   "year": 2023,
+   "n_train": 6552,
+   "n_test": 4380,
+   "score": 0.34563042722324916,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2024,
+   "n_train": 10932,
+   "n_test": 4392,
+   "score": 0.3587356881955309,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2025,
+   "n_train": 15324,
+   "n_test": 4380,
+   "score": 0.39089080451692004,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2026,
+   "n_train": 19704,
+   "n_test": 2870,
+   "score": 0.2302570933436412,
+   "share_flag_p50": 0.5
+  }
+ ]
+}

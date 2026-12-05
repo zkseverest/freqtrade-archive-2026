@@ -1,0 +1,70 @@
+{
+ "series": {
+  "ftK0b3": {
+   "post": "zip:backtest_results/grid_1h4h_p3/gv_K0b_1.zip@2021-01-01@2023-09-06+backtest_results/grid_1h4h_p3/gv_K0b_2.zip@2023-09-06@2025-03-17+backtest_results/grid_1h4h_p3/gv_K0b_3.zip@2025-03-17@2027-01-01",
+   "tf": "1h",
+   "rescale": 1
+  },
+  "ftKAb3": {
+   "post": "zip:backtest_results/grid_1h4h_p3/gv_KAb_1.zip@2021-01-01@2023-09-06+backtest_results/grid_1h4h_p3/gv_KAb_2.zip@2023-09-06@2025-03-17+backtest_results/grid_1h4h_p3/gv_KAb_3.zip@2025-03-17@2027-01-01",
+   "tf": "1h",
+   "rescale": 1
+  }
+ },
+ "chains": [
+  {
+   "name": "ftK0b3·asis·path",
+   "series": [
+    "ftK0b3"
+   ],
+   "lev": "asis",
+   "liq": "path",
+   "draws_a4": 200,
+   "a3": 1,
+   "export": 1
+  },
+  {
+   "name": "ftK0b3·L3",
+   "series": [
+    "ftK0b3"
+   ],
+   "lev": "3",
+   "liq": "path"
+  },
+  {
+   "name": "ftK0b3·L5",
+   "series": [
+    "ftK0b3"
+   ],
+   "lev": "5",
+   "liq": "path"
+  },
+  {
+   "name": "ftKAb3·asis·path",
+   "series": [
+    "ftKAb3"
+   ],
+   "lev": "asis",
+   "liq": "path",
+   "draws_a4": 200,
+   "a3": 1,
+   "export": 1
+  },
+  {
+   "name": "ftKAb3·L3",
+   "series": [
+    "ftKAb3"
+   ],
+   "lev": "3",
+   "liq": "path"
+  },
+  {
+   "name": "ftKAb3·L5",
+   "series": [
+    "ftKAb3"
+   ],
+   "lev": "5",
+   "liq": "path"
+  }
+ ]
+}

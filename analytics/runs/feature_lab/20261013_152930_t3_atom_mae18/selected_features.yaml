@@ -1,0 +1,28 @@
+name: t3_atom_mae18
+pair: ATOM/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 18
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 40
+    kind: sma
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__vol_x_adx
+- ma_cross_context__dist_low_w1
+- ma_geometry__dist_pct_rank_200
+- ma_cross_context__dist_high_w1
+- ma_geometry_ext__px_vs_xlong
+- ma_cross_context__adx_slope_5
+- ma_geometry__slope_long_r2_20
+- ma_geometry_ext__px_vs_mid
+- ma_cross_context__cusum_rate_96
+- ma_geometry_ext__curv_long_10
+- ma_geometry_ext__bars_since_px_cross_long
+- ma_geometry__bar_above_long

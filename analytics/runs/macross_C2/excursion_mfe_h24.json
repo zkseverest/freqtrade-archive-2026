@@ -1,0 +1,47 @@
+[
+  {
+    "target": "excursion_atr",
+    "params": {
+      "horizon": 24,
+      "mode": "mfe"
+    },
+    "regime": "events",
+    "sw_mult": 10.0,
+    "verdict": "ANCHOR",
+    "IC": 0.1337,
+    "IC_partial_vol": 0.1033,
+    "floor_p95": 0.1078,
+    "trivial_max": 0.2137,
+    "trivial_by": {
+      "reference": 0.1954,
+      "past_ret_H": 0.063,
+      "vol_percentile_200": 0.2137,
+      "atr_pct": 0.1843,
+      "dist_atr": 0.1946
+    },
+    "by_year": {
+      "2023": {
+        "n": 60,
+        "IC": -0.0002,
+        "floor": 0.1526,
+        "ratio": -0.0
+      },
+      "2024": {
+        "n": 58,
+        "IC": 0.1775,
+        "floor": 0.3273,
+        "ratio": 0.54
+      },
+      "2025": {
+        "n": 58,
+        "IC": 0.1955,
+        "floor": 0.2052,
+        "ratio": 0.95
+      }
+    },
+    "n_events_test": 176,
+    "n_folds": 6,
+    "train_rows_median": 59,
+    "n_features": 129
+  }
+]

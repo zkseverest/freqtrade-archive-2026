@@ -1,0 +1,29 @@
+name: pp_hbar_ch_mae24
+pair: HBAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 24
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 20
+    long: 100
+    kind: ema
+features:
+- ma_geometry__body_to_range
+- ma_geometry__body
+- ma_cross_context__vol_x_adx
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__atr_ratio_7_28
+- ma_cross_context__pos_in_m1
+- ma_cross_context__adx_rank_200
+- ma_geometry_ext__xlong_slope_20
+- ma_geometry_ext__bars_to_cross_est
+- ma_geometry__dist_lag1
+- ma_cross_context__parkinson_20
+- ma_geometry_ext__bars_since_px_cross_long
+- ma_geometry__dist_max_20
+- ma_cross_context__cusum_net_s

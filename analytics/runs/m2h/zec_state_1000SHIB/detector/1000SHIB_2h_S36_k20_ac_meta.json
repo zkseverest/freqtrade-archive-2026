@@ -1,0 +1,61 @@
+{
+ "stem": "1000SHIB_2h_S36_k20_ac",
+ "thresholds": {
+  "0.15": 0.6315488815307617,
+  "0.25": 0.5876362472772598,
+  "0.35": 0.5541866570711136
+ },
+ "files": [
+  "1000SHIB_2h_S36_k20_ac_thr632.csv",
+  "1000SHIB_2h_S36_k20_ac_thr588.csv",
+  "1000SHIB_2h_S36_k20_ac_thr554.csv"
+ ],
+ "features": [
+  "volatility__realized_vol_60",
+  "ma_cross_context__parkinson_20",
+  "regime_ext__vr_8_120",
+  "regime__trend_strength_100",
+  "changepoint__cusum_h12_rate",
+  "interactions__i_energy_trend",
+  "tsmom_slow__dist_52w_low",
+  "volatility__atr_28",
+  "ma_geometry__dist_min_20",
+  "regime_ext__past_range_atr_72",
+  "macd_extended__signal_zscore_50",
+  "ma_geometry__max_div_since_cross",
+  "regime_ext__autocorr_1_72",
+  "momentum__roc_20",
+  "regime__trend_strength_50",
+  "changepoint__cusum_h12_net",
+  "ma_geometry__slope_long_r2_20",
+  "changepoint__cusum_h3_flips",
+  "levels__inzone_round_f",
+  "changepoint__cusum_h3_asym"
+ ],
+ "train_on": "all",
+ "calib": "cross",
+ "horizon": 36,
+ "cross_share": {
+  "0.15": {
+   "2022": 0.1092896174863388,
+   "2023": 0.2222222222222222,
+   "2024": 0.15527950310559005,
+   "2025": 0.1144578313253012,
+   "2026": 0.040983606557377046
+  },
+  "0.25": {
+   "2022": 0.1912568306010929,
+   "2023": 0.32222222222222224,
+   "2024": 0.2236024844720497,
+   "2025": 0.26506024096385544,
+   "2026": 0.10655737704918032
+  },
+  "0.35": {
+   "2022": 0.2568306010928962,
+   "2023": 0.4666666666666667,
+   "2024": 0.2795031055900621,
+   "2025": 0.39759036144578314,
+   "2026": 0.12295081967213115
+  }
+ }
+}

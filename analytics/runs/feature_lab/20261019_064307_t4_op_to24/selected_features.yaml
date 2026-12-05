@@ -1,0 +1,30 @@
+name: t4_op_to24
+pair: OP/USDT:USDT
+timeframe: 2h
+timerange: 20230101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 24
+    sl_mult: 3.0
+    tp_mult: 6.0
+    cost_frac: 0.0012
+    mode: timeout
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_cross_context__dist_high_w2
+- ma_cross_context__adx_28
+- ma_cross_context__vol_rank_200
+- ma_geometry__n_cross_100
+- ma_geometry__slope_long_10
+- ma_geometry__lower_wick
+- ma_cross_context__rvol_ratio_10_50
+- ma_geometry__efficiency_20
+- ma_geometry__prev_cross_dir
+- ma_cross_context__dist_low_w2
+- ma_cross_context__bars_since_low_w1
+- ma_geometry_ext__px_vs_xlong
+- ma_geometry_ext__px_above_short_frac_20
+- ma_geometry__dist_lag1

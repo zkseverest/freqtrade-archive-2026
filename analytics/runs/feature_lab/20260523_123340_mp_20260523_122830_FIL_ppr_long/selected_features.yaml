@@ -1,0 +1,30 @@
+name: mp_20260523_122830_FIL_ppr_long
+pair: FIL/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- ichimoku__cloud_thickness
+- volatility__bb_width_50
+- momentum__cci_28
+- sequence_patterns__outside_bar_density_10
+- sequence_patterns__range_expansion_10_50
+- macd_extended__hist_velocity
+- sequence_patterns__close_pos_in_3_range
+- ichimoku__tk_spread
+- sequence_patterns__hh_count_5
+- momentum__cci_21
+- multi_timeframe__4h_trend
+- sequence_patterns__trend_structure_10
+- regime__ret_skew_50
+- sequence_patterns__close_pos_in_8_range
+- sequence_patterns__same_dir_count_8
+- multi_timeframe__1d_trend
+- time__month_sin
+- sequence_patterns__same_dir_count_3

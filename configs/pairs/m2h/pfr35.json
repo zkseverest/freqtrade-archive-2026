@@ -1,0 +1,147 @@
+{
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "tradable_balance_ratio": 0.99,
+  "fiat_display_currency": "USD",
+  "timeframe": "2h",
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "fee": 0.0006,
+  "unfilledtimeout": {
+    "entry": 10,
+    "exit": 10,
+    "unit": "minutes"
+  },
+  "order_types": {
+    "entry": "market",
+    "exit": "market",
+    "emergency_exit": "market",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": {
+      "enabled": false,
+      "bids_to_ask_delta": 1
+    }
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "dataformat_ohlcv": "feather",
+  "bot_loop_start_timeout": 60,
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "startup_candle_count": 2400,
+  "bot_name": "pfr35",
+  "max_open_trades": 9,
+  "dry_run": true,
+  "dry_run_wallet": 100000,
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {},
+    "ccxt_async_config": {},
+    "pair_whitelist": [
+      "DASH/USDT:USDT",
+      "IOTA/USDT:USDT",
+      "AVAX/USDT:USDT",
+      "LTC/USDT:USDT",
+      "DOT/USDT:USDT",
+      "XLM/USDT:USDT",
+      "BNB/USDT:USDT",
+      "SOL/USDT:USDT",
+      "1INCH/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "macross": {},
+  "macross_pairs": {
+    "DASH/USDT:USDT": {
+      "kind": "ema",
+      "short": 8,
+      "long": 34,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 96
+    },
+    "IOTA/USDT:USDT": {
+      "kind": "wma",
+      "short": 20,
+      "long": 100,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 48
+    },
+    "AVAX/USDT:USDT": {
+      "kind": "ema",
+      "short": 10,
+      "long": 40,
+      "sl_mult": 2.0,
+      "tp_mult": 6.0,
+      "max_bars": 72
+    },
+    "LTC/USDT:USDT": {
+      "kind": "wma",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 96
+    },
+    "DOT/USDT:USDT": {
+      "kind": "sma",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 2.5,
+      "tp_mult": 5.0,
+      "max_bars": 72
+    },
+    "XLM/USDT:USDT": {
+      "kind": "ema",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 2.5,
+      "tp_mult": 5.0,
+      "max_bars": 48
+    },
+    "BNB/USDT:USDT": {
+      "kind": "ema",
+      "short": 8,
+      "long": 34,
+      "sl_mult": 3.0,
+      "tp_mult": 4.0,
+      "max_bars": 96
+    },
+    "SOL/USDT:USDT": {
+      "kind": "ema",
+      "short": 10,
+      "long": 50,
+      "sl_mult": 3.0,
+      "tp_mult": 6.0,
+      "max_bars": 96
+    },
+    "1INCH/USDT:USDT": {
+      "kind": "ema",
+      "short": 8,
+      "long": 34,
+      "sl_mult": 3.0,
+      "tp_mult": 6.0,
+      "max_bars": 72
+    }
+  },
+  "initial_state": "stopped"
+}

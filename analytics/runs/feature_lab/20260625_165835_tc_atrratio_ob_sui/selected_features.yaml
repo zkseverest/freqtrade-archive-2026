@@ -1,0 +1,30 @@
+name: tc_atrratio_ob_sui
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- time__hours_to_friday_8utc
+- swing_position__dist_to_high_240
+- strategy_metrics__vov_24
+- levels__dist_pml
+- volatility__realized_vol_30
+- strategy_metrics__ret_skew_24
+- strategy_metrics__max_dd_24
+- trend__adx_28
+- impulse__atr_pct_5
+- momentum__roc_20
+- levels__dist_roll120h
+- regime__vol_regime
+- volatility__atr_ratio_200
+- levels__dist_round_c
+- momentum__cci_14
+- smart_money__fvg_bull_count_30
+- volatility__realized_vol_10
+- time__hour_cos
+- time__is_friday
+- impulse__mom_atr_2

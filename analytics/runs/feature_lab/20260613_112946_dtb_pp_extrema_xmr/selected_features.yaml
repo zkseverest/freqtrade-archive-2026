@@ -1,0 +1,28 @@
+name: dtb_pp_extrema_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: extrema_smoothed
+  params:
+    order: 12
+features:
+- prediction_proxy__ppx_momentum_24
+- momentum__willr_14
+- impulse__rsi_5_slope
+- trend__macd_hist
+- ichimoku__chikou_dist
+- momentum__roc_10
+- smart_money__fvg_bear_resist_dist
+- volume__eom_14
+- sequence_patterns__hl_count_20
+- sequence_patterns__dir_signature_8
+- sequence_patterns__hl_count_10
+- smart_money__eql_dist_50
+- volume__mfi_14
+- strategy_metrics__cur_dd_24
+- strategy_metrics__calmar_24
+- sequence_patterns__lh_count_20
+- momentum__roc_20
+- sequence_patterns__bullish_share_8
+- prediction_proxy__ppx_consensus_12

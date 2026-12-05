@@ -1,0 +1,20 @@
+name: ppx_test_btc
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    horizon: 12
+    TP_K: 2.0
+    SL_K: 1.0
+    atr_period: 14
+features:
+- prediction_proxy__ppx_uncertainty_96
+- prediction_proxy__ppx_momentum_12
+- prediction_proxy__ppx_flip_rate_48
+- prediction_proxy__ppx_momentum_96
+- prediction_proxy__ppx_uncertainty_12
+- prediction_proxy__ppx_flip_rate_24
+- prediction_proxy__ppx_flip_rate_12
+- prediction_proxy__ppx_consensus_96

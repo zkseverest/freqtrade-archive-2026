@@ -1,0 +1,14 @@
+{
+ "_comment": "Grid 1h ч.7 цикл 3, e·34: сверка freqtrade ↔ стенд для слоёв с лимитом позиций (модель в боте GridRangeP5ML, популяция (б), R15x): M2b — extw12 20 % раздельные без лимита, M2b8 — то же · лимит 8, M3b12 — 30 % · лимит 12, C8 — опора F1а-фин · лимит 8; цепочки ge_pf.py при slip 0, приоритет wl (порядок белого списка, как freqtrade), ликвидации stand; имена цепочек = подписи zip.",
+ "series": {
+  "C": {"tf": "1h", "nodes": "e_23a", "node": 0, "years": "2022-2026"},
+  "X20b": {"tf": "1h", "nodes": "e_31g", "node": 1, "pred": "e_rx_b200", "ref": "e_31b2:1", "years": "2022-2026"},
+  "X30b": {"tf": "1h", "nodes": "e_31g", "node": 2, "pred": "e_rx_b200", "ref": "e_31b2:2", "years": "2022-2026"}
+ },
+ "chains": [
+  {"name": "M2b", "series": ["X20b"], "lev": "5", "limit": 0, "prio": "wl", "liq": "stand"},
+  {"name": "M2b8", "series": ["X20b"], "lev": "5", "limit": 8, "prio": "wl", "liq": "stand"},
+  {"name": "M3b12", "series": ["X30b"], "lev": "5", "limit": 12, "prio": "wl", "liq": "stand"},
+  {"name": "C8", "series": ["C"], "lev": "5", "limit": 8, "prio": "wl", "liq": "stand"}
+ ]
+}

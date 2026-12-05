@@ -1,0 +1,31 @@
+name: mp_20260523_115604_HBAR_stage1
+pair: HBAR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- multi_timeframe_pca_pc2
+- regime_pca_pc1
+- multi_timeframe_agg_mean
+- ichimoku_agg_min
+- ichimoku_agg_range
+- microstructure_pca_pc2
+- regime_agg_max
+- multi_timeframe_agg_range
+- momentum_agg_max
+- swing_position_agg_mean
+- sequence_patterns_agg_range
+- swing_position_agg_min
+- returns_agg_std
+- trend_agg_min
+- returns_agg_range
+- returns_pca_pc1
+- microstructure_agg_mean
+- microstructure_agg_range
+- volatility_pca_pc2

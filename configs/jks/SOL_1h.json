@@ -1,0 +1,44 @@
+{
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "stake_currency": "USDT",
+ "stake_amount": 1000,
+ "dry_run": true,
+ "dry_run_wallet": 10000,
+ "max_open_trades": 1,
+ "timeframe": "1h",
+ "fee": 0.0005,
+ "unfilledtimeout": {
+  "entry": 60,
+  "exit": 60,
+  "unit": "minutes"
+ },
+ "dataformat_ohlcv": "feather",
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {},
+  "ccxt_async_config": {},
+  "pair_whitelist": [
+   "SOL/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "entry_pricing": {
+  "price_side": "same",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "jks": {}
+}

@@ -1,0 +1,33 @@
+name: mp_20260523_122830_ETH_ppr_short
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volatility__gk_vol_30
+- momentum__roc_20
+- returns__ret_lag_1
+- swing_position__dist_to_high_120
+- multi_timeframe__1d_vs_1h_atr_ratio
+- volatility__realized_vol_60
+- swing_position__swing_pos_48
+- momentum__roc_10
+- macd_extended__bars_since_hist_flip
+- regime__trend_strength_50
+- microstructure__body_ratio
+- time__month_sin
+- returns__zscore_100
+- time__dow_cos
+- volatility__realized_vol_10
+- volatility__bb_width_50
+- trend__dmn_14
+- multi_timeframe__4h_ema_cross
+- sequence_patterns__hh_count_20
+- time__is_friday
+- sequence_patterns__outside_bar_density_20

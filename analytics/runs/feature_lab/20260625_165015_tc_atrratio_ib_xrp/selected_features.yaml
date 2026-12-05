@@ -1,0 +1,30 @@
+name: tc_atrratio_ib_xrp
+pair: XRP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- time__hours_to_friday_8utc
+- strategy_metrics__vov_72
+- momentum__cci_28
+- swing_position__dist_to_high_240
+- volatility__atr_ratio_200
+- time__is_sunday
+- impulse__vol_roc_3
+- volatility__gk_vol_30
+- multi_timeframe__1d_vs_1h_atr_ratio
+- time__is_europe
+- prediction_proxy__ppx_uncertainty_24
+- impulse__accel_5
+- prediction_proxy__ppx_flip_rate_24
+- volatility__gk_vol_10
+- momentum__roc_10
+- trend__adx_28
+- momentum__cci_14
+- returns__cum_ret_50
+- regime__hurst_50
+- impulse__stoch_fast_k5

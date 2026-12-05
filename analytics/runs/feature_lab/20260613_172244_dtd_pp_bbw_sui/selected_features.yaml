@@ -1,0 +1,31 @@
+name: dtd_pp_bbw_sui
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: bb_width_change
+  params:
+    bb_period: 20
+    bb_std: 2.0
+    horizon: 24
+features:
+- volatility__bb_width_20
+- time__hours_to_friday_8utc
+- levels__dist_pdl
+- smart_money__fvg_bull_support_dist
+- strategy_metrics__max_dd_24
+- regime__vol_regime
+- volume__mfi_14
+- swing_position__dist_to_low_240
+- trend__dmn_14
+- time__hour_sin
+- momentum__stoch_d_21
+- multi_timeframe__1d_vs_1h_atr_ratio
+- regime__trend_strength_100
+- levels__dist_pdh
+- prediction_proxy__ppx_uncertainty_24
+- regime__choppiness_14
+- smart_money__ob_bull_dist
+- divergence__div_corr_rsi14_10
+- trend__macd
+- macd_extended__macd_zscore_50

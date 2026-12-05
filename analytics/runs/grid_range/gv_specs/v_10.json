@@ -1,0 +1,66 @@
+{
+ "series": {
+  "ftSG12L5": {
+   "post": "zip:backtest_results/grid_1h4h_p3/gv_SG12L5_1.zip@2021-01-01@2023-08-01+backtest_results/grid_1h4h_p3/gv_SG12L5_2.zip@2023-08-01@2025-02-24+backtest_results/grid_1h4h_p3/gv_SG12L5_3.zip@2025-02-24@2027-01-01",
+   "tf": "1h",
+   "rescale": 1
+  },
+  "ftML12L5": {
+   "post": "zip:backtest_results/grid_1h4h_p3/gv_ML12L5_1.zip@2021-01-01@2023-07-31+backtest_results/grid_1h4h_p3/gv_ML12L5_2.zip@2023-07-31@2025-03-17+backtest_results/grid_1h4h_p3/gv_ML12L5_3.zip@2025-03-17@2027-01-01",
+   "tf": "1h",
+   "rescale": 1
+  },
+  "ftKAc": {
+   "post": "zip:backtest_results/grid_1h4h_p3/gv_KAc_1.zip@2021-01-01@2023-09-06+backtest_results/grid_1h4h_p3/gv_KAc_2.zip@2023-09-06@2025-03-17+backtest_results/grid_1h4h_p3/gv_KAc_3.zip@2025-03-17@2027-01-01",
+   "tf": "1h",
+   "rescale": 1
+  }
+ },
+ "chains": [
+  {
+   "name": "ftSG12L5·asis",
+   "series": [
+    "ftSG12L5"
+   ],
+   "lev": "asis",
+   "liq": "path",
+   "export": 1
+  },
+  {
+   "name": "ftSG12L5·L3",
+   "series": [
+    "ftSG12L5"
+   ],
+   "lev": "3",
+   "liq": "path"
+  },
+  {
+   "name": "ftML12L5·asis",
+   "series": [
+    "ftML12L5"
+   ],
+   "lev": "asis",
+   "liq": "path",
+   "export": 1
+  },
+  {
+   "name": "ftML12L5·L3",
+   "series": [
+    "ftML12L5"
+   ],
+   "lev": "3",
+   "liq": "path"
+  },
+  {
+   "name": "ftKAc·asis",
+   "series": [
+    "ftKAc"
+   ],
+   "lev": "asis",
+   "liq": "path",
+   "draws_a4": 200,
+   "a3": 1,
+   "export": 1
+  }
+ ]
+}

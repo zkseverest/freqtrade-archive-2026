@@ -1,0 +1,30 @@
+name: pp_hbar_ch_r36_w24
+pair: HBAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 2.0
+    tp_mult: 6.0
+    cost_frac: 0.0012
+    mode: r
+    short: 20
+    long: 100
+    kind: ema
+features:
+- ma_geometry__body
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__dist_high_m1
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__adx_change_1
+- ma_cross_context__parkinson_20
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__expansion_age
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__pos_in_m1
+- ma_geometry__dist_lag1
+- ma_geometry__dist_max_20
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry__lower_wick

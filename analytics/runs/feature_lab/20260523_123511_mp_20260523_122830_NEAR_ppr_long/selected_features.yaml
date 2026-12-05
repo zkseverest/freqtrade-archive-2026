@@ -1,0 +1,35 @@
+name: mp_20260523_122830_NEAR_ppr_long
+pair: NEAR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- regime__choppiness_14
+- regime__ret_kurt_50
+- sequence_patterns__range_expansion_5_20
+- volatility__bb_width_20
+- time__dom_cos
+- regime__ret_skew_50
+- momentum__rsi_7
+- returns__ret_lag_5
+- volume__cmf_20
+- sequence_patterns__lh_count_20
+- macd_extended__macd_zscore_50
+- volume__mfi_28
+- microstructure__vwap_dist_24
+- sequence_patterns__ll_count_20
+- multi_timeframe__4h_ema_dist_50
+- multi_timeframe__1d_atr_pct
+- ichimoku__chikou_vs_cloud_top_26
+- swing_position__dist_to_low_8
+- momentum__cci_14
+- time__hour_sin
+- momentum__roc_10
+- volume__cmf_50
+- sequence_patterns__inside_bar_density_10

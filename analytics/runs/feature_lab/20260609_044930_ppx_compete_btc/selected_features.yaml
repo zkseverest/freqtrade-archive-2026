@@ -1,0 +1,27 @@
+name: ppx_compete_btc
+pair: BTC/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    horizon: 12
+    TP_K: 2.0
+    SL_K: 1.0
+    atr_period: 14
+features:
+- returns__cum_ret_20
+- volatility__realized_vol_30
+- volatility__atr_28
+- returns__logret_lag_3
+- prediction_proxy__ppx_uncertainty_24
+- regime__is_trending
+- volatility__bb_width_50
+- returns__cum_ret_5
+- prediction_proxy__ppx_momentum_12
+- prediction_proxy__ppx_uncertainty_96
+- returns__ret_lag_2
+- prediction_proxy__ppx_flip_rate_96
+- volatility__atr_ratio_200
+- volatility__bb_width_20
+- regime__trend_strength_100

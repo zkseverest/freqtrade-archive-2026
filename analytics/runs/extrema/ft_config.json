@@ -1,0 +1,36 @@
+{
+ "max_open_trades": 36,
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 1.0,
+ "fiat_display_currency": "",
+ "dry_run": true,
+ "dry_run_wallet": 100000,
+ "cancel_open_orders_on_exit": false,
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "timeframe": "2h",
+ "fee": 0.0006,
+ "dataformat_ohlcv": "feather",
+ "unfilledtimeout": {"entry": 10, "exit": 10, "exit_timeout_count": 0, "unit": "minutes"},
+ "entry_pricing": {"price_side": "same", "use_order_book": true, "order_book_top": 1, "price_last_balance": 0.0,
+                   "check_depth_of_market": {"enabled": false, "bids_to_ask_delta": 1}},
+ "exit_pricing": {"price_side": "same", "use_order_book": true, "order_book_top": 1},
+ "exchange": {
+  "name": "binance", "key": "", "secret": "", "ccxt_config": {}, "ccxt_async_config": {},
+  "pair_whitelist": [
+   "1000SHIB/USDT:USDT", "1INCH/USDT:USDT", "AAVE/USDT:USDT", "ADA/USDT:USDT", "ARPA/USDT:USDT", "ATOM/USDT:USDT",
+   "AVAX/USDT:USDT", "BAND/USDT:USDT", "BCH/USDT:USDT", "BNB/USDT:USDT", "BTC/USDT:USDT", "DASH/USDT:USDT",
+   "DOGE/USDT:USDT", "DOT/USDT:USDT", "EGLD/USDT:USDT", "ENJ/USDT:USDT", "ETH/USDT:USDT", "FIL/USDT:USDT",
+   "HBAR/USDT:USDT", "IOTA/USDT:USDT", "LINK/USDT:USDT", "LTC/USDT:USDT", "NEAR/USDT:USDT", "OP/USDT:USDT",
+   "POL/USDT:USDT", "QTUM/USDT:USDT", "SOL/USDT:USDT", "SUI/USDT:USDT", "SUSHI/USDT:USDT", "TAO/USDT:USDT",
+   "TRX/USDT:USDT", "UNI/USDT:USDT", "XLM/USDT:USDT", "XMR/USDT:USDT", "XRP/USDT:USDT", "ZEC/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "pairlists": [{"method": "StaticPairList"}],
+ "bot_name": "extrema_bt",
+ "initial_state": "running",
+ "internals": {"process_throttle_secs": 5},
+ "xs": {"trade_from": "2022-01-01", "node": "det=zz20hl|tf=2h|sd=S|ex=take|st=2|tp=4|bh=120|f=str2|lim=0", "leverage": 3.0}
+}

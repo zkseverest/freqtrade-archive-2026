@@ -1,0 +1,191 @@
+{
+ "pair": "ATOM",
+ "cross": [
+  "ema",
+  10,
+  50
+ ],
+ "label": {
+  "head": "sl",
+  "sl": 1.5,
+  "tp": 3.0,
+  "h": 36
+ },
+ "sample": "b",
+ "gate_p": 0.6,
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "repeats": 5,
+ "n_events_sample": 127,
+ "pos_share": 0.5591,
+ "base_auc": {
+  "2023": 0.3941,
+  "2024": 0.4907,
+  "2025": 0.5413
+ },
+ "mi_top": [
+  "vol_rank",
+  "ma_geometry__slope_long_10",
+  "ma_cross_context__di_minus",
+  "ma_cross_context__bars_since_high_w1",
+  "ma_cross_context__dist_low_w1",
+  "ma_cross_context__cusum_dir_agree",
+  "ma_geometry__slope_long_r2_20",
+  "ma_geometry_ext__dist_reg_slope_10",
+  "ma_geometry_ext__bars_to_cross_est",
+  "ma_geometry__run_len_share",
+  "ma_cross_context__cusum_fill_neg_s",
+  "regime_bad_prob",
+  "ma_geometry__slope_long_5",
+  "ma_cross_context__cusum_fill_neg_f",
+  "ma_geometry_ext__curv_long_10",
+  "ma_geometry__bar_above_short",
+  "ma_geometry_ext__mid_vs_long",
+  "ma_geometry_ext__bars_since_px_cross_short",
+  "ma_cross_context__cusum_bars_since_f",
+  "ma_geometry_ext__ribbon_order",
+  "ma_cross_context__adx_14",
+  "ma_cross_context__natr_14",
+  "ma_geometry__slope_agree",
+  "ma_cross_context__vol_rank_200",
+  "ma_cross_context__di_agree_dir",
+  "ma_cross_context__dist_high_m1",
+  "ma_geometry__slope_short_r2_10",
+  "ma_geometry__lower_wick",
+  "ma_geometry_ext__dist_curv_10",
+  "ma_cross_context__range_w1",
+  "ma_cross_context__di_ratio",
+  "ma_geometry__body_to_range",
+  "ma_cross_context__squeeze_age",
+  "ma_cross_context__adx_slope_5",
+  "ma_cross_context__break_w1_x_dir",
+  "ma_geometry__n_cross_50",
+  "ma_cross_context__cusum_fill_pos_s",
+  "ma_geometry__dist",
+  "ma_cross_context__adx_fast_slow",
+  "ma_geometry__close_pos_in_bar",
+  "ma_geometry_ext__xlong_slope_20",
+  "ma_geometry_ext__atr_vs_dist",
+  "ma_geometry__dist_std_20",
+  "ma_cross_context__bb_pos_20",
+  "ma_cross_context__cusum_fill_pos_f",
+  "ma_geometry_ext__short_vs_mid",
+  "ma_cross_context__rvol_20",
+  "ma_cross_context__cusum_net_s",
+  "ma_geometry__px_vs_short_pct",
+  "ma_geometry__px_vs_short",
+  "ma_geometry__px_vs_long",
+  "ma_geometry__state_sign",
+  "ma_geometry__signal_dir",
+  "ma_geometry__slope_short_streak",
+  "ma_geometry__slope_long_20",
+  "ma_geometry__slope_diff_5",
+  "ma_geometry__dist_z_50",
+  "ma_geometry__dist_min_20",
+  "ma_geometry__dist_max_20",
+  "ma_geometry__dist_lag2"
+ ],
+ "stable": [
+  "vol_rank",
+  "ma_geometry_ext__atr_vs_dist",
+  "ma_geometry__dist_lag2",
+  "ma_cross_context__di_minus",
+  "ma_cross_context__dist_low_w1",
+  "ma_geometry__slope_long_10",
+  "ma_geometry_ext__xlong_slope_20",
+  "regime_bad_prob",
+  "ma_geometry_ext__curv_long_10",
+  "ma_geometry__slope_short_streak",
+  "ma_cross_context__di_ratio",
+  "ma_cross_context__range_w1",
+  "ma_geometry__body_to_range",
+  "ma_geometry__dist",
+  "ma_geometry__bar_above_short",
+  "ma_geometry__signal_dir",
+  "ma_geometry__slope_long_20",
+  "ma_cross_context__bb_pos_20",
+  "ma_geometry__dist_min_20",
+  "ma_cross_context__break_w1_x_dir",
+  "ma_geometry__slope_long_5",
+  "ma_geometry__px_vs_short"
+ ],
+ "corr_dropped": [
+  [
+   "ma_geometry__signal_dir",
+   "ma_geometry__bar_above_short",
+   0.974
+  ],
+  [
+   "ma_geometry__slope_long_20",
+   "ma_geometry_ext__curv_long_10",
+   0.967
+  ],
+  [
+   "ma_cross_context__bb_pos_20",
+   "ma_geometry__bar_above_short",
+   0.95
+  ],
+  [
+   "ma_geometry__px_vs_short",
+   "ma_geometry__dist_lag2",
+   0.916
+  ]
+ ],
+ "vif_dropped": [
+  [
+   "ma_geometry__slope_long_5",
+   46.42
+  ],
+  [
+   "ma_geometry__dist_lag2",
+   14.69
+  ],
+  [
+   "ma_cross_context__dist_low_w1",
+   12.0
+  ]
+ ],
+ "truncated": [
+  "ma_cross_context__break_w1_x_dir"
+ ],
+ "core": [
+  "vol_rank",
+  "ma_geometry_ext__atr_vs_dist",
+  "ma_cross_context__di_minus",
+  "ma_geometry__slope_long_10",
+  "ma_geometry_ext__xlong_slope_20",
+  "regime_bad_prob",
+  "ma_geometry_ext__curv_long_10",
+  "ma_geometry__slope_short_streak",
+  "ma_cross_context__di_ratio",
+  "ma_cross_context__range_w1",
+  "ma_geometry__body_to_range",
+  "ma_geometry__dist",
+  "ma_geometry__bar_above_short",
+  "ma_geometry__dist_min_20"
+ ],
+ "engine_cols": [
+  "%-vol_rank",
+  "%-ma_geometry_ext__atr_vs_dist",
+  "%-ma_cross_context__di_minus",
+  "%-ma_geometry__slope_long_10",
+  "%-ma_geometry_ext__xlong_slope_20",
+  "%-regime_bad_prob",
+  "%-ma_geometry_ext__curv_long_10",
+  "%-ma_geometry__slope_short_streak",
+  "%-ma_cross_context__di_ratio",
+  "%-ma_cross_context__range_w1",
+  "%-ma_geometry__body_to_range",
+  "%-ma_geometry__dist",
+  "%-ma_geometry__bar_above_short",
+  "%-ma_geometry__dist_min_20"
+ ]
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/freqtrade/analytics/runs/_m2h_fnight_report.py", line 62, in <module>
+    main()
+    ~~~~^^
+  File "/freqtrade/analytics/runs/_m2h_fnight_report.py", line 37, in main
+    q = rep.loc[c]; y23 = cell(q["2023"]); y26 = cell(q["2026"])
+                          ~~~~^^^^^^^^^^^
+  File "/freqtrade/analytics/runs/_m2h_fnight_report.py", line 18, in cell
+    a, b, c = str(s).split("/"); return float(a), float(b), int(c)
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)

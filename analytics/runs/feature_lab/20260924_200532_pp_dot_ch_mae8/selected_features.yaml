@@ -1,0 +1,29 @@
+name: pp_dot_ch_mae8
+pair: DOT/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 8
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_cross_context__vol_x_adx
+- ma_cross_context__cusum_net_s
+- ma_cross_context__dist_low_w2
+- ma_geometry_ext__slope_short_std_20
+- ma_cross_context__bb_width_20
+- ma_cross_context__adx_change_1
+- ma_cross_context__range_m1_over_w1
+- ma_cross_context__cusum_fill_pos_s
+- ma_cross_context__vol_rank_200
+- ma_geometry_ext__ribbon_order
+- ma_geometry_ext__px_vs_mid
+- ma_geometry_ext__slope_rank_short_100
+- ma_cross_context__range_w1
+- ma_geometry__dist_lag5

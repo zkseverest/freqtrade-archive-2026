@@ -1,0 +1,29 @@
+name: pp_near_ch_mae12_w24
+pair: NEAR/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_cross_context__dist_low_w2
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__gap_low_w1_m1
+- ma_geometry__dist_z_50
+- ma_cross_context__squeeze_age
+- ma_cross_context__atr_ratio_7_28
+- ma_cross_context__di_plus
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__range_w1
+- ma_geometry_ext__mid_vs_long
+- ma_cross_context__bars_since_low_w1
+- ma_cross_context__bb_width_20
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__pos_in_m1

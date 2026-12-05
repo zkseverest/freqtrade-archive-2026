@@ -1,0 +1,225 @@
+{
+ "pair": "XRP",
+ "cross": [
+  "ema",
+  5,
+  20
+ ],
+ "label": {
+  "head": "tp",
+  "sl": 2.0,
+  "tp": 4.0,
+  "h": 36
+ },
+ "sample": "b",
+ "gate_p": 0.6,
+ "years": [
+  2023,
+  2024,
+  2025
+ ],
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "repeats": 5,
+ "n_events_sample": 233,
+ "pos_share": 0.2403,
+ "base_auc": {
+  "2023": 0.61,
+  "2024": 0.6496,
+  "2025": 0.6017
+ },
+ "mi_top": [
+  "ma_geometry__slope_long_3",
+  "ma_geometry__slope_long_10",
+  "ma_cross_context__di_ratio",
+  "ma_cross_context__dist_low_m1",
+  "ma_geometry__dist_vel",
+  "ma_cross_context__adx_rank_200",
+  "ma_geometry__dist_lag1",
+  "ma_geometry_ext__ma_long_env_pos",
+  "ma_geometry__n_cross_50",
+  "ma_cross_context__natr_14",
+  "ma_cross_context__cusum_fill_neg_s",
+  "ma_geometry__approach_gap",
+  "ma_geometry_ext__xlong_slope_20",
+  "ma_geometry__px_vs_long_pct",
+  "ma_cross_context__dist_low_w2",
+  "ma_cross_context__gap_low_w1_m1",
+  "ma_cross_context__bb_pos_20",
+  "ma_geometry__dist_abs",
+  "ma_geometry_ext__dist_vs_expected",
+  "ma_geometry__run_len_share",
+  "ma_geometry__slope_long_20",
+  "ma_cross_context__pos_in_w1",
+  "ma_geometry_ext__atr_vs_dist",
+  "ma_geometry__dist_pct_rank_200",
+  "ma_cross_context__dist_high_w1",
+  "ma_cross_context__cusum_rate_96",
+  "ma_geometry_ext__bars_since_px_cross_short",
+  "ma_cross_context__dist_high_w2",
+  "ma_cross_context__vol_x_adx",
+  "ma_geometry__slope_long_5",
+  "ma_geometry__slope_short_3",
+  "ma_geometry__cross_strength",
+  "ma_geometry__slope_short_5",
+  "ma_geometry__px_vs_long",
+  "ma_cross_context__adx_28",
+  "ma_cross_context__cusum_fill_pos_f",
+  "ma_geometry_ext__ribbon_width",
+  "ma_cross_context__atr_ratio_7_28",
+  "ma_geometry__slope_diff_5",
+  "ma_geometry__px_vs_short_pct",
+  "ma_cross_context__break_w1_x_dir",
+  "ma_geometry__bar_above_short",
+  "ma_geometry__dist_min_20",
+  "ma_cross_context__cusum_bars_since_f",
+  "ma_cross_context__cusum_last_sign_s",
+  "ma_cross_context__adx_x_dir",
+  "ma_geometry__dist_max_20",
+  "ma_geometry_ext__dist_curv_10",
+  "ma_geometry__dist",
+  "ma_geometry_ext__px_above_short_frac_20",
+  "ma_cross_context__range_m1_over_w1",
+  "ma_geometry_ext__px_vs_mid",
+  "ma_cross_context__cusum_fill_neg_f",
+  "ma_geometry__n_cross_100",
+  "ma_geometry__state_sign",
+  "ma_geometry_ext__short_vs_mid",
+  "ma_cross_context__gap_high_w1_m1",
+  "ma_cross_context__di_minus",
+  "ma_geometry__upper_wick",
+  "ma_cross_context__dist_low_w1"
+ ],
+ "stable": [
+  "ma_cross_context__dist_low_m1",
+  "ma_geometry__slope_short_5",
+  "ma_cross_context__adx_rank_200",
+  "ma_cross_context__di_ratio",
+  "ma_geometry__slope_short_3",
+  "ma_cross_context__gap_low_w1_m1",
+  "ma_geometry__run_len_share",
+  "ma_geometry__dist_min_20",
+  "ma_cross_context__vol_x_adx",
+  "ma_cross_context__adx_28",
+  "ma_geometry_ext__dist_curv_10",
+  "ma_cross_context__range_m1_over_w1",
+  "ma_cross_context__gap_high_w1_m1",
+  "ma_cross_context__cusum_fill_neg_s",
+  "ma_geometry_ext__short_vs_mid",
+  "ma_geometry__slope_long_10",
+  "ma_geometry_ext__bars_since_px_cross_short",
+  "ma_geometry__slope_long_5",
+  "ma_cross_context__cusum_bars_since_f",
+  "ma_geometry__dist_lag1",
+  "ma_cross_context__dist_high_w2",
+  "ma_geometry_ext__px_vs_mid",
+  "ma_geometry__n_cross_100",
+  "ma_geometry__slope_diff_5",
+  "ma_geometry_ext__atr_vs_dist",
+  "ma_cross_context__bb_pos_20",
+  "ma_geometry__approach_gap",
+  "ma_cross_context__dist_low_w2",
+  "ma_geometry__dist_max_20",
+  "ma_geometry__dist",
+  "ma_geometry__upper_wick",
+  "ma_geometry_ext__px_above_short_frac_20",
+  "ma_geometry__bar_above_short",
+  "ma_cross_context__cusum_last_sign_s",
+  "ma_cross_context__adx_x_dir"
+ ],
+ "corr_dropped": [
+  [
+   "ma_geometry__slope_long_10",
+   "ma_geometry__dist_min_20",
+   0.906
+  ],
+  [
+   "ma_geometry__slope_long_5",
+   "ma_geometry__dist_min_20",
+   0.948
+  ],
+  [
+   "ma_geometry__dist_lag1",
+   "ma_geometry__dist_min_20",
+   0.932
+  ],
+  [
+   "ma_geometry__slope_diff_5",
+   "ma_geometry__slope_short_5",
+   0.948
+  ],
+  [
+   "ma_geometry__dist_max_20",
+   "ma_geometry__dist_min_20",
+   0.917
+  ],
+  [
+   "ma_geometry__dist",
+   "ma_geometry__dist_min_20",
+   0.95
+  ]
+ ],
+ "vif_dropped": [
+  [
+   "ma_geometry_ext__px_vs_mid",
+   24.62
+  ],
+  [
+   "ma_cross_context__gap_low_w1_m1",
+   20.37
+  ],
+  [
+   "ma_geometry__slope_short_3",
+   12.58
+  ]
+ ],
+ "truncated": [
+  "ma_cross_context__cusum_bars_since_f",
+  "ma_cross_context__dist_high_w2",
+  "ma_geometry__n_cross_100",
+  "ma_geometry_ext__atr_vs_dist",
+  "ma_cross_context__bb_pos_20",
+  "ma_geometry__approach_gap",
+  "ma_cross_context__dist_low_w2",
+  "ma_geometry__upper_wick",
+  "ma_geometry_ext__px_above_short_frac_20",
+  "ma_geometry__bar_above_short",
+  "ma_cross_context__cusum_last_sign_s",
+  "ma_cross_context__adx_x_dir"
+ ],
+ "core": [
+  "ma_cross_context__dist_low_m1",
+  "ma_geometry__slope_short_5",
+  "ma_cross_context__adx_rank_200",
+  "ma_cross_context__di_ratio",
+  "ma_geometry__run_len_share",
+  "ma_geometry__dist_min_20",
+  "ma_cross_context__vol_x_adx",
+  "ma_cross_context__adx_28",
+  "ma_geometry_ext__dist_curv_10",
+  "ma_cross_context__range_m1_over_w1",
+  "ma_cross_context__gap_high_w1_m1",
+  "ma_cross_context__cusum_fill_neg_s",
+  "ma_geometry_ext__short_vs_mid",
+  "ma_geometry_ext__bars_since_px_cross_short"
+ ],
+ "engine_cols": [
+  "%-ma_cross_context__dist_low_m1",
+  "%-ma_geometry__slope_short_5",
+  "%-ma_cross_context__adx_rank_200",
+  "%-ma_cross_context__di_ratio",
+  "%-ma_geometry__run_len_share",
+  "%-ma_geometry__dist_min_20",
+  "%-ma_cross_context__vol_x_adx",
+  "%-ma_cross_context__adx_28",
+  "%-ma_geometry_ext__dist_curv_10",
+  "%-ma_cross_context__range_m1_over_w1",
+  "%-ma_cross_context__gap_high_w1_m1",
+  "%-ma_cross_context__cusum_fill_neg_s",
+  "%-ma_geometry_ext__short_vs_mid",
+  "%-ma_geometry_ext__bars_since_px_cross_short"
+ ]
+}

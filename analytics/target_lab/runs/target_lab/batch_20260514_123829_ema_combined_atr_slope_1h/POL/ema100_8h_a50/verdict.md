@@ -1,0 +1,34 @@
+# Target Lab Report: POL_ema100_8h_a50
+
+**Pair:** POL  
+**Timeframe:** 1h  
+**Timerange:** 20250101-20260101  
+
+## Decision: **REWORK**
+
+## Metrics
+
+| Variant | Metric | Value | Threshold | Pass |
+|---------|--------|-------|-----------|------|
+| default | Oracle Sharpe | 31.640 | 1.5/2.5 | |
+| default | Win Rate | 64.85% | 0.50/0.55 | |
+| default | IC | 0.8195 | 0.02/0.04 | |
+| default | Stability σ | 10.390 | 1.5/1.0 | |
+| default | Tradability | 57.57% | 0.25/0.40 | |
+
+## Reasoning
+- Oracle Sharpe: 31.640 vs 1.5/2.5 → ✅
+- Win Rate: 0.649 vs 0.5/0.55 → ✅
+- IC: 0.819 vs 0.02/0.04 → ✅
+- Stability σ(Sharpe): 10.390 vs 1.5/1.0 → ❌
+- Tradability: 0.576 vs 0.25/0.4 → ✅
+
+## Next Steps
+- Изменить горизонт (±50%)
+- Нормализовать таргет на ATR или волатильность
+- Рассмотреть переход к классификации (triple-barrier)
+
+## Artifacts
+- distribution.png
+- oracle_equity.png
+- metrics.json

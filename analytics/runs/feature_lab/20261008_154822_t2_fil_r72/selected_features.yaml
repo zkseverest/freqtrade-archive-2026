@@ -1,0 +1,30 @@
+name: t2_fil_r72
+pair: FIL/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 72
+    sl_mult: 3.0
+    tp_mult: 4.0
+    cost_frac: 0.0012
+    mode: r
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_cross_context__adx_14
+- ma_geometry__body_to_range
+- ma_geometry__dist_max_20
+- ma_cross_context__atr_change_10
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__vol_rank_200
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__bars_since_low_w1
+- ma_cross_context__cusum_fill_neg_f
+- ma_geometry__dist_z_50
+- ma_geometry__prev_state_len
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__adx_change_1

@@ -1,0 +1,29 @@
+name: t3_bnb_mae6
+pair: BNB/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 6
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_cross_context__di_plus
+- ma_cross_context__dist_low_m1
+- ma_cross_context__vol_rank_200
+- ma_geometry__close_pos_in_bar
+- ma_geometry__body_to_range
+- ma_geometry__bar_range
+- ma_geometry__lower_wick
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__adx_14
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry__approach_gap
+- ma_geometry__dist_std_20
+- ma_cross_context__cusum_fill_pos_s
+- ma_geometry_ext__mid_vs_long

@@ -1,0 +1,34 @@
+name: mp_20260523_122830_IOTA_ppr_short
+pair: IOTA/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- swing_position__swing_pos_120
+- trend__adx_28
+- swing_position__dist_to_high_8
+- microstructure__cvd_change_50
+- macd_extended__bars_since_macd_zero_cross
+- microstructure__cvd_change_20
+- volatility__gk_vol_30
+- ichimoku__cloud_thickness
+- microstructure__upper_wick_ratio
+- time__dom_sin
+- swing_position__dist_to_low_48
+- sequence_patterns__hh_count_20
+- ichimoku__senkou_a_vs_b
+- sequence_patterns__close_pos_in_3_range
+- multi_timeframe__1d_vs_1h_atr_ratio
+- macd_extended__signal_zscore_50
+- volatility__realized_vol_60
+- trend__macd
+- multi_timeframe__1d_trend
+- momentum__stoch_d_9
+- time__hour_cos
+- volume__cmf_20

@@ -1,0 +1,30 @@
+name: tc_atrratio_ib_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_ratio
+  params:
+    atr_period: 14
+    horizon: 24
+features:
+- levels__dist_pwh
+- volatility__atr_ratio_200
+- smart_money__eql_count_20
+- impulse__atr_pct_5
+- strategy_metrics__ret_skew_24
+- impulse__range_expansion
+- levels__dist_roll120l
+- macd_extended__hist_energy_20
+- volatility__bb_width_20
+- prediction_proxy__ppx_flip_rate_48
+- regime__ret_kurt_50
+- smart_money__eql_dist_50
+- returns__autocorr_1_50
+- time__dow_cos
+- microstructure__true_range_rel
+- sequence_patterns__range_expansion_10_50
+- momentum__cci_14
+- levels__dist_round_c
+- trend__macd
+- time__dow_sin

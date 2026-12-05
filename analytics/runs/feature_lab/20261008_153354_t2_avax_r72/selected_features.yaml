@@ -1,0 +1,30 @@
+name: t2_avax_r72
+pair: AVAX/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 72
+    sl_mult: 2.0
+    tp_mult: 6.0
+    cost_frac: 0.0012
+    mode: r
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_cross_context__bb_width_rank_200
+- ma_geometry__dist_pct_rank_200
+- ma_geometry_ext__curv_long_10
+- ma_cross_context__dist_low_w2
+- ma_cross_context__bb_width_20
+- ma_cross_context__dist_low_w1
+- ma_geometry__bar_range
+- ma_cross_context__cusum_align_f_s
+- ma_cross_context__cusum_bars_since_s
+- ma_geometry_ext__dist_curv_10
+- ma_cross_context__adx_change_1
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__parkinson_20
+- ma_cross_context__atr_change_10

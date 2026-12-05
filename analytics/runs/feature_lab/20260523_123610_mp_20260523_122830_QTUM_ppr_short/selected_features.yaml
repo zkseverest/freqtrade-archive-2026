@@ -1,0 +1,36 @@
+name: mp_20260523_122830_QTUM_ppr_short
+pair: QTUM/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- microstructure__cvd_change_20
+- momentum__cci_21
+- swing_position__dist_to_high_24
+- volume__vol_ratio_50
+- time__dom_sin
+- microstructure__close_position
+- time__hour_cos
+- swing_position__dist_to_low_24
+- time__dow_cos
+- trend__supertrend_dir
+- volume__obv
+- macd_extended__divergence_10
+- sequence_patterns__same_dir_count_3
+- trend__macd
+- microstructure__true_range_rel
+- time__hour_sin
+- volume__vol_zscore_100
+- volume__vol_ratio_20
+- returns__cum_ret_5
+- regime__vol_regime
+- sequence_patterns__is_wr4
+- sequence_patterns__dir_signature_4
+- sequence_patterns__same_dir_count_8
+- time__month_cos

@@ -1,0 +1,33 @@
+name: mp_20260523_122830_1INCH_ppr_short
+pair: 1INCH/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- time__is_sunday
+- volatility__atr_ratio_200
+- swing_position__dist_to_high_24
+- ichimoku__chikou_vs_cloud_bot_26
+- returns__ret_lag_3
+- multi_timeframe__4h_adx
+- macd_extended__bars_since_hist_flip
+- regime__vol_regime
+- macd_extended__price_macd_corr_20
+- macd_extended__signal_zscore_50
+- returns__logret_lag_8
+- momentum__willr_28
+- sequence_patterns__trend_structure_20
+- multi_timeframe__1d_ema_dist_20
+- trend__ema_spread_50_200
+- sequence_patterns__dir_signature_4
+- sequence_patterns__hh_count_5
+- momentum__roc_20
+- sequence_patterns__same_dir_count_3
+- volume__vol_zscore_100
+- regime__is_strong_trend

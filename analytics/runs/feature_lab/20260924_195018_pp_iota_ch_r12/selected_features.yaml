@@ -1,0 +1,29 @@
+name: pp_iota_ch_r12
+pair: IOTA/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 12
+    sl_mult: 3.0
+    tp_mult: 4.0
+    cost_frac: 0.0012
+    mode: r
+    short: 20
+    long: 100
+    kind: wma
+features:
+- ma_cross_context__adx_14
+- ma_cross_context__range_w1
+- ma_geometry_ext__bars_since_px_cross_short
+- ma_cross_context__bars_since_high_w1
+- ma_geometry__slope_long_3
+- ma_geometry__bar_range
+- ma_cross_context__di_minus
+- ma_cross_context__parkinson_20
+- ma_cross_context__adx_change_1
+- ma_geometry__dist_z_50
+- ma_cross_context__dist_high_w2
+- ma_geometry__slope_long_10
+- ma_geometry__slope_short_streak

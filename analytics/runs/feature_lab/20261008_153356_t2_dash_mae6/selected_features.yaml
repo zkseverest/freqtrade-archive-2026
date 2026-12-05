@@ -1,0 +1,29 @@
+name: t2_dash_mae6
+pair: DASH/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 6
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_geometry_ext__curv_long_10
+- ma_geometry__efficiency_20
+- ma_cross_context__dist_high_w2
+- ma_cross_context__adx_rank_200
+- ma_cross_context__bb_width_rank_200
+- ma_geometry__dist_max_20
+- ma_geometry_ext__ribbon_width
+- ma_geometry__body_to_range
+- ma_cross_context__vol_x_adx
+- ma_geometry__dist_z_50
+- ma_cross_context__dist_high_w1
+- ma_cross_context__parkinson_20
+- ma_cross_context__vol_rank_200
+- ma_geometry__slope_long_r2_20

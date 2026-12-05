@@ -1,0 +1,34 @@
+name: mp_20260523_122830_ENJ_ppr_short
+pair: ENJ/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- volatility__bb_width_50
+- momentum__cci_21
+- trend__dmp_28
+- microstructure__body_ratio
+- returns__autocorr_1_20
+- ichimoku__cloud_thickness
+- returns__cum_ret_5
+- swing_position__dist_to_low_24
+- macd_extended__bars_since_macd_zero_cross
+- trend__ema_dist_10
+- momentum__cci_14
+- trend__ema_spread_20_50
+- ichimoku__price_vs_tenkan
+- sequence_patterns__is_wr7
+- multi_timeframe__4h_price_vs_ema200
+- sequence_patterns__is_nr4
+- regime__trend_strength_100
+- multi_timeframe__4h_ema_cross
+- sequence_patterns__ll_count_10
+- volume__obv_change_10
+- multi_timeframe__4h_atr_pct
+- macd_extended__price_macd_corr_10

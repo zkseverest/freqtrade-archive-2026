@@ -1,0 +1,15 @@
+{
+ "_comment": "Grid 1h ч.7 цикл 2, e·25 (справочно — узел приёмку не прошёл: растущее окно 37.9 %): слои капитала F1а-фин + вето extw12 раздельные 40 % и 30 % (Q15 пула п. 2, мин. 200, дамп e_q_a200) — плечо 3 / фикс 5 без лимита (= bot52) / фикс 5 · лимит 12; ge_pf.py, ликвидации path, приоритет rank. Опора — e_20pf.",
+ "series": {
+  "X40": {"tf": "1h", "nodes": "e_25a", "node": 2, "pred": "e_q_a200", "ref": "e_25p:2", "years": "2022-2026"},
+  "X30": {"tf": "1h", "nodes": "e_25a", "node": 1, "pred": "e_q_a200", "ref": "e_25p:1", "years": "2022-2026"}
+ },
+ "chains": [
+  {"name": "X40·3", "series": ["X40"], "lev": "3", "liq": "path"},
+  {"name": "X40·5", "series": ["X40"], "lev": "5", "liq": "path"},
+  {"name": "X40·L12·5", "series": ["X40"], "lev": "5", "limit": 12, "prio": "rank", "liq": "path"},
+  {"name": "X30·3", "series": ["X30"], "lev": "3", "liq": "path"},
+  {"name": "X30·5", "series": ["X30"], "lev": "5", "liq": "path"},
+  {"name": "X30·L12·5", "series": ["X30"], "lev": "5", "limit": 12, "prio": "rank", "liq": "path"}
+ ]
+}

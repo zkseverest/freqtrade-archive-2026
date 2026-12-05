@@ -1,0 +1,436 @@
+{
+ "dry_run": true,
+ "stake_currency": "USDT",
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "tradable_balance_ratio": 0.99,
+ "timeframe": "2h",
+ "startup_candle_count": 2490,
+ "dataformat_ohlcv": "feather",
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1,
+  "price_last_balance": 0.0,
+  "check_depth_of_market": {
+   "enabled": false,
+   "bids_to_ask_delta": 1
+  }
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "order_types": {
+  "entry": "market",
+  "exit": "market",
+  "emergency_exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "unfilledtimeout": {
+  "entry": 10,
+  "exit": 10,
+  "unit": "minutes"
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "bot_loop_start_timeout": 60,
+ "bot_name": "a1027_bot47_main",
+ "stake_amount": 100,
+ "max_open_trades": 9,
+ "dry_run_wallet": 5000,
+ "position_adjustment_enable": true,
+ "exchange": {
+  "name": "binance",
+  "ccxt_config": {},
+  "ccxt_async_config": {},
+  "pair_whitelist": [
+   "IOTA/USDT:USDT",
+   "DOT/USDT:USDT",
+   "NEAR/USDT:USDT",
+   "ENJ/USDT:USDT",
+   "AAVE/USDT:USDT",
+   "DASH/USDT:USDT",
+   "ADA/USDT:USDT",
+   "LTC/USDT:USDT",
+   "SOL/USDT:USDT",
+   "BTC/USDT:USDT",
+   "BNB/USDT:USDT",
+   "ETH/USDT:USDT",
+   "XRP/USDT:USDT",
+   "XLM/USDT:USDT",
+   "LINK/USDT:USDT",
+   "ATOM/USDT:USDT",
+   "1INCH/USDT:USDT",
+   "1000SHIB/USDT:USDT",
+   "TRX/USDT:USDT",
+   "XMR/USDT:USDT",
+   "OP/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "macross": {
+  "leverage": 10.0
+ },
+ "macross_pairs": {
+  "IOTA/USDT:USDT": {
+   "kind": "wma",
+   "short": 20,
+   "long": 100,
+   "sl_mult": 4.0,
+   "tp_mult": 4.0,
+   "max_bars": 48
+  },
+  "DOT/USDT:USDT": {
+   "kind": "sma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 2.5,
+   "tp_mult": 5.0,
+   "max_bars": 72,
+   "dtrend_gate": {
+    "max_q": 0.67
+   }
+  },
+  "NEAR/USDT:USDT": {
+   "kind": "ema",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 2.0,
+   "tp_mult": 5.0,
+   "max_bars": 48,
+   "runner_mode": "th"
+  },
+  "ENJ/USDT:USDT": {
+   "kind": "sma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 2.5,
+   "tp_mult": 5.0,
+   "max_bars": 48,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 5.0,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   }
+  },
+  "AAVE/USDT:USDT": {
+   "kind": "wma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 3.0,
+   "tp_mult": 5.0,
+   "max_bars": 72,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 2.5,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   }
+  },
+  "DASH/USDT:USDT": {
+   "kind": "ema",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 2.0,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   }
+  },
+  "ADA/USDT:USDT": {
+   "kind": "ema",
+   "short": 12,
+   "long": 48,
+   "sl_mult": 2.5,
+   "tp_mult": 6.0,
+   "max_bars": 96,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 4.0,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   }
+  },
+  "LTC/USDT:USDT": {
+   "kind": "wma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.35,
+    "target_atr": 1.5,
+    "trigger": "rate"
+   },
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   }
+  },
+  "SOL/USDT:USDT": {
+   "kind": "ema",
+   "short": 12,
+   "long": 48,
+   "sl_mult": 3.0,
+   "tp_mult": 6.0,
+   "max_bars": 96,
+   "exit_be_r": 0.75
+  },
+  "BTC/USDT:USDT": {
+   "kind": "sma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 3.0,
+   "tp_mult": 6.0,
+   "max_bars": 96,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.75,
+    "target_atr": 3.0,
+    "trigger": "rate"
+   }
+  },
+  "BNB/USDT:USDT": {
+   "kind": "ema",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.35,
+    "target_atr": 1.5,
+    "trigger": "rate"
+   },
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.5
+    }
+   },
+   "runner_mode": "trailc",
+   "runner_trail_atr": 2.0
+  },
+  "ETH/USDT:USDT": {
+   "kind": "wma",
+   "short": 12,
+   "long": 48,
+   "sl_mult": 3.0,
+   "tp_mult": 5.0,
+   "max_bars": 72,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 5.0
+  },
+  "XRP/USDT:USDT": {
+   "kind": "sma",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 2.5,
+   "tp_mult": 5.0,
+   "max_bars": 72,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.35,
+    "target_atr": 3.0,
+    "trigger": "rate"
+   },
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   },
+   "runner_mode": "trailc",
+   "runner_trail_atr": 2.5
+  },
+  "XLM/USDT:USDT": {
+   "kind": "sma",
+   "short": 10,
+   "long": 50,
+   "sl_mult": 2.5,
+   "tp_mult": 5.0,
+   "max_bars": 48,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 2.0
+  },
+  "LINK/USDT:USDT": {
+   "kind": "sma",
+   "short": 10,
+   "long": 40,
+   "sl_mult": 2.5,
+   "tp_mult": 3.0,
+   "max_bars": 72
+  },
+  "ATOM/USDT:USDT": {
+   "kind": "sma",
+   "short": 10,
+   "long": 40,
+   "sl_mult": 2.5,
+   "tp_mult": 3.0,
+   "max_bars": 72,
+   "vol_state": {
+    "enabled": true,
+    "log_entries": false
+   },
+   "regime": {
+    "enabled": true,
+    "gate_p": 0.5,
+    "file": "/freqtrade/user_data/configs/regime2h/ATOM_2h_A_d30_Em_volrank.csv"
+   }
+  },
+  "1INCH/USDT:USDT": {
+   "kind": "ema",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 2.5,
+   "tp_mult": 6.0,
+   "max_bars": 72
+  },
+  "1000SHIB/USDT:USDT": {
+   "kind": "sma",
+   "short": 8,
+   "long": 34,
+   "sl_mult": 3.0,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.25,
+    "target_atr": 2.0,
+    "trigger": "rate"
+   },
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   },
+   "runner_mode": "trailc",
+   "runner_trail_atr": 5.0
+  },
+  "TRX/USDT:USDT": {
+   "kind": "sma",
+   "short": 5,
+   "long": 20,
+   "sl_mult": 1.5,
+   "tp_mult": 4.0,
+   "max_bars": 96,
+   "runner_mode": "trailc",
+   "runner_trail_atr": 2.0,
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.5
+    }
+   }
+  },
+  "XMR/USDT:USDT": {
+   "kind": "sma",
+   "short": 5,
+   "long": 20,
+   "sl_mult": 2.0,
+   "tp_mult": 6.0,
+   "max_bars": 96,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.5,
+    "target_atr": 3.0,
+    "trigger": "rate"
+   },
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.25
+    }
+   }
+  },
+  "OP/USDT:USDT": {
+   "kind": "ema",
+   "short": 10,
+   "long": 40,
+   "sl_mult": 3.0,
+   "tp_mult": 6.0,
+   "max_bars": 48,
+   "intra": {
+    "enabled": true,
+    "pullback_atr": 0.35,
+    "target_atr": 3.0,
+    "trigger": "rate"
+   },
+   "sizing": {
+    "wtrend": {
+     "up": 2.0,
+     "down": 0.5
+    }
+   },
+   "leverage": 5.0
+  }
+ },
+ "_meta": {
+  "portfolio": "П1 — без ML, общий по эшелонам 1–4 (21 пара)",
+  "source": "configs/pairs/m2h/pfb1_reg.json (VPS-2); user-data-ai/strategies/MACross_2h_Pairs_AllTiers_Portfolios.md §3–§5, §8; user-data-ai/strategies/MACross_2h_Pairs_Tier4_v4_Report.md",
+  "decision": "решение пользователя 16.10.2026: П1 без ML, плечо 10, лимит 8; решение пользователя 21.10.2026: добавить по одной ноге OP (bot47 — К3-вариант, плечо 5; bot48 — A C1, плечо 10; bot49 — A + EmV + тейк-трейл 0.25, плечо 10), движок с разным плечом по парам, лимит позиций увеличить",
+  "legs": {
+   "IOTA/USDT:USDT": "эшелон 1: pp1_iota_w20_100_s4t4_h48 — bot44",
+   "DOT/USDT:USDT": "эшелон 1: pg0_dot_base_dq67 — bot44",
+   "NEAR/USDT:USDT": "эшелон 1: pp1_near_e8_34_s2t5_h48_th — bot44",
+   "ENJ/USDT:USDT": "эшелон 2: t2bx_enj_tc5_sz025 — экв. +490, PF ср 2.19, мин 1.08, 2026 +244 (без ML)",
+   "AAVE/USDT:USDT": "эшелон 2: t2bx_aave_tc2.5_sz025 — экв. +449, PF ср 1.76, мин 1.20, 2026 +34 (без ML)",
+   "DASH/USDT:USDT": "эшелон 2: t2bx_dash_tc2_sz025 — экв. +514, PF ср 2.06, мин 1.69, 2026 +313 (без ML)",
+   "ADA/USDT:USDT": "эшелон 2: t2bx_ada_tc4_sz025 — экв. +355, PF ср 1.86, мин 0.59, 2026 +15 (без ML)",
+   "LTC/USDT:USDT": "эшелон 2: t2ix_ltc_k0.35_m1.5_sz025 — экв. +338, PF ср 1.72, мин 1.48, 2026 +21 (без ML)",
+   "SOL/USDT:USDT": "эшелон 2: t2bx_sol_be0.75 — добавлено пользователем 13.10, лучший без ML",
+   "BTC/USDT:USDT": "эшелон 3: t3ix_btc_k0.75_m3 — экв. +83, PF ср 1.35, мин 0.87, 2026 +1, сделок/год 64 (без ML)",
+   "BNB/USDT:USDT": "эшелон 3: t3ixc_bnb_k0.35_m1.5_sz05_tc2 — экв. +116, PF ср 1.53, мин 0.95, 2026 +40, сделок/год 64 (без ML)",
+   "ETH/USDT:USDT": "эшелон 3: t3bx_eth_tc5 — экв. +111, PF ср 1.35, мин 0.64, 2026 +14, сделок/год 57 (без ML)",
+   "XRP/USDT:USDT": "эшелон 3: t3ixc_xrp_k0.35_m3_sz025_tc2.5 — экв. +214, PF ср 1.30, мин 0.83, 2026 +16, сделок/год 90 (без ML)",
+   "XLM/USDT:USDT": "эшелон 3: t3bx_xlm_tc2 — экв. +218, PF ср 1.50, мин 1.30, 2026 +152, сделок/год 78 (без ML); К2-база",
+   "LINK/USDT:USDT": "эшелон 3: t3p1_link_s10_40_s2.5t3_h72 — экв. +129, PF ср 1.22, мин 1.04, 2026 +22, сделок/год 85 (без ML)",
+   "ATOM/USDT:USDT": "эшелон 3: t3g_atom_em50 — экв. +168, PF ср 1.28, мин 0.87, 2026 +18, сделок/год 77 (без ML)",
+   "1INCH/USDT:USDT": "эшелон 3: t3p1_1inch_e8_34_s2.5t6_h72 — экв. +244, PF ср 1.46, мин 1.19, 2026 -169, сделок/год 67 (без ML); 2026 ≤ 0 — вариантов с 2026 > 0 нет",
+   "1000SHIB/USDT:USDT": "эшелон 3: t3ixc_1000shib_k0.25_m2_sz025_tc5 — экв. +264, PF ср 1.88, мин 1.36, 2026 +21, сделок/год 54 (без ML); К2-база",
+   "TRX/USDT:USDT": "эшелон 3: t3bx_trx_tc2_sz05 — экв. +42, PF ср 1.12, мин 0.86, 2026 +65, сделок/год 142 (без ML)",
+   "XMR/USDT:USDT": "эшелон 3: t3ix_xmr_k0.5_m3_sz025 — экв. +106, PF ср 1.25, мин 0.91, 2026 +940, сделок/год 103 (без ML)",
+   "OP/USDT:USDT": "эшелон 4: t4ix_op_k0.35_m3_sz05 — эшелон 4, К3-вариант без ML: докупка 0.35 ATR / цель +3 ATR + сайзинг по недельному тренду ×2 / ×0.5; плечо 5: +1 152 USDT/год (2023–2025), PF ср 1.81 / мин 1.66, 2026 янв–сен +146, ликвидаций 0, K2′ 0.49 [плечо 5]"
+  },
+  "backtest_reference": "плечо 10 (OP 5), лимит 9: +11 026 USDT/год (2022–2025), PF по годам ср 1.52 / мин 1.28, просадка 2 179, необходимый капитал 4 464, доход на капитал 247 %/год, 2026 янв–авг +6 097, ликвидаций 84 (2022–2026); модель эталона — как 16.10 (сделки одиночных прогонов, лимит позиций по времени открытия); OP — одиночные прогоны v4 (К3 — 2023–2026, ML — 2024–2026; в 2022 / 2023 вклад OP 0); 2026 = янв–авг; скрипт analytics/runs/_m2h_all_portfolios_op.py",
+  "backtest_reference_2026_10_16": "без OP, плечо 10, лимит 8: +10 441 USDT/год, PF 1.54 / 1.32, просадка 1 747, капитал 3 832, 272 %/год, 2026 янв–авг +5 399, ликвидаций 77",
+  "live_note": "стейк-маржа 100, плечо 10 (позиция 1 000), лимит одновременных позиций — общий на бот; стоп дальше цены ликвидации freqtrade подтягивает к ликвидации; в live история 2h ≤ 2400 свечей (≈ 200 дн) — ранги за 365 дн (vol_rank, фильтры dq67 / vs67, продление EmV моделью) считаются по окну ≈ 200 дн; EmV: CSV детектора до 31.08.2026, далее модель детектора (обучена 01.08.2026) — как в бэктестах 2026; плечо по парам: `macross_pairs[пара].leverage` (движок pf2 с 21.10), без ключа — общее `macross.leverage`",
+  "frequi": "https://freq.kos2ai.ru/bot47/"
+ },
+ "audit1023": {
+  "live_start": "2026-10-16 11:47:37+00:00",
+  "switch": "2026-10-21 06:32:30+00:00",
+  "old_limit": 8,
+  "new_pairs": [
+   "OP/USDT:USDT"
+  ]
+ }
+}

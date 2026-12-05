@@ -1,0 +1,26 @@
+name: dt_pp_sharpe_xrp
+pair: XRP/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: forward_sharpe
+  params:
+    horizon: 24
+features:
+- levels__dist_round_c
+- strategy_metrics__win_rate_168
+- strategy_metrics__ret_skew_24
+- time__dom_cos
+- strategy_metrics__tail_ratio_72
+- multi_timeframe__1d_atr_pct
+- time__hours_to_friday_8utc
+- time__dom_sin
+- momentum__cci_28
+- trend__dmn_14
+- smart_money__bos_high_dist_10
+- prediction_proxy__ppx_flip_rate_96
+- strategy_metrics__cur_dd_72
+- swing_position__dist_to_high_240
+- swing_position__dist_to_low_240
+- impulse__range_expansion
+- microstructure__true_range_rel

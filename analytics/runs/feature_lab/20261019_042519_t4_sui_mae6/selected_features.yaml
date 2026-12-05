@@ -1,0 +1,29 @@
+name: t4_sui_mae6
+pair: SUI/USDT:USDT
+timeframe: 2h
+timerange: 20240101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 6
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 40
+    kind: ema
+features:
+- ma_geometry_ext__atr_vs_dist
+- ma_geometry__close_pos_in_bar
+- ma_geometry__efficiency_20
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__adx_14
+- ma_cross_context__atr_ratio_7_28
+- ma_geometry__n_cross_100
+- ma_geometry__slope_long_10
+- ma_cross_context__adx_slope_5
+- ma_geometry__bar_range
+- ma_geometry__lower_wick
+- ma_cross_context__cusum_last_sign_s
+- ma_geometry_ext__curv_short_5

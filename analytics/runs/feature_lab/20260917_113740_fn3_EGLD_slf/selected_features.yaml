@@ -1,0 +1,29 @@
+name: fn3_EGLD_slf
+pair: EGLD/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 24
+    sl_mult: 2.5
+    mode: sl_first
+    short: 10
+    long: 50
+    kind: wma
+    tp_mult: 5.0
+features:
+- ma_geometry_ext__curv_short_5
+- ma_cross_context__parkinson_20
+- ma_cross_context__bb_width_20
+- ma_cross_context__gap_low_w1_m1
+- ma_geometry__slope_short_r2_10
+- ma_geometry__bar_range
+- ma_geometry__dist_lag5
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__dist_high_w2
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__adx_14
+- ma_geometry__slope_long_5
+- ma_cross_context__cusum_bars_since_f
+- ma_cross_context__cusum_net_f

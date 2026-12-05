@@ -1,0 +1,33 @@
+F1а: кандидаты из кэша F1а_6f500a315c.feather (4272)
+F1аП: кандидаты из кэша F1аП_e2adf5bd68.feather (4272)
+F1аL: кандидаты из кэша F1аL_4b37b52c21.feather (4272)
+F1аML: кандидаты из кэша F1аML_4652083049.feather (2954)
+К1: кандидаты из кэша К1_81c05eec77.feather (1288)
+F4в: кандидаты из кэша F4в_e6915a15e2.feather (953)
+F4вML: готовые сделки stand:h_13_4h_k6v:13 (433); стоп / ранг из F4в
+ft№1: готовые сделки zip:runs/grid_1h4h_p2/ref2h/backtest-result-2026-10-14_15-24-18.zip (622); стоп / ранг из К1
+ftF1аSG: готовые сделки zip:backtest_results/grid_1h4h/gh_P6_A.zip@2021-01-01@2023-08-01+backtest_results/grid_1h4h/gh_P6_B.zip@2023-08-01@2025-03-03+backtest_results/grid_1h4h/gh_P6_C.zip@2025-03-03@2027-01-01 (3155); стоп / ранг из F1а
+ftF4в: готовые сделки zip:backtest_results/grid_1h4h/gh_F4v.zip (900); стоп / ранг из F4в
+REG F1а = h_6m1:0: REG_OK (сделок 3502 / 3502)
+REG F1аП = h_14_1h:4: REG_OK (сделок 3171 / 3171)
+REG F1аL = p_3_1h:4: REG_OK (сделок 3527 / 3527)
+REG F1аML = p_10s42:2: REG_OK (сделок 2536 / 2536)
+REG К1 = p_0c2:0: REG_OK (сделок 1153 / 1153)
+REG F4в = h_6m4:1: REG_OK (сделок 916 / 916)
+PSUM F1а·reg = «1h F1а»: PSUM_≈ (max |Δ| 4.44e-16)
+PSUM F1аП·reg = «1h F1а·пауза»: PSUM_≈ (max |Δ| 1.14e-13)
+PSUM F1аL·reg = «1h F1а·стоп у уровня»: PSUM_≈ (max |Δ| 2.22e-16)
+PSUM F1аML·reg = «1h F1а·ML contx30»: PSUM_≈ (max |Δ| 2.22e-16)
+PSUM К1·reg = «2h К1»: PSUM_≈ (max |Δ| 8.53e-14)
+PSUM F4в·reg = «4h F4в»: PSUM_≈ (max |Δ| 4.55e-13)
+PSUM F4вML·reg = «4h F4в·ML mae24 50»: PSUM_OK
+PSUM ft№1·reg = «2h № 1 ft»: PSUM_OK
+PSUM ftF1аSG·reg = «1h F1а·StoplossGuard ft»: PSUM_OK
+PSUM ftF4в·reg = «4h F4в ft»: PSUM_OK
+PSUM K-A·reg = «1h F1а·пауза+2h К1+4h F4в»: PSUM_≈ (max |Δ| 2.27e-13)
+PSUM K-B·reg = «1h F1а·пауза+2h К1+4h F4в·ML mae24 50»: PSUM_≈ (max |Δ| 1.14e-13)
+PSUM K-C·reg = «1h F1а·стоп у уровня+2h К1+4h F4в»: PSUM_≈ (max |Δ| 9.09e-13)
+PSUM K-D·reg = «1h F1а·StoplossGuard ft+2h № 1 ft+4h F4в ft»: PSUM_≈ (max |Δ| 4.44e-16)
+STAND F1а·L10·stand: стенд v_0s1:0: сделок 3519 / 3519, общих 3519, причина совпала 3519, max |ΔP&L| 1.14e-12, Σ 43394.40 / 43394.40, ликв. 75 / 75 → STAND_OK
+STAND F4в·L5·stand: стенд v_0s4:0: сделок 917 / 917, общих 917, причина совпала 917, max |ΔP&L| 4.55e-13, Σ 11575.95 / 11575.95, ликв. 19 / 19 → STAND_OK
+STAND F4в·L10·stand: стенд v_0s4:1: сделок 927 / 927, общих 927, причина совпала 927, max |ΔP&L| 1.48e-12, Σ 20694.20 / 20694.20, ликв. 105 / 105 → STAND_OK

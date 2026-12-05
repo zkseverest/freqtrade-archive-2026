@@ -1,0 +1,29 @@
+name: tc_emaslope_ib_aave
+pair: AAVE/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: ema_slope_angle
+  params:
+    ema_period: 50
+    horizon: 24
+features:
+- strategy_metrics__kelly_24
+- macd_extended__macd_zscore_50
+- levels__dist_frac_h
+- trend__dmn_14
+- levels__dist_roll24l
+- trend__macd
+- strategy_metrics__cur_dd_72
+- strategy_metrics__kelly_72
+- strategy_metrics__cur_dd_24
+- smart_money__fvg_bear_resist_dist
+- momentum__stoch_k_21
+- ichimoku__price_to_cloud_top
+- volume__cmf_20
+- returns__cum_ret_50
+- swing_position__dist_to_low_120
+- smart_money__fvg_bull_count_50
+- strategy_metrics__profit_factor_24
+- strategy_metrics__calmar_24
+- levels__dist_roll120h

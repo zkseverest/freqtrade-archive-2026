@@ -1,0 +1,35 @@
+name: mp_20260523_122830_XMR_ppr_short
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: atr_hit_21
+  params:
+    SL_K: 1.0
+    TP_K: 2.0
+    atr_period: 14
+    horizon: 12
+features:
+- microstructure__close_position
+- ichimoku__chikou_dist
+- volume__vol_zscore_50
+- time__dow_sin
+- trend__dmn_28
+- sequence_patterns__range_expansion_5_20
+- returns__ret_lag_1
+- ichimoku__senkou_a_vs_b
+- volatility__bb_width_20
+- multi_timeframe__1d_trend
+- multi_timeframe__1d_ema_dist_20
+- swing_position__dist_to_high_240
+- ichimoku__cloud_thickness
+- time__is_europe
+- volatility__realized_vol_60
+- sequence_patterns__ll_count_5
+- regime__is_strong_trend
+- volatility__atr_ratio_200
+- microstructure__gap_filled
+- sequence_patterns__is_wr7
+- time__month_cos
+- swing_position__dist_to_low_120
+- time__is_monday

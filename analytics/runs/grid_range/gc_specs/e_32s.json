@@ -1,0 +1,11 @@
+{
+ "_comment": "Grid 1h ч.7 цикл 3, e·32: сверка freqtrade (модель в боте — движок GridRangeP5ML, популяция обучения (б) сетапы без фильтра ширины) ↔ стенд: F1а-фин + вето extw12 раздельные 40 % / 30 % (набор R15x пула п. 3, мин. 200, дамп e_rx_b200) — цепочки ge_pf.py при slip 0, приоритет wl (порядок белого списка, как freqtrade), ликвидации stand; имена цепочек = подписи zip (gc_k4cmp.py).",
+ "series": {
+  "X40b": {"tf": "1h", "nodes": "e_31g", "node": 3, "pred": "e_rx_b200", "ref": "e_31b2:3", "years": "2022-2026"},
+  "X30b": {"tf": "1h", "nodes": "e_31g", "node": 2, "pred": "e_rx_b200", "ref": "e_31b2:2", "years": "2022-2026"}
+ },
+ "chains": [
+  {"name": "M4b", "series": ["X40b"], "lev": "5", "limit": 0, "prio": "wl", "liq": "stand"},
+  {"name": "M3b", "series": ["X30b"], "lev": "5", "limit": 0, "prio": "wl", "liq": "stand"}
+ ]
+}

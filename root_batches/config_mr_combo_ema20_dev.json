@@ -1,0 +1,126 @@
+{
+    "max_open_trades": -1,
+    "stake_currency": "USDT",
+    "stake_amount": 100,
+    "tradable_balance_ratio": 0.99,
+    "fiat_display_currency": "USD",
+    "dry_run": true,
+    "dry_run_wallet": 3100,
+    "cancel_open_orders_on_exit": true,
+    "trading_mode": "futures",
+    "margin_mode": "isolated",
+    "exchange": {
+        "name": "binance",
+        "key": "",
+        "secret": "",
+        "pair_whitelist": [
+            "BTC/USDT:USDT",
+            "ETH/USDT:USDT",
+            "BNB/USDT:USDT",
+            "XRP/USDT:USDT",
+            "DOGE/USDT:USDT",
+            "DOT/USDT:USDT",
+            "AAVE/USDT:USDT",
+            "SOL/USDT:USDT",
+            "ADA/USDT:USDT",
+            "1000SHIB/USDT:USDT",
+            "IOTA/USDT:USDT",
+            "NEAR/USDT:USDT",
+            "ZEC/USDT:USDT",
+            "FIL/USDT:USDT",
+            "TON/USDT:USDT",
+            "SUI/USDT:USDT",
+            "QTUM/USDT:USDT",
+            "SUSHI/USDT:USDT",
+            "HBAR/USDT:USDT",
+            "1INCH/USDT:USDT",
+            "AVAX/USDT:USDT",
+            "EGLD/USDT:USDT",
+            "BAND/USDT:USDT",
+            "ATOM/USDT:USDT",
+            "BCH/USDT:USDT",
+            "XMR/USDT:USDT",
+            "LINK/USDT:USDT",
+            "TAO/USDT:USDT",
+            "ARPA/USDT:USDT",
+            "LTC/USDT:USDT",
+            "OP/USDT:USDT"
+        ],
+        "pair_blacklist": []
+    },
+    "entry_pricing": {
+        "price_side": "other",
+        "use_order_book": true,
+        "order_book_top": 1
+    },
+    "exit_pricing": {
+        "price_side": "other",
+        "use_order_book": true,
+        "order_book_top": 1
+    },
+    "pairlists": [
+        {
+            "method": "StaticPairList"
+        }
+    ],
+    "bot_name": "extrema-ex_s1_rc",
+    "initial_state": "stopped",
+    "internals": {
+        "process_throttle_secs": 5
+    },
+    "freqai": {
+        "enabled": true,
+        "purge_old_models": 2,
+        "freqaimodel": "XGBoostRegressorMultiTarget",
+        "identifier": "mr_combo_ema20_dev",
+        "activate_tensorboard": true,
+        "train_period_days": 60,
+        "backtest_period_days": 7,
+        "live_retrain_hours": 24,
+        "expiration_hours": 48,
+        "target_params": {
+            "order": 12
+        },
+        "feature_parameters": {
+            "include_timeframes": [
+                "1h"
+            ],
+            "indicator_periods_candles": [
+                10,
+                20
+            ],
+            "include_corr_pairlist": [],
+            "label_period_candles": 24,
+            "include_shifted_candles": 1,
+            "DI_threshold": 0,
+            "use_SVM_to_remove_outliers": false,
+            "weight_factor": 0.9,
+            "plot_feature_importances": 30,
+            "noise_standard_deviation": 0.01
+        },
+        "data_split_parameters": {
+            "test_size": 0.15,
+            "shuffle": false
+        },
+        "model_training_parameters": {
+            "n_estimators": 150,
+            "learning_rate": 0.05,
+            "max_depth": 4,
+            "min_child_weight": 10,
+            "subsample": 0.7,
+            "colsample_bytree": 0.7,
+            "reg_alpha": 0.1,
+            "reg_lambda": 1.0,
+            "tree_method": "hist",
+            "eval_metric": "rmse",
+            "verbosity": 1,
+            "n_jobs": 12
+        },
+        "weight_factor": 0.9,
+        "trade_leverage": 1.0,
+        "feature_set": "mr_combo",
+        "extrema_threshold": 0.5,
+        "tp_ma": "ema20"
+    },
+    "strategy": "ExtremaFreqAI_MR"
+}

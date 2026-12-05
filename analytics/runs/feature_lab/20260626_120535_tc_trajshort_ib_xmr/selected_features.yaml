@@ -1,0 +1,34 @@
+name: tc_trajshort_ib_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: price_trajectory
+  params:
+    mode: slope
+    normalize: true
+    points:
+    - 8
+    - 16
+    - 24
+features:
+- volume__cmf_50
+- prediction_proxy__ppx_uncertainty_96
+- strategy_metrics__ret_skew_168
+- impulse__range_expansion
+- microstructure__cvd_change_50
+- strategy_metrics__kelly_72
+- microstructure__cvd_rel_20
+- smart_money__ob_bear_age
+- strategy_metrics__max_dd_24
+- macd_extended__price_macd_corr_20
+- impulse__atr_pct_5
+- impulse__mom_atr_3
+- smart_money__eqh_dist_50
+- levels__dist_roll120l
+- time__is_europe
+- smart_money__ob_bull_age
+- returns__ret_lag_13
+- prediction_proxy__ppx_momentum_12
+- strategy_metrics__ret_kurt_168
+- strategy_metrics__tail_ratio_24

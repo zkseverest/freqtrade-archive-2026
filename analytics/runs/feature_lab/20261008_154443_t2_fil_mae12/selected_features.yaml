@@ -1,0 +1,29 @@
+name: t2_fil_mae12
+pair: FIL/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 50
+    kind: wma
+features:
+- ma_cross_context__dist_low_m1
+- ma_cross_context__parkinson_20
+- ma_cross_context__cusum_align_f_s
+- ma_cross_context__dist_high_w2
+- ma_geometry__body_to_range
+- ma_geometry__dist_lag5
+- ma_cross_context__cusum_fill_neg_f
+- ma_cross_context__rvol_ratio_10_50
+- ma_geometry__dist_max_20
+- ma_geometry_ext__bars_since_px_cross_long
+- ma_cross_context__di_ratio
+- ma_cross_context__dist_low_w2
+- ma_geometry_ext__atr_vs_dist
+- ma_geometry_ext__px_vs_mid

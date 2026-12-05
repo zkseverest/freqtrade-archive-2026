@@ -1,0 +1,29 @@
+name: t3_eth_mae12
+pair: ETH/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 12
+    long: 48
+    kind: wma
+features:
+- ma_cross_context__vol_x_adx
+- ma_cross_context__cusum_align_f_s
+- ma_cross_context__vol_rank_200
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__atr_change_10
+- ma_geometry__approach_gap
+- ma_cross_context__dist_high_w2
+- ma_cross_context__parkinson_20
+- ma_geometry__body
+- ma_cross_context__cusum_fill_neg_f
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__atr_ratio_7_28
+- ma_geometry_ext__ribbon_width
+- ma_cross_context__cusum_fill_pos_s

@@ -1,0 +1,29 @@
+name: fn3_BTC_slf
+pair: BTC/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 24
+    sl_mult: 3.0
+    mode: sl_first
+    short: 10
+    long: 40
+    kind: sma
+    tp_mult: 6.0
+features:
+- ma_cross_context__vol_rank_200
+- ma_geometry__slope_short_r2_10
+- ma_geometry_ext__dist_reg_r2_10
+- ma_cross_context__bb_width_20
+- ma_geometry_ext__xlong_slope_20
+- ma_cross_context__cusum_net_s
+- ma_cross_context__cusum_flips_96
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__gap_high_w1_m1
+- ma_cross_context__adx_28
+- ma_geometry__dist
+- ma_cross_context__cusum_dir_agree
+- ma_geometry__dist_lag5
+- ma_geometry_ext__ribbon_width

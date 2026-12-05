@@ -1,0 +1,45 @@
+{
+ "pair": "BTC",
+ "horizon": 36,
+ "target": "range",
+ "features": [
+  "time__dow_cos",
+  "regime_ext__vol_rank_90d",
+  "regime_ext__vol_rank_365d",
+  "ma_cross_context__parkinson_20",
+  "volatility__gk_vol_30",
+  "changepoint__cusum_h12_bars_since",
+  "tsmom_slow__cum_ret_720",
+  "time__hours_to_friday_8utc"
+ ],
+ "yearly": [
+  {
+   "year": 2023,
+   "n_train": 6552,
+   "n_test": 4380,
+   "score": 0.5257498596893221,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2024,
+   "n_train": 10932,
+   "n_test": 4392,
+   "score": 0.5367075931132205,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2025,
+   "n_train": 15324,
+   "n_test": 4380,
+   "score": 0.44824456902884896,
+   "share_flag_p50": 0.5
+  },
+  {
+   "year": 2026,
+   "n_train": 19704,
+   "n_test": 2870,
+   "score": 0.29404144387013464,
+   "share_flag_p50": 0.5
+  }
+ ]
+}

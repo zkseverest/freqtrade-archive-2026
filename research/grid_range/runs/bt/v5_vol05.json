@@ -1,0 +1,141 @@
+{
+ "_comment": "Grid-Range: базовый конфиг бэктеста freqtrade (узел задаётся секцией `grid`, генератор gen_bt_config.py). Издержки и стейк — как у MR-Range: комиссия 0.06 %, стейк 100 × плечо 3, isolated, одна сделка на пару (ноги решётки — внутри сделки).",
+ "max_open_trades": 36,
+ "stake_currency": "USDT",
+ "stake_amount": 100,
+ "tradable_balance_ratio": 0.99,
+ "dry_run": true,
+ "dry_run_wallet": 30000,
+ "trading_mode": "futures",
+ "margin_mode": "isolated",
+ "timeframe": "2h",
+ "fee": 0.0006,
+ "position_adjustment_enable": true,
+ "cancel_open_orders_on_exit": false,
+ "unfilledtimeout": {
+  "entry": 10,
+  "exit": 10,
+  "unit": "minutes"
+ },
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1,
+  "price_last_balance": 0.0,
+  "check_depth_of_market": {
+   "enabled": false,
+   "bids_to_ask_delta": 1
+  }
+ },
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "order_types": {
+  "entry": "market",
+  "exit": "market",
+  "stoploss": "market",
+  "stoploss_on_exchange": false
+ },
+ "order_time_in_force": {
+  "entry": "GTC",
+  "exit": "GTC"
+ },
+ "dataformat_ohlcv": "feather",
+ "dataformat_trades": "feather",
+ "exchange": {
+  "name": "binance",
+  "key": "",
+  "secret": "",
+  "ccxt_config": {
+   "enableRateLimit": true
+  },
+  "ccxt_async_config": {
+   "enableRateLimit": true
+  },
+  "pair_whitelist": [
+   "1000SHIB/USDT:USDT",
+   "1INCH/USDT:USDT",
+   "AAVE/USDT:USDT",
+   "ADA/USDT:USDT",
+   "ARPA/USDT:USDT",
+   "ATOM/USDT:USDT",
+   "AVAX/USDT:USDT",
+   "BAND/USDT:USDT",
+   "BCH/USDT:USDT",
+   "BNB/USDT:USDT",
+   "BTC/USDT:USDT",
+   "DASH/USDT:USDT",
+   "DOGE/USDT:USDT",
+   "DOT/USDT:USDT",
+   "EGLD/USDT:USDT",
+   "ENJ/USDT:USDT",
+   "ETH/USDT:USDT",
+   "FIL/USDT:USDT",
+   "HBAR/USDT:USDT",
+   "IOTA/USDT:USDT",
+   "LINK/USDT:USDT",
+   "LTC/USDT:USDT",
+   "NEAR/USDT:USDT",
+   "OP/USDT:USDT",
+   "POL/USDT:USDT",
+   "QTUM/USDT:USDT",
+   "SOL/USDT:USDT",
+   "SUI/USDT:USDT",
+   "SUSHI/USDT:USDT",
+   "TAO/USDT:USDT",
+   "TRX/USDT:USDT",
+   "UNI/USDT:USDT",
+   "XLM/USDT:USDT",
+   "XMR/USDT:USDT",
+   "XRP/USDT:USDT",
+   "ZEC/USDT:USDT"
+  ],
+  "pair_blacklist": []
+ },
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "grid": {
+  "n": 100,
+  "unit": "atr",
+  "d0": 1.0,
+  "d_max": 0.0,
+  "age_min": 24,
+  "w_min": 4.0,
+  "w_max": 12.0,
+  "w_rank_max": 0.0,
+  "adx_max": 0.0,
+  "er_max": 0.0,
+  "bbw_max": 0.0,
+  "vol_min": 0.5,
+  "vol_max": 0.0,
+  "slope_max": 0.0,
+  "vexp_max": 0.0,
+  "step": 1.0,
+  "add_mode": "step",
+  "max_adds": 3,
+  "edge_tol": 0.25,
+  "add_mult": 1.0,
+  "max_entries": 12,
+  "base_exit": "mean",
+  "base_tp": 0.0,
+  "mid_frozen": 0,
+  "aux_exit": "prev",
+  "aux_tp": 1.0,
+  "sl_mode": "edge",
+  "sl_off": 0.5,
+  "sl": 2.0,
+  "hb": 96,
+  "exit_adx": 0.0,
+  "sides": "both",
+  "leverage": 3,
+  "no_reentry_same_bar": true,
+  "trade_from": "2022-01-01",
+  "day_loss_limit": 0.0,
+  "hist_days": 0
+ }
+}

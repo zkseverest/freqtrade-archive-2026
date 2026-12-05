@@ -1,0 +1,20 @@
+name: cross_market_eth_1h_dir
+pair: ETH/USDT:USDT
+timeframe: 1h
+timerange: 20240920-20260528
+target:
+  module: signed_abs_return
+  params:
+    horizon: 24
+features:
+- cross_market__breadth_ema50
+- cross_market__rel_strength_24
+- cross_market__rel_strength_72
+- cross_market__btc_ret_24
+- cross_market__ethbtc_trend_24
+- cross_market__rs_rank_168
+- cross_market__avg_corr_72
+- cross_market__btc_ret_4
+- cross_market__btc_ret_1
+- cross_market__rel_strength_168
+- cross_market__disp_24_z

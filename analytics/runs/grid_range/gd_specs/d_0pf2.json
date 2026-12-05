@@ -1,0 +1,7 @@
+{"series": {"№1b": {"tf": "2h", "nodes": "d_0r", "node": 1, "years": "2022-2026"},
+            "№1bP": {"post": "stand:d_0r:1", "tf": "2h", "stop_from": "№1b"},
+            "ftbot50": {"post": "zip:runs/grid_m8/backtest_results/grid/m10_refix2_n01_L4.zip", "tf": "2h", "stop_from": "№1b"}},
+ "chains": [{"name": "№1b готовые сделки стенда (с перезаходами) · L4 · atr10 · rank", "series": ["№1bP"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank"},
+            {"name": "№1b готовые сделки стенда · L4 · atr10 · wl", "series": ["№1bP"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "wl"},
+            {"name": "№1b кандидаты (без перезаходов) · L4 · atr10 · rank", "series": ["№1b"], "lev": "atr10", "liq": "path", "limit": 4, "prio": "rank"},
+            {"name": "ft bot50 эталон", "series": ["ftbot50"], "lev": "3", "liq": "off"}]}

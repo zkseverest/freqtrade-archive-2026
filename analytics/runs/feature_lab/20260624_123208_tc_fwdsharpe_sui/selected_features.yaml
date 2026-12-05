@@ -1,0 +1,27 @@
+name: tc_fwdsharpe_sui
+pair: SUI/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: forward_sharpe
+  params:
+    horizon: 24
+features:
+- swing_position__dist_to_low_48
+- swing_position__dist_to_low_120
+- time__dom_cos
+- ichimoku__chikou_vs_cloud_bot_26
+- sequence_patterns__range_expansion_10_50
+- trend__adx_28
+- smart_money__eqh_count_50
+- prediction_proxy__ppx_flip_rate_48
+- smart_money__fvg_bull_count_50
+- regime__choppiness_28
+- sequence_patterns__inside_bar_density_10
+- multi_timeframe__4h_price_vs_ema200
+- macd_extended__macd_zscore_50
+- volume__cmf_20
+- sequence_patterns__outside_bar_density_20
+- regime__ret_skew_50
+- returns__ret_lag_13
+- sequence_patterns__inside_bar_density_20

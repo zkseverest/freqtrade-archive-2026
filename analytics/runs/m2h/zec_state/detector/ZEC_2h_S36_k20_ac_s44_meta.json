@@ -1,0 +1,64 @@
+{
+ "stem": "ZEC_2h_S36_k20_ac_s44",
+ "thresholds": {
+  "0.15": 0.607154905796051,
+  "0.25": 0.555755689740181,
+  "0.35": 0.5121443390846252
+ },
+ "files": [
+  "ZEC_2h_S36_k20_ac_s44_thr607.csv",
+  "ZEC_2h_S36_k20_ac_s44_thr607_emv.csv",
+  "ZEC_2h_S36_k20_ac_s44_thr556.csv",
+  "ZEC_2h_S36_k20_ac_s44_thr556_emv.csv",
+  "ZEC_2h_S36_k20_ac_s44_thr512.csv",
+  "ZEC_2h_S36_k20_ac_s44_thr512_emv.csv"
+ ],
+ "features": [
+  "tsmom_slow__dist_52w_low",
+  "regime_ext__er_50",
+  "volatility__realized_vol_60",
+  "ma_cross_context__di_ratio",
+  "changepoint__cusum_h3_flips",
+  "swing_position__swing_pos_120",
+  "regime_ext__vol_rank_365d",
+  "regime_ext__vr_2_120",
+  "regime_ext__run_mean_36",
+  "ma_cross_context__squeeze_age",
+  "trend__adx_28",
+  "regime__ret_skew_50",
+  "regime_ext__vol_of_vol_50",
+  "volume__cmf_20",
+  "swing_position__swing_pos_240",
+  "ma_cross_context__cusum_bars_since_s",
+  "ma_geometry__dist_min_20",
+  "changepoint__cusum_obv_last_sign",
+  "ma_geometry__max_div_since_cross",
+  "sequence_patterns__bullish_share_3"
+ ],
+ "train_on": "all",
+ "calib": "cross",
+ "horizon": 36,
+ "cross_share": {
+  "0.15": {
+   "2022": 0.12962962962962962,
+   "2023": 0.19310344827586207,
+   "2024": 0.1953125,
+   "2025": 0.07723577235772358,
+   "2026": 0.0
+  },
+  "0.25": {
+   "2022": 0.17777777777777778,
+   "2023": 0.27586206896551724,
+   "2024": 0.328125,
+   "2025": 0.21951219512195122,
+   "2026": 0.019230769230769232
+  },
+  "0.35": {
+   "2022": 0.2222222222222222,
+   "2023": 0.3724137931034483,
+   "2024": 0.4921875,
+   "2025": 0.3170731707317073,
+   "2026": 0.038461538461538464
+  }
+ }
+}

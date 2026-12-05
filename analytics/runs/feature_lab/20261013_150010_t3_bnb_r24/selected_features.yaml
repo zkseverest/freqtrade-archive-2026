@@ -1,0 +1,30 @@
+name: t3_bnb_r24
+pair: BNB/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 24
+    sl_mult: 3.0
+    tp_mult: 4.0
+    cost_frac: 0.0012
+    mode: r
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_geometry__body
+- ma_cross_context__pos_in_w2
+- ma_geometry__n_cross_50
+- ma_cross_context__dist_high_w2
+- ma_cross_context__dist_low_w1
+- ma_geometry_ext__bars_to_cross_est
+- ma_cross_context__vol_x_adx
+- ma_geometry__n_cross_100
+- ma_cross_context__range_m1_over_w1
+- ma_geometry__close_pos_in_bar
+- ma_geometry_ext__ribbon_order
+- ma_geometry__dist_pct
+- ma_cross_context__cusum_bars_since_f
+- ma_geometry__efficiency_20

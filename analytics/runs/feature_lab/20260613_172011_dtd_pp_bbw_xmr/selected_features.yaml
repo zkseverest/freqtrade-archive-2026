@@ -1,0 +1,31 @@
+name: dtd_pp_bbw_xmr
+pair: XMR/USDT:USDT
+timeframe: 1h
+timerange: 20250101-20260101
+target:
+  module: bb_width_change
+  params:
+    bb_period: 20
+    bb_std: 2.0
+    horizon: 24
+features:
+- momentum__cci_21
+- volatility__bb_width_50
+- volatility__bb_width_20
+- macd_extended__price_macd_corr_20
+- strategy_metrics__ret_skew_72
+- impulse__atr_spike_5_20
+- momentum__cci_14
+- levels__dist_pmh
+- volume__eom_14
+- prediction_proxy__ppx_consensus_12
+- prediction_proxy__ppx_flip_rate_12
+- macd_extended__hist_energy_20
+- levels__dist_pdl
+- strategy_metrics__win_rate_168
+- divergence__div_corr_macd_24
+- strategy_metrics__tail_ratio_168
+- strategy_metrics__tail_ratio_24
+- impulse__ema5_slope
+- divergence__div_corr_rsi14_10
+- swing_position__dist_to_high_240

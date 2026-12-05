@@ -1,0 +1,281 @@
+2026-10-12 10:39:01,000 - freqtrade - INFO - freqtrade 2026.8
+2026-10-12 10:39:01,692 - numexpr.utils - INFO - NumExpr defaulting to 8 threads.
+2026-10-12 10:39:06,194 - freqtrade.configuration.load_config - INFO - Using config: /freqtrade/user_data/configs_grid/v5b_noadd_sl25.json ...
+2026-10-12 10:39:06,197 - freqtrade.loggers - INFO - Enabling colorized output.
+2026-10-12 10:39:06,198 - freqtrade.loggers - INFO - Logfile configured
+2026-10-12 10:39:06,198 - freqtrade.loggers - INFO - Verbosity set to 0
+2026-10-12 10:39:06,199 - freqtrade.configuration.configuration - INFO - Using additional Strategy lookup path: /freqtrade/user_data/strategies_grid
+2026-10-12 10:39:06,199 - freqtrade.configuration.configuration - INFO - Using max_open_trades: 36 ...
+2026-10-12 10:39:06,199 - freqtrade.configuration.configuration - INFO - Parameter --timeframe-detail detected, using 1h for intra-candle backtesting ...
+2026-10-12 10:39:06,200 - freqtrade.configuration.configuration - INFO - Parameter --timerange detected: 20210101-20260101 ...
+2026-10-12 10:39:06,228 - freqtrade.configuration.configuration - INFO - Using user-data directory: /freqtrade/user_data ...
+2026-10-12 10:39:06,229 - freqtrade.configuration.configuration - INFO - Using data directory: /freqtrade/user_data/data/binance ...
+2026-10-12 10:39:06,230 - freqtrade.configuration.configuration - INFO - Parameter --export detected: trades ...
+2026-10-12 10:39:06,231 - freqtrade.configuration.configuration - INFO - Parameter --cache=none detected ...
+2026-10-12 10:39:06,231 - freqtrade.configuration.configuration - INFO - Filter trades by timerange: 20210101-20260101
+2026-10-12 10:39:06,234 - freqtrade.exchange.check_exchange - INFO - Checking exchange...
+2026-10-12 10:39:06,248 - freqtrade.exchange.check_exchange - INFO - Exchange "binance" is officially supported by the Freqtrade development team.
+2026-10-12 10:39:06,249 - freqtrade.configuration.configuration - INFO - Using pairlist from configuration.
+2026-10-12 10:39:06,249 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-10-12 10:39:06,253 - freqtrade.commands.optimize_commands - INFO - Starting freqtrade in Backtesting mode
+2026-10-12 10:39:06,254 - freqtrade.exchange.exchange - INFO - Instance is running with dry_run enabled
+2026-10-12 10:39:06,255 - freqtrade.exchange.exchange - INFO - Using CCXT 4.5.76
+2026-10-12 10:39:06,255 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'options': {'defaultType': 'swap'}, 'enableRateLimit': True}
+2026-10-12 10:39:06,269 - freqtrade.exchange.exchange - INFO - Applying additional ccxt config: {'options': {'defaultType': 'swap'}, 'enableRateLimit': True}
+2026-10-12 10:39:06,283 - freqtrade.exchange.exchange - INFO - Using Exchange "Binance"
+2026-10-12 10:39:08,601 - freqtrade.resolvers.exchange_resolver - INFO - Using resolved exchange class 'Binance' ...
+2026-10-12 10:39:08,620 - freqtrade.resolvers.iresolver - INFO - Using resolved strategy GridRangeBaseline from '/freqtrade/user_data/strategies_grid/GridRangeBaseline.py'...
+2026-10-12 10:39:08,621 - freqtrade.strategy.hyper - INFO - Found no parameter file.
+2026-10-12 10:39:08,621 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'timeframe' with value from the configuration: 2h.
+2026-10-12 10:39:08,622 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_types' with value from the configuration: {'entry': 'market', 'exit': 'market', 'stoploss': 'market', 
+'stoploss_on_exchange': False, 'emergency_exit': 'market'}.
+2026-10-12 10:39:08,622 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'order_time_in_force' with value from the configuration: {'entry': 'GTC', 'exit': 'GTC'}.
+2026-10-12 10:39:08,622 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_currency' with value from the configuration: USDT.
+2026-10-12 10:39:08,623 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'stake_amount' with value from the configuration: 100.
+2026-10-12 10:39:08,623 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'unfilledtimeout' with value from the configuration: {'entry': 10, 'exit': 10, 'unit': 'minutes', 
+'exit_timeout_count': 0}.
+2026-10-12 10:39:08,623 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'position_adjustment_enable' with value from the configuration: True.
+2026-10-12 10:39:08,624 - freqtrade.resolvers.strategy_resolver - INFO - Override strategy 'max_open_trades' with value from the configuration: 36.
+2026-10-12 10:39:08,624 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using minimal_roi: {'0': 100.0}
+2026-10-12 10:39:08,624 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using timeframe: 2h
+2026-10-12 10:39:08,625 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stoploss: -0.99
+2026-10-12 10:39:08,625 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop: False
+2026-10-12 10:39:08,625 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_stop_positive_offset: 0.0
+2026-10-12 10:39:08,626 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using trailing_only_offset_is_reached: False
+2026-10-12 10:39:08,626 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_custom_stoploss: True
+2026-10-12 10:39:08,626 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using process_only_new_candles: True
+2026-10-12 10:39:08,627 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_types: {'entry': 'market', 'exit': 'market', 'stoploss': 'market', 'stoploss_on_exchange': False, 
+'emergency_exit': 'market'}
+2026-10-12 10:39:08,627 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using order_time_in_force: {'entry': 'GTC', 'exit': 'GTC'}
+2026-10-12 10:39:08,628 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_currency: USDT
+2026-10-12 10:39:08,628 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using stake_amount: 100
+2026-10-12 10:39:08,629 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using startup_candle_count: 2400
+2026-10-12 10:39:08,629 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using unfilledtimeout: {'entry': 10, 'exit': 10, 'unit': 'minutes', 'exit_timeout_count': 0}
+2026-10-12 10:39:08,630 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using use_exit_signal: True
+2026-10-12 10:39:08,630 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_only: False
+2026-10-12 10:39:08,631 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_roi_if_entry_signal: False
+2026-10-12 10:39:08,631 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using exit_profit_offset: 0.0
+2026-10-12 10:39:08,632 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using disable_dataframe_checks: False
+2026-10-12 10:39:08,632 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using ignore_buying_expired_candle_after: 0
+2026-10-12 10:39:08,633 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using position_adjustment_enable: True
+2026-10-12 10:39:08,633 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_entry_position_adjustment: -1
+2026-10-12 10:39:08,633 - freqtrade.resolvers.strategy_resolver - INFO - Strategy using max_open_trades: 36
+2026-10-12 10:39:08,634 - freqtrade.configuration.config_validation - INFO - Validating configuration ...
+2026-10-12 10:39:08,641 - freqtrade.resolvers.iresolver - INFO - Using resolved pairlist StaticPairList from '/freqtrade/freqtrade/plugins/pairlist/StaticPairList.py'...
+2026-10-12 10:39:08,655 - freqtrade.optimize.backtesting - INFO - Using fee 0.0600% from config.
+2026-10-12 10:39:08,656 - freqtrade.exchange.exchange - WARNING - Using 5 calls to get OHLCV. This can result in slower operations for the bot. Please check if you really need 2400 candles for your 
+strategy.
+2026-10-12 10:39:08,706 - freqtrade.data.history.datahandlers.idatahandler - WARNING - 1000SHIB/USDT:USDT, futures, 2h, data starts at 2021-05-10 16:00:00
+2026-10-12 10:39:08,740 - freqtrade.data.history.datahandlers.idatahandler - WARNING - 1INCH/USDT:USDT, futures, 2h, data starts at 2020-12-25 10:00:00
+2026-10-12 10:39:08,778 - freqtrade.data.history.datahandlers.idatahandler - WARNING - AAVE/USDT:USDT, futures, 2h, data starts at 2020-10-16 06:00:00
+2026-10-12 10:39:08,855 - freqtrade.data.history.datahandlers.idatahandler - WARNING - ARPA/USDT:USDT, futures, 2h, data starts at 2021-10-19 02:00:00
+2026-10-12 10:39:08,921 - freqtrade.data.history.datahandlers.idatahandler - WARNING - AVAX/USDT:USDT, futures, 2h, data starts at 2020-09-23 06:00:00
+2026-10-12 10:39:08,953 - freqtrade.data.history.datahandlers.idatahandler - WARNING - BAND/USDT:USDT, futures, 2h, data starts at 2020-07-29 06:00:00
+2026-10-12 10:39:09,138 - freqtrade.data.history.datahandlers.idatahandler - WARNING - DOGE/USDT:USDT, futures, 2h, data starts at 2020-07-10 08:00:00
+2026-10-12 10:39:09,177 - freqtrade.data.history.datahandlers.idatahandler - WARNING - DOT/USDT:USDT, futures, 2h, data starts at 2020-08-22 06:00:00
+2026-10-12 10:39:09,216 - freqtrade.data.history.datahandlers.idatahandler - WARNING - EGLD/USDT:USDT, futures, 2h, data starts at 2020-09-14 06:00:00
+2026-10-12 10:39:09,246 - freqtrade.data.history.datahandlers.idatahandler - WARNING - ENJ/USDT:USDT, futures, 2h, data starts at 2020-09-29 06:00:00
+2026-10-12 10:39:09,318 - freqtrade.data.history.datahandlers.idatahandler - WARNING - FIL/USDT:USDT, futures, 2h, data starts at 2020-10-16 06:00:00
+2026-10-12 10:39:09,355 - freqtrade.data.history.datahandlers.idatahandler - WARNING - HBAR/USDT:USDT, futures, 2h, data starts at 2021-03-17 06:00:00
+2026-10-12 10:39:09,496 - freqtrade.data.history.datahandlers.idatahandler - WARNING - NEAR/USDT:USDT, futures, 2h, data starts at 2020-10-15 08:00:00
+2026-10-12 10:39:09,533 - freqtrade.data.history.datahandlers.idatahandler - WARNING - OP/USDT:USDT, futures, 2h, data starts at 2022-06-01 14:00:00
+2026-10-12 10:39:09,564 - freqtrade.data.history.datahandlers.idatahandler - WARNING - POL/USDT:USDT, futures, 2h, data starts at 2024-09-13 12:00:00
+2026-10-12 10:39:09,628 - freqtrade.data.history.datahandlers.idatahandler - WARNING - SOL/USDT:USDT, futures, 2h, data starts at 2020-09-14 06:00:00
+2026-10-12 10:39:09,675 - freqtrade.data.history.datahandlers.idatahandler - WARNING - SUI/USDT:USDT, futures, 2h, data starts at 2023-05-03 16:00:00
+2026-10-12 10:39:09,704 - freqtrade.data.history.datahandlers.idatahandler - WARNING - SUSHI/USDT:USDT, futures, 2h, data starts at 2020-09-04 06:00:00
+2026-10-12 10:39:09,737 - freqtrade.data.history.datahandlers.idatahandler - WARNING - TAO/USDT:USDT, futures, 2h, data starts at 2024-04-11 14:00:00
+2026-10-12 10:39:09,793 - freqtrade.data.history.datahandlers.idatahandler - WARNING - UNI/USDT:USDT, futures, 2h, data starts at 2020-09-18 06:00:00
+2026-10-12 10:39:09,971 - freqtrade.optimize.backtesting - INFO - Loading data from 2020-06-15 00:00:00 up to 2026-01-01 00:00:00 (2026 days).
+2026-10-12 10:39:09,994 - freqtrade.data.history.datahandlers.idatahandler - WARNING - 1000SHIB/USDT:USDT, futures, 1h, data starts at 2021-05-10 17:00:00
+2026-10-12 10:39:11,219 - freqtrade.data.history.datahandlers.idatahandler - WARNING - ARPA/USDT:USDT, futures, 1h, data starts at 2021-10-19 03:00:00
+2026-10-12 10:39:11,965 - freqtrade.data.history.datahandlers.idatahandler - WARNING - HBAR/USDT:USDT, futures, 1h, data starts at 2021-03-17 07:00:00
+2026-10-12 10:39:12,232 - freqtrade.data.history.datahandlers.idatahandler - WARNING - OP/USDT:USDT, futures, 1h, data starts at 2022-06-01 14:00:00
+2026-10-12 10:39:12,270 - freqtrade.data.history.datahandlers.idatahandler - WARNING - POL/USDT:USDT, futures, 1h, data starts at 2024-09-13 12:00:00
+2026-10-12 10:39:12,410 - freqtrade.data.history.datahandlers.idatahandler - WARNING - SUI/USDT:USDT, futures, 1h, data starts at 2023-05-03 16:00:00
+2026-10-12 10:39:12,508 - freqtrade.data.history.datahandlers.idatahandler - WARNING - TAO/USDT:USDT, futures, 1h, data starts at 2024-04-11 14:00:00
+2026-10-12 10:39:12,867 - freqtrade.data.history.datahandlers.idatahandler - WARNING - 1000SHIB/USDT:USDT, funding_rate, 1h, data starts at 2021-05-10 16:00:00
+2026-10-12 10:39:13,073 - freqtrade.data.history.datahandlers.idatahandler - WARNING - ARPA/USDT:USDT, funding_rate, 1h, data starts at 2021-10-19 08:00:00
+2026-10-12 10:39:13,295 - freqtrade.data.history.datahandlers.idatahandler - WARNING - HBAR/USDT:USDT, funding_rate, 1h, data starts at 2021-03-17 08:00:00
+2026-10-12 10:39:13,367 - freqtrade.data.history.datahandlers.idatahandler - WARNING - OP/USDT:USDT, funding_rate, 1h, data starts at 2022-06-01 08:00:00
+2026-10-12 10:39:13,384 - freqtrade.data.history.datahandlers.idatahandler - WARNING - POL/USDT:USDT, funding_rate, 1h, data starts at 2024-09-13 16:00:00
+2026-10-12 10:39:13,430 - freqtrade.data.history.datahandlers.idatahandler - WARNING - SUI/USDT:USDT, funding_rate, 1h, data starts at 2023-05-03 16:00:00
+2026-10-12 10:39:13,458 - freqtrade.data.history.datahandlers.idatahandler - WARNING - TAO/USDT:USDT, funding_rate, 1h, data starts at 2024-04-11 16:00:00
+2026-10-12 10:39:13,577 - freqtrade.data.history.datahandlers.idatahandler - WARNING - 1000SHIB/USDT:USDT, mark, 1h, data starts at 2021-05-10 09:00:00
+2026-10-12 10:39:13,767 - freqtrade.data.history.datahandlers.idatahandler - WARNING - ARPA/USDT:USDT, mark, 1h, data starts at 2021-10-19 02:00:00
+2026-10-12 10:39:14,453 - freqtrade.data.history.datahandlers.idatahandler - WARNING - HBAR/USDT:USDT, mark, 1h, data starts at 2021-03-17 03:00:00
+2026-10-12 10:39:14,703 - freqtrade.data.history.datahandlers.idatahandler - WARNING - OP/USDT:USDT, mark, 1h, data starts at 2022-06-01 06:00:00
+2026-10-12 10:39:14,739 - freqtrade.data.history.datahandlers.idatahandler - WARNING - POL/USDT:USDT, mark, 1h, data starts at 2024-09-13 10:00:00
+2026-10-12 10:39:14,884 - freqtrade.data.history.datahandlers.idatahandler - WARNING - SUI/USDT:USDT, mark, 1h, data starts at 2023-05-03 12:00:00
+2026-10-12 10:39:14,977 - freqtrade.data.history.datahandlers.idatahandler - WARNING - TAO/USDT:USDT, mark, 1h, data starts at 2024-04-11 12:00:00
+2026-10-12 10:39:24,496 - freqtrade.optimize.backtesting - INFO - Dataload complete. Calculating indicators
+2026-10-12 10:39:24,498 - freqtrade.optimize.backtesting - INFO - Running backtesting for Strategy GridRangeBaseline
+2026-10-12 10:39:32,503 - freqtrade.optimize.backtesting - INFO - Backtesting with data from 2021-01-01 00:00:00 up to 2026-01-01 00:00:00 (1826 days).
+backtest ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4/4         100% • 0:00:26 • 0:00:00
+backtest ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21912/21912 100% • 0:25:20 • 0:00:00
+2026-10-12 11:04:36,748 - freqtrade.misc - INFO - dumping json to "/freqtrade/user_data/backtest_results/backtest-result-2026-10-12_11-04-36.meta.json"
+Result for strategy GridRangeBaseline
+                                                   BACKTESTING REPORT                                                    
+┏━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃               Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│      ZEC/USDT:USDT │    413 │         0.32 │         130.680 │         0.44 │ 1 day, 7:28:00 │  234     0   179  56.7 │
+│     BAND/USDT:USDT │    399 │         0.24 │          94.674 │         0.32 │ 1 day, 3:59:00 │  211     0   188  52.9 │
+│      XLM/USDT:USDT │    392 │         0.22 │          85.138 │         0.28 │ 1 day, 5:56:00 │  204     0   188  52.0 │
+│      BTC/USDT:USDT │    398 │         0.22 │          84.831 │         0.28 │ 1 day, 3:55:00 │  212     0   186  53.3 │
+│      BCH/USDT:USDT │    413 │         0.17 │          68.256 │         0.23 │ 1 day, 4:43:00 │  227     0   186  55.0 │
+│      XMR/USDT:USDT │    458 │          0.1 │          46.562 │         0.16 │ 1 day, 6:35:00 │  266     0   192  58.1 │
+│      POL/USDT:USDT │     80 │         0.44 │          35.402 │         0.12 │ 1 day, 5:06:00 │   45     0    35  56.2 │
+│      XRP/USDT:USDT │    394 │         0.03 │          11.333 │         0.04 │ 1 day, 7:14:00 │  216     0   178  54.8 │
+│     DASH/USDT:USDT │    416 │        -0.11 │         -46.511 │        -0.16 │ 1 day, 5:09:00 │  221     0   195  53.1 │
+│      SUI/USDT:USDT │    223 │        -0.44 │         -98.091 │        -0.33 │ 1 day, 1:46:00 │  114     0   109  51.1 │
+│      LTC/USDT:USDT │    399 │        -0.27 │        -109.249 │        -0.36 │ 1 day, 5:13:00 │  209     0   190  52.4 │
+│      ETH/USDT:USDT │    415 │        -0.28 │        -115.707 │        -0.39 │ 1 day, 4:32:00 │  220     0   195  53.0 │
+│      TAO/USDT:USDT │    132 │        -0.88 │        -116.779 │        -0.39 │ 1 day, 1:54:00 │   73     0    59  55.3 │
+│       OP/USDT:USDT │    290 │        -0.43 │        -123.655 │        -0.41 │ 1 day, 7:31:00 │  146     0   144  50.3 │
+│      FIL/USDT:USDT │    421 │        -0.29 │        -124.134 │        -0.41 │ 1 day, 5:27:00 │  221     0   200  52.5 │
+│      TRX/USDT:USDT │    349 │        -0.53 │        -184.104 │        -0.61 │ 1 day, 5:29:00 │  175     0   174  50.1 │
+│     HBAR/USDT:USDT │    397 │        -0.48 │        -191.077 │        -0.64 │ 1 day, 5:20:00 │  211     0   186  53.1 │
+│ 1000SHIB/USDT:USDT │    427 │        -0.47 │        -202.040 │        -0.67 │ 1 day, 5:21:00 │  226     0   201  52.9 │
+│      UNI/USDT:USDT │    426 │        -0.52 │        -216.391 │        -0.72 │ 1 day, 4:00:00 │  214     0   212  50.2 │
+│     ARPA/USDT:USDT │    344 │         -0.8 │        -275.444 │        -0.92 │ 1 day, 5:25:00 │  179     0   165  52.0 │
+│      ADA/USDT:USDT │    409 │        -0.68 │        -279.077 │        -0.93 │ 1 day, 5:36:00 │  208     0   201  50.9 │
+│    SUSHI/USDT:USDT │    412 │        -0.76 │        -310.486 │        -1.03 │ 1 day, 3:14:00 │  214     0   198  51.9 │
+│     IOTA/USDT:USDT │    377 │        -0.88 │        -330.152 │         -1.1 │ 1 day, 6:11:00 │  190     0   187  50.4 │
+│      BNB/USDT:USDT │    393 │        -0.92 │        -358.496 │        -1.19 │ 1 day, 6:10:00 │  189     0   204  48.1 │
+│     DOGE/USDT:USDT │    406 │         -0.9 │        -366.666 │        -1.22 │ 1 day, 7:46:00 │  205     0   201  50.5 │
+│     QTUM/USDT:USDT │    382 │        -1.22 │        -467.010 │        -1.56 │ 1 day, 5:52:00 │  182     0   200  47.6 │
+│      ENJ/USDT:USDT │    372 │        -1.38 │        -514.180 │        -1.71 │ 1 day, 8:06:00 │  184     0   188  49.5 │
+│     ATOM/USDT:USDT │    394 │        -1.38 │        -543.722 │        -1.81 │ 1 day, 7:09:00 │  198     0   196  50.3 │
+│      DOT/USDT:USDT │    404 │        -1.37 │        -552.842 │        -1.84 │ 1 day, 5:45:00 │  198     0   206  49.0 │
+│     AVAX/USDT:USDT │    404 │        -1.45 │        -555.679 │        -1.85 │ 1 day, 4:44:00 │  194     0   210  48.0 │
+│     EGLD/USDT:USDT │    391 │        -1.48 │        -576.429 │        -1.92 │ 1 day, 5:02:00 │  189     0   202  48.3 │
+│    1INCH/USDT:USDT │    394 │         -1.5 │        -591.241 │        -1.97 │ 1 day, 3:32:00 │  201     0   193  51.0 │
+│     AAVE/USDT:USDT │    396 │        -1.59 │        -613.932 │        -2.05 │ 1 day, 3:08:00 │  196     0   200  49.5 │
+│     LINK/USDT:USDT │    419 │        -1.65 │        -692.960 │        -2.31 │ 1 day, 3:29:00 │  199     0   220  47.5 │
+│     NEAR/USDT:USDT │    412 │        -1.75 │        -715.716 │        -2.39 │ 1 day, 4:19:00 │  196     0   216  47.6 │
+│      SOL/USDT:USDT │    406 │        -2.16 │        -874.594 │        -2.92 │ 1 day, 5:59:00 │  191     0   215  47.0 │
+│              TOTAL │  13557 │        -0.71 │       -9589.487 │       -31.96 │ 1 day, 5:19:00 │ 6958     0  6599  51.3 │
+└────────────────────┴────────┴──────────────┴─────────────────┴──────────────┴────────────────┴────────────────────────┘
+                                               LEFT OPEN TRADES REPORT                                                
+┏━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃           Pair ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ NEAR/USDT:USDT │      1 │         5.68 │           5.674 │         0.02 │         6:00:00 │    1     0     0   100 │
+│  XMR/USDT:USDT │      1 │         1.73 │           1.727 │         0.01 │ 1 day, 20:00:00 │    1     0     0   100 │
+│  XRP/USDT:USDT │      1 │         0.92 │           0.924 │          0.0 │         6:00:00 │    1     0     0   100 │
+│  LTC/USDT:USDT │      1 │         0.76 │           0.763 │          0.0 │         4:00:00 │    1     0     0   100 │
+│  BTC/USDT:USDT │      1 │        -0.07 │          -0.062 │         -0.0 │         4:00:00 │    0     0     1     0 │
+│  SUI/USDT:USDT │      1 │        -0.24 │          -0.240 │         -0.0 │         6:00:00 │    0     0     1     0 │
+│  TRX/USDT:USDT │      1 │        -0.36 │          -0.355 │         -0.0 │ 2 days, 2:00:00 │    0     0     1     0 │
+│ AVAX/USDT:USDT │      1 │        -0.68 │          -0.668 │         -0.0 │         6:00:00 │    0     0     1     0 │
+│  UNI/USDT:USDT │      1 │        -2.28 │          -2.247 │        -0.01 │         4:00:00 │    0     0     1     0 │
+│ LINK/USDT:USDT │      1 │        -4.65 │          -4.654 │        -0.02 │        18:00:00 │    0     0     1     0 │
+│          TOTAL │     10 │         0.08 │           0.863 │          0.0 │        14:48:00 │    4     0     6  40.0 │
+└────────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                                 ENTER TAG STATS                                                 
+┏━━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃ Entries ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│    GRID_S │    6895 │        -0.41 │       -2834.954 │        -9.45 │ 1 day, 4:05:00 │ 3595     0  3300  52.1 │
+│    GRID_L │    6662 │        -1.02 │       -6754.533 │       -22.52 │ 1 day, 6:34:00 │ 3363     0  3299  50.5 │
+│     TOTAL │   13557 │        -0.71 │       -9589.487 │       -31.96 │ 1 day, 5:19:00 │ 6958     0  6599  51.3 │
+└───────────┴─────────┴──────────────┴─────────────────┴──────────────┴────────────────┴────────────────────────┘
+                                                EXIT REASON STATS                                                 
+┏━━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Exit Reason ┃ Exits ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        mean │  6693 │        11.04 │       73441.240 │        244.8 │  1 day, 2:35:00 │ 6610     0    83  98.8 │
+│        time │   688 │          0.4 │         273.130 │         0.91 │ 4 days, 0:00:00 │  344     0   344  50.0 │
+│  force_exit │    10 │         0.08 │           0.863 │          0.0 │        14:48:00 │    4     0     6  40.0 │
+│   stop_loss │  6166 │       -13.59 │      -83304.720 │      -277.68 │  1 day, 0:51:00 │    0     0  6166     0 │
+│       TOTAL │ 13557 │        -0.71 │       -9589.487 │       -31.96 │  1 day, 5:19:00 │ 6958     0  6599  51.3 │
+└─────────────┴───────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                                        MIXED TAG STATS                                                        
+┏━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Enter Tag ┃ Exit Reason ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+┡━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│    GRID_S │        mean │   3490 │        11.01 │       38187.677 │       127.29 │  1 day, 2:45:00 │ 3450     0    40  98.9 │
+│    GRID_L │        mean │   3203 │        11.07 │       35253.563 │       117.51 │  1 day, 2:24:00 │ 3160     0    43  98.7 │
+│    GRID_S │        time │    262 │         2.24 │         585.930 │         1.95 │ 4 days, 0:00:00 │  145     0   117  55.3 │
+│    GRID_L │  force_exit │      9 │         0.13 │           1.218 │          0.0 │        10:53:00 │    4     0     5  44.4 │
+│    GRID_S │  force_exit │      1 │        -0.36 │          -0.355 │         -0.0 │ 2 days, 2:00:00 │    0     0     1     0 │
+│    GRID_L │        time │    426 │        -0.73 │        -312.800 │        -1.04 │ 4 days, 0:00:00 │  199     0   227  46.7 │
+│    GRID_S │   stop_loss │   3142 │       -13.33 │      -41608.206 │      -138.69 │        23:54:00 │    0     0  3142     0 │
+│    GRID_L │   stop_loss │   3024 │       -13.87 │      -41696.514 │      -138.99 │  1 day, 1:51:00 │    0     0  3024     0 │
+│     TOTAL │             │  13557 │        -0.71 │       -9589.487 │       -31.96 │  1 day, 5:19:00 │ 6958     0  6599  51.3 │
+└───────────┴─────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
+                                   SUMMARY METRICS                                    
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Metric                                 ┃ Value                                     ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Backtesting from                       │ 2021-01-01 00:00:00                       │
+│ Backtesting to                         │ 2026-01-01 00:00:00                       │
+│ Trading Mode                           │ Isolated Futures                          │
+│ Max open trades                        │ 36                                        │
+│                                        │                                           │
+│ Total/Daily Avg Trades                 │ 13557 / 7.42                              │
+│ Starting balance                       │ 30000 USDT                                │
+│ Final balance                          │ 20410.513 USDT                            │
+│ Absolute profit                        │ -9589.487 USDT                            │
+│ Total profit %                         │ -31.96%                                   │
+│ CAGR %                                 │ -7.41%                                    │
+│ Sharpe (closed trades)                 │ -7.22                                     │
+│ Sortino (closed trades)                │ -16.58                                    │
+│ Calmar (closed trades)                 │ -0.95                                     │
+│ SQN                                    │ -5.93                                     │
+│ Mean profit p-value                    │ 3.16e-09                                  │
+│ Profit factor                          │ 0.89                                      │
+│ Expectancy (Ratio)                     │ -0.71 (-0.05)                             │
+│ Avg. daily profit                      │ -5.252 USDT                               │
+│ Avg. stake amount                      │ 99.336 USDT                               │
+│ Market change                          │ 408.91%                                   │
+│ Total trade volume                     │ 8081835.266 USDT                          │
+│                                        │                                           │
+│ Long / Short trades                    │ 6662 / 6895                               │
+│ Long / Short profit %                  │ -22.52% / -9.45%                          │
+│ Long / Short profit USDT               │ -6754.533 / -2834.954                     │
+│                                        │                                           │
+│ Best Pair                              │ ZEC/USDT:USDT 0.44%                       │
+│ Worst Pair                             │ SOL/USDT:USDT -2.92%                      │
+│ Best trade                             │ BAND/USDT:USDT 210.73%                    │
+│ Worst trade                            │ BAND/USDT:USDT -83.47%                    │
+│ Best day                               │ 507.809 USDT                              │
+│ Worst day                              │ -497.187 USDT                             │
+│ Days win/draw/lose                     │ 656 / 108 / 698                           │
+│ Min/Max/Avg. Duration Winners          │ 0d 02:00 / 4d 00:00 / 1d 05:55            │
+│ Min/Max/Avg. Duration Losers           │ 0d 00:00 / 4d 00:00 / 1d 04:41            │
+│ Max Consecutive Wins / Loss            │ 26 / 45                                   │
+│ Rejected Entry signals                 │ 0                                         │
+│ Entry/Exit Timeouts                    │ 0 / 0                                     │
+│                                        │                                           │
+│ Min/Max balance (closed trades)        │ 19599.736 USDT / 30191.384 USDT           │
+│ Max % of account underwater            │ 35.07%                                    │
+│ Absolute drawdown                      │ 10584.759 USDT (35.07%)                   │
+│ Drawdown duration                      │ 1327 days 04:00:00                        │
+│ Profit at drawdown start               │ 184.495 USDT                              │
+│ Profit at drawdown end                 │ -10400.264 USDT                           │
+│ Drawdown start                         │ 2022-02-17 14:00:00                       │
+│ Drawdown end                           │ 2025-10-06 18:00:00                       │
+│                                        │                                           │
+│ Wallet based Metrics                   │                                           │
+│ Min/Max balance (wallet balance)       │ 19599.736 USDT / 30183.538 USDT           │
+│ Min/Max balance dates (wallet balance) │ 2025-10-06 20:00:00 / 2022-02-17 16:00:00 │
+│ Max % of account underwater (balance)  │ 35.06%                                    │
+│ Absolute drawdown (wallet balance)     │ 10583.802 USDT (35.06%)                   │
+│ Drawdown duration                      │ 1327 days 04:00:00                        │
+│ Profit at drawdown start               │ 183.538 USDT                              │
+│ Profit at drawdown end                 │ -10400.264 USDT                           │
+│ Drawdown start                         │ 2022-02-17 16:00:00                       │
+│ Drawdown end                           │ 2025-10-06 20:00:00                       │
+│ Sharpe (daily wallet balance)          │ -1.21                                     │
+│ Sortino (daily wallet balance)         │ -1.27                                     │
+│ Calmar (daily wallet balance)          │ -0.95                                     │
+└────────────────────────────────────────┴───────────────────────────────────────────┘
+
+Backtested 2021-01-01 00:00:00 -> 2026-01-01 00:00:00 | Max open trades : 36
+                                                                STRATEGY SUMMARY                                                                 
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃          Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃               Drawdown ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ GridRangeBaseline │  13557 │        -0.71 │       -9589.487 │       -31.96 │ 1 day, 5:19:00 │ 6958     0  6599  51.3 │ 10584.759 USDT  35.07% │
+└───────────────────┴────────┴──────────────┴─────────────────┴──────────────┴────────────────┴────────────────────────┴────────────────────────┘

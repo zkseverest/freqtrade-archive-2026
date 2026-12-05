@@ -1,0 +1,35 @@
+# e·0 — осмотр кэша ML части 1 (1h)
+
+## BTC: строк 51484, колонок 385, даты 2020-12-01 00:00:00+00:00 … 2026-10-16 03:00:00+00:00
+группы: a_ 14, changepoint 43, date_ 1, fund 3, grid_geometry 42, htf 14, m_ 22, microstructure 14, mk 16, momentum 21, mr_geometry 27, ref_ 21, regime_ext 37, time 21, trend 17, volatility 21, y_ 51
+метки (51): y_mae_11 y_maes_11 y_mae_17 y_maes_17 y_mae_26 y_maes_26 y_mae_96 y_maes_96 y_hold_11 y_holds_11 y_hold_17 y_holds_17 y_hold_26 y_holds_26 y_ext_6 y_ext_12 y_rg_k6t y_dg_k6t y_st_k6t y_tts_k6t y_rg_gn y_dg_gn y_st_gn y_tts_gn y_rg_gwt y_dg_gwt y_st_gwt y_tts_gwt y_rg_k6s y_dg_k6s y_st_k6s y_tts_k6s y_rg_gws y_dg_gws y_st_gws y_tts_gws y_sc24 y_sx150_k6t y_sx200_k6t y_sx250_k6t y_sx350_k6t y_sx205_k6t y_sx264_k6t y_cont24_k6t y_cont48_k6t y_cont96_k6t y_contx_k6t y_extc2_k6t y_extc3_k6t y_extw12_k6t y_swg17_k6t
+маски (22): m_k6t=124 m_k6t_l=124 m_k6t_s=0 m_gn=205 m_gn_l=205 m_gn_s=0 m_gwt=194 m_gwt_l=113 m_gwt_s=81 m_k6s=101 m_k6s_l=0 m_k6s_s=101 m_gws=81 m_gws_l=0 m_gws_s=81 m_k6b=225 m_k6b_l=124 m_k6b_s=101 m_any=372 m_any_l=255 m_any_s=117 m_dp=49271
+правила (21): ref_mae ref_volrank ref_hold ref_holds ref_ext_3 ref_ext_6 ref_ext_9 ref_ext_12 ref_rg_k6t ref_dg_k6t ref_rg_gn ref_dg_gn ref_rg_gwt ref_dg_gwt ref_rg_k6s ref_dg_k6s ref_rg_gws ref_dg_gws ref_rg_k6b ref_dg_k6b ref_pstop24
+якоря (14): a_vol_pct_200 a_atr_pct a_c1_pos a_past_ret_6 a_past_ret_11 a_past_ret_12 a_past_ret_17 a_past_ret_18 a_past_ret_24 a_past_ret_26 a_past_ret_96 a_past_ret_2 a_past_ret_3 a_past_ret_48
+m_dp: 0.957; первая дата m_dp 2021-03-02 18:00:00+00:00
+
+## SOL: строк 51484, колонок 385, даты 2020-12-01 00:00:00+00:00 … 2026-10-16 03:00:00+00:00
+группы: a_ 14, changepoint 43, date_ 1, fund 3, grid_geometry 42, htf 14, m_ 22, microstructure 14, mk 16, momentum 21, mr_geometry 27, ref_ 21, regime_ext 37, time 21, trend 17, volatility 21, y_ 51
+метки (51): y_mae_11 y_maes_11 y_mae_17 y_maes_17 y_mae_26 y_maes_26 y_mae_96 y_maes_96 y_hold_11 y_holds_11 y_hold_17 y_holds_17 y_hold_26 y_holds_26 y_ext_6 y_ext_12 y_rg_k6t y_dg_k6t y_st_k6t y_tts_k6t y_rg_gn y_dg_gn y_st_gn y_tts_gn y_rg_gwt y_dg_gwt y_st_gwt y_tts_gwt y_rg_k6s y_dg_k6s y_st_k6s y_tts_k6s y_rg_gws y_dg_gws y_st_gws y_tts_gws y_sc24 y_sx150_k6t y_sx200_k6t y_sx250_k6t y_sx350_k6t y_sx205_k6t y_sx264_k6t y_cont24_k6t y_cont48_k6t y_cont96_k6t y_contx_k6t y_extc2_k6t y_extc3_k6t y_extw12_k6t y_swg17_k6t
+маски (22): m_k6t=137 m_k6t_l=137 m_k6t_s=0 m_gn=191 m_gn_l=191 m_gn_s=0 m_gwt=194 m_gwt_l=122 m_gwt_s=72 m_k6s=90 m_k6s_l=0 m_k6s_s=90 m_gws=72 m_gws_l=0 m_gws_s=72 m_k6b=227 m_k6b_l=137 m_k6b_s=90 m_any=351 m_any_l=244 m_any_s=107 m_dp=49271
+правила (21): ref_mae ref_volrank ref_hold ref_holds ref_ext_3 ref_ext_6 ref_ext_9 ref_ext_12 ref_rg_k6t ref_dg_k6t ref_rg_gn ref_dg_gn ref_rg_gwt ref_dg_gwt ref_rg_k6s ref_dg_k6s ref_rg_gws ref_dg_gws ref_rg_k6b ref_dg_k6b ref_pstop24
+якоря (14): a_vol_pct_200 a_atr_pct a_c1_pos a_past_ret_6 a_past_ret_11 a_past_ret_12 a_past_ret_17 a_past_ret_18 a_past_ret_24 a_past_ret_26 a_past_ret_96 a_past_ret_2 a_past_ret_3 a_past_ret_48
+m_dp: 0.957; первая дата m_dp 2021-03-02 18:00:00+00:00
+
+## SUI: строк 30275, колонок 385, даты 2023-05-03 16:00:00+00:00 … 2026-10-16 02:00:00+00:00
+группы: a_ 14, changepoint 43, date_ 1, fund 3, grid_geometry 42, htf 14, m_ 22, microstructure 14, mk 16, momentum 21, mr_geometry 27, ref_ 21, regime_ext 37, time 21, trend 17, volatility 21, y_ 51
+метки (51): y_mae_11 y_maes_11 y_mae_17 y_maes_17 y_mae_26 y_maes_26 y_mae_96 y_maes_96 y_hold_11 y_holds_11 y_hold_17 y_holds_17 y_hold_26 y_holds_26 y_ext_6 y_ext_12 y_rg_k6t y_dg_k6t y_st_k6t y_tts_k6t y_rg_gn y_dg_gn y_st_gn y_tts_gn y_rg_gwt y_dg_gwt y_st_gwt y_tts_gwt y_rg_k6s y_dg_k6s y_st_k6s y_tts_k6s y_rg_gws y_dg_gws y_st_gws y_tts_gws y_sc24 y_sx150_k6t y_sx200_k6t y_sx250_k6t y_sx350_k6t y_sx205_k6t y_sx264_k6t y_cont24_k6t y_cont48_k6t y_cont96_k6t y_contx_k6t y_extc2_k6t y_extc3_k6t y_extw12_k6t y_swg17_k6t
+маски (22): m_k6t=87 m_k6t_l=87 m_k6t_s=0 m_gn=119 m_gn_l=119 m_gn_s=0 m_gwt=126 m_gwt_l=78 m_gwt_s=48 m_k6s=69 m_k6s_l=0 m_k6s_s=69 m_gws=48 m_gws_l=0 m_gws_s=48 m_k6b=156 m_k6b_l=87 m_k6b_s=69 m_any=226 m_any_l=150 m_any_s=76 m_dp=28063
+правила (21): ref_mae ref_volrank ref_hold ref_holds ref_ext_3 ref_ext_6 ref_ext_9 ref_ext_12 ref_rg_k6t ref_dg_k6t ref_rg_gn ref_dg_gn ref_rg_gwt ref_dg_gwt ref_rg_k6s ref_dg_k6s ref_rg_gws ref_dg_gws ref_rg_k6b ref_dg_k6b ref_pstop24
+якоря (14): a_vol_pct_200 a_atr_pct a_c1_pos a_past_ret_6 a_past_ret_11 a_past_ret_12 a_past_ret_17 a_past_ret_18 a_past_ret_24 a_past_ret_26 a_past_ret_96 a_past_ret_2 a_past_ret_3 a_past_ret_48
+m_dp: 0.927; первая дата m_dp 2023-08-03 10:00:00+00:00
+
+## sets_1h.json: P (36 голов), P8 (36 голов), P25 (36 голов)
+## sets_1h_p2.json: P: ['cont24_k6t', 'cont48_k6t', 'contx_k6t', 'extc2_k6t', 'extc3_k6t', 'extw12_k6t']
+- P · cont24_k6t (15): grid_geometry__g_w_atr changepoint__cusum_h12_bars_since time__hours_to_friday_8utc regime_ext__hurst_100 mk__btc_ret24_atr mk__br_dn24_3atr htf__1d_ret1_atr htf__1d_rsi14 changepoint__cusum_obv_fill mk__open_pos volatility__realized_vol_10 fund__rate regime_ext__donch_pos_50 grid_geometry__in_va_age regime_ext__vr_4_120
+- P · cont48_k6t (15): volatility__bb_width_50 grid_geometry__va_width_atr htf__4h_ret5_atr trend__macd_hist mk__btc_ret24_atr htf__1d_ret1_atr grid_geometry__adx14 regime_ext__past_range_atr_72 fund__rate volatility__bb_pos_50 grid_geometry__dist_poc_atr trend__macd_signal htf__1d_rsi14 fund__sum3d regime_ext__ncross_60
+- P · contx_k6t (15): htf__4h_pos20 htf__4h_rsi14 grid_geometry__vol_rank_90 grid_geometry__g_pos time__dom_cos htf__1d_rsi14 trend__macd_signal mk__open_pos grid_geometry__cs_up_age regime_ext__donch_pos_50 grid_geometry__upper_wick_atr changepoint__cusum_obv_asym volatility__realized_vol_10 mk__btc_atr_pct mr_geometry__htf_age
+- P · extc2_k6t (15): grid_geometry__quiet momentum__stoch_k_9 mr_geometry__pierce_dc_lo_atr momentum__stoch_d_21 momentum__willr_14 mr_geometry__body_atr mk__btc_ret24_atr mk__corr72 volatility__bb_pos_50 grid_geometry__vhf28 mk__open_pos grid_geometry__vdecay time__hours_to_friday_8utc grid_geometry__vol_ratio20 changepoint__cusum_h12_bars_since
+- P · extc3_k6t (15): grid_geometry__quiet momentum__stoch_k_9 mr_geometry__pierce_dc_lo_atr mr_geometry__body_atr momentum__willr_14 mk__open_pos mk__btc_ret24_atr changepoint__cusum_h12_bars_since mk__dow_sin grid_geometry__vdecay regime_ext__ent_sign_36 mk__corr_spike volatility__bb_pos_50 grid_geometry__pctb_20 regime_ext__past_range_atr_36
+- P · extw12_k6t (15): grid_geometry__quiet momentum__stoch_d_14 htf__4h_rsi14 grid_geometry__vhf28 regime_ext__er_10 momentum__willr_14 microstructure__true_range_rel mk__br_dn24_3atr mk__open_pos grid_geometry__reentry_up_age microstructure__close_position changepoint__cusum_obv_asym grid_geometry__pctb_20 changepoint__cusum_obv_bars_since changepoint__cusum_obv_ratio
+## pool_features_1h.json: tf 2, scale_ratio 20.0, pairs 6, keep 276, drop_geo 0, n_mr 201, n_geo 75

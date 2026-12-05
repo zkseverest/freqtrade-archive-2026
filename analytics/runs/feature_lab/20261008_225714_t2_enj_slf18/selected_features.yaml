@@ -1,0 +1,29 @@
+name: t2_enj_slf18
+pair: ENJ/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_stop_survival
+  params:
+    horizon: 18
+    sl_mult: 2.5
+    mode: sl_first
+    tp_mult: 5.0
+    short: 10
+    long: 50
+    kind: sma
+features:
+- ma_geometry__slope_long_3
+- ma_geometry_ext__short_vs_mid
+- ma_geometry_ext__curv_long_10
+- ma_geometry__slope_long_20
+- ma_cross_context__bb_width_rank_200
+- ma_geometry__efficiency_20
+- ma_geometry__dist
+- ma_cross_context__range_w1
+- ma_geometry__dist_pct_rank_200
+- ma_cross_context__cusum_flips_96
+- ma_geometry__slope_short_streak
+- ma_geometry_ext__ribbon_width
+- ma_geometry_ext__bars_to_cross_est
+- ma_geometry__body_to_range

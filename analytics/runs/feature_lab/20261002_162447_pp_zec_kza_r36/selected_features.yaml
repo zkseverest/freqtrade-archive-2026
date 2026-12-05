@@ -1,0 +1,30 @@
+name: pp_zec_kza_r36
+pair: ZEC/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_outcome
+  params:
+    horizon: 36
+    sl_mult: 3.0
+    tp_mult: 6.0
+    cost_frac: 0.0012
+    mode: r
+    short: 5
+    long: 20
+    kind: ema
+features:
+- ma_cross_context__rvol_ratio_10_50
+- ma_cross_context__atr_change_10
+- ma_cross_context__squeeze_age
+- ma_geometry_ext__dist_reg_r2_10
+- ma_cross_context__adx_fast_slow
+- ma_cross_context__gap_high_w1_m1
+- ma_cross_context__vol_x_adx
+- ma_cross_context__bars_since_high_w1
+- ma_geometry_ext__bars_to_cross_est
+- ma_cross_context__adx_14
+- ma_cross_context__adx_slope_5
+- ma_geometry__slope_short_streak
+- ma_cross_context__expansion_age
+- ma_cross_context__range_m1_over_w1

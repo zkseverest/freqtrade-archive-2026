@@ -1,0 +1,29 @@
+name: t2_dash_mae24_w24
+pair: DASH/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 24
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 8
+    long: 34
+    kind: ema
+features:
+- ma_geometry__efficiency_20
+- ma_cross_context__cusum_fill_pos_f
+- ma_geometry_ext__curv_long_10
+- ma_cross_context__cusum_fill_neg_s
+- ma_cross_context__pos_in_m1
+- ma_geometry__close_pos_in_bar
+- ma_cross_context__cusum_fill_neg_f
+- ma_geometry_ext__px_vs_xlong
+- ma_cross_context__atr_change_10
+- ma_geometry__dist_lag5
+- ma_cross_context__di_plus
+- ma_cross_context__vol_x_adx
+- ma_cross_context__vol_rank_200
+- ma_geometry__slope_short_streak

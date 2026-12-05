@@ -1,0 +1,29 @@
+name: t3_link_mae18_w24
+pair: LINK/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20250101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 18
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 10
+    long: 40
+    kind: sma
+features:
+- ma_geometry__slope_long_20
+- ma_cross_context__atr_change_10
+- ma_cross_context__dist_low_m1
+- ma_geometry__slope_long_r2_20
+- ma_cross_context__adx_slope_5
+- ma_cross_context__pos_in_w2
+- ma_cross_context__bars_since_high_w1
+- ma_geometry_ext__xlong_slope_20
+- ma_geometry_ext__slope_short_std_20
+- ma_geometry__lower_wick
+- ma_geometry__upper_wick
+- ma_cross_context__gap_high_w1_m1
+- ma_geometry__prev_state_len
+- ma_cross_context__cusum_fill_neg_s

@@ -1,0 +1,29 @@
+name: t2_ada_mae12
+pair: ADA/USDT:USDT
+timeframe: 2h
+timerange: 20220101-20260101
+target:
+  module: ma_cross_quality
+  params:
+    horizon: 12
+    mode: mae
+    cost_frac: 0.0012
+    clip: 8.0
+    short: 12
+    long: 48
+    kind: ema
+features:
+- ma_cross_context__parkinson_20
+- ma_cross_context__dist_low_w2
+- ma_geometry__slope_short_r2_10
+- ma_cross_context__cusum_bars_since_s
+- ma_cross_context__bb_width_rank_200
+- ma_cross_context__vol_rank_200
+- ma_geometry__upper_wick
+- ma_geometry__bar_range
+- ma_geometry__dist_lag5
+- ma_cross_context__squeeze_age
+- ma_geometry_ext__short_vs_mid
+- ma_geometry__n_cross_100
+- ma_cross_context__cusum_net_f
+- ma_geometry__slope_long_10

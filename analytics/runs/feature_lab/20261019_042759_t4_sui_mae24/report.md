@@ -1,0 +1,103 @@
+# Feature Lab: t4_sui_mae24
+
+**Target:** `ma_cross_quality` {'horizon': 24, 'mode': 'mae', 'cost_frac': 0.0012, 'clip': 8.0, 'short': 10, 'long': 40, 'kind': 'ema'}
+**Pair:** `SUI/USDT:USDT` | **TF:** `2h` | **Range:** `20240101-20260101`
+**Decision:** **MODEL_LAB**
+
+## Pipeline funnel
+
+- Raw features: **129**
+- After quality filter: **127**
+- After correlation prune: **88**
+- After MI top-N: **60**
+- After permutation importance: **14**
+
+## Final features (ranked by permutation importance)
+
+| # | Feature | Perm | MI |
+|---|---|---|---|
+| 1 | `ma_cross_context__bb_width_20` | 0.02029 | 0.0939 |
+| 2 | `ma_cross_context__atr_change_10` | 0.01092 | 0.0425 |
+| 3 | `ma_cross_context__rvol_20` | 0.01022 | 0.0063 |
+| 4 | `ma_cross_context__atr_ratio_7_28` | 0.01016 | 0.0744 |
+| 5 | `ma_cross_context__adx_rank_200` | 0.00892 | 0.0239 |
+| 6 | `ma_geometry__dist_pct` | 0.00861 | 0.0000 |
+| 7 | `ma_cross_context__adx_change_1` | 0.00854 | 0.0538 |
+| 8 | `ma_geometry__approach_gap` | 0.00850 | 0.0261 |
+| 9 | `ma_cross_context__dist_high_w2` | 0.00804 | 0.1128 |
+| 10 | `ma_cross_context__cusum_last_sign_s` | 0.00799 | 0.0019 |
+| 11 | `ma_geometry__efficiency_20` | 0.00385 | 0.0000 |
+| 12 | `ma_cross_context__vol_x_adx` | 0.00382 | 0.0437 |
+| 13 | `ma_cross_context__cusum_fill_neg_s` | 0.00325 | 0.0268 |
+| 14 | `ma_cross_context__pos_in_w2` | 0.00324 | 0.0081 |
+
+## VIF (multicollinearity)
+
+| Feature | VIF |
+|---|---|
+| `ma_cross_context__bb_width_20` | 4.66 ✅ |
+| `ma_cross_context__rvol_20` | 4.48 ✅ |
+| `ma_cross_context__atr_ratio_7_28` | 4.06 ✅ |
+| `ma_cross_context__atr_change_10` | 3.71 ✅ |
+| `ma_cross_context__vol_x_adx` | 3.63 ✅ |
+| `ma_cross_context__adx_rank_200` | 3.00 ✅ |
+| `ma_cross_context__pos_in_w2` | 2.22 ✅ |
+| `ma_cross_context__cusum_fill_neg_s` | 2.15 ✅ |
+| `ma_geometry__dist_pct` | 2.10 ✅ |
+| `ma_cross_context__dist_high_w2` | 2.07 ✅ |
+| `ma_cross_context__cusum_last_sign_s` | 1.77 ✅ |
+| `ma_geometry__efficiency_20` | 1.38 ✅ |
+| `ma_geometry__approach_gap` | 1.32 ✅ |
+| `ma_cross_context__adx_change_1` | 1.22 ✅ |
+
+## Decision
+
+**MODEL_LAB** — final=14, top_perm=0.02029, top_mi=0.1128, max_vif=4.66
+
+**Next steps:**
+- Передать selected_features.yaml в Model Lab
+- Зафиксировать список фич и таргет в FreqAI стратегии
+- Запустить walk-forward валидацию
+
+## Visualizations
+
+### Funnel
+![Funnel](plots/01_funnel.png)
+
+### Group survival
+![Group survival](plots/02_group_survival.png)
+
+### Correlation before pruning
+![Correlation before pruning](plots/03_corr_before.png)
+
+### Correlation after pruning
+![Correlation after pruning](plots/04_corr_after.png)
+
+### Cluster map (multicollinearity)
+![Cluster map (multicollinearity)](plots/05_clustermap.png)
+
+### PCA projection
+![PCA projection](plots/06_pca.png)
+
+### Mutual Information top-30
+![Mutual Information top-30](plots/07_mi_top.png)
+
+### Permutation importance top-30
+![Permutation importance top-30](plots/08_perm_top.png)
+
+### MI vs Permutation
+![MI vs Permutation](plots/09_mi_vs_perm.png)
+
+### VIF
+![VIF](plots/10_vif.png)
+
+### Features time series
+![Features time series](plots/11_features_timeseries.png)
+
+### Feature vs Target (hexbin)
+
+![joint_ma_cross_context_atr_change_10](plots/joint_ma_cross_context_atr_change_10.png)
+
+![joint_ma_cross_context_bb_width_20](plots/joint_ma_cross_context_bb_width_20.png)
+
+![joint_ma_cross_context_rvol_20](plots/joint_ma_cross_context_rvol_20.png)
