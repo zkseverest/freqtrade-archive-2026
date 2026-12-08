@@ -1,0 +1,164 @@
+{
+  "bot_name": "bot43 · MRRangePooled · K2 2h RSI 25/75 + ATRq(pf 0.4/100) + ML(seek:ext_12:0.3) · long · EMA3 · 35p · L10 · mot25",
+  "max_open_trades": 25,
+  "stake_currency": "USDT",
+  "stake_amount": 100,
+  "tradable_balance_ratio": 0.99,
+  "dry_run": true,
+  "dry_run_wallet": 20000,
+  "timeframe": "2h",
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "fee": 0.0006,
+  "unfilledtimeout": {
+    "entry": 10,
+    "exit": 10,
+    "unit": "minutes"
+  },
+  "order_types": {
+    "entry": "market",
+    "exit": "market",
+    "emergency_exit": "market",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": {
+      "enabled": false,
+      "bids_to_ask_delta": 1
+    }
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {},
+    "ccxt_async_config": {},
+    "pair_whitelist": [
+      "1000SHIB/USDT:USDT",
+      "1INCH/USDT:USDT",
+      "AAVE/USDT:USDT",
+      "ADA/USDT:USDT",
+      "ARPA/USDT:USDT",
+      "ATOM/USDT:USDT",
+      "AVAX/USDT:USDT",
+      "BAND/USDT:USDT",
+      "BCH/USDT:USDT",
+      "BNB/USDT:USDT",
+      "BTC/USDT:USDT",
+      "DASH/USDT:USDT",
+      "DOGE/USDT:USDT",
+      "DOT/USDT:USDT",
+      "EGLD/USDT:USDT",
+      "ENJ/USDT:USDT",
+      "ETH/USDT:USDT",
+      "FIL/USDT:USDT",
+      "HBAR/USDT:USDT",
+      "IOTA/USDT:USDT",
+      "LINK/USDT:USDT",
+      "LTC/USDT:USDT",
+      "NEAR/USDT:USDT",
+      "OP/USDT:USDT",
+      "POL/USDT:USDT",
+      "QTUM/USDT:USDT",
+      "SOL/USDT:USDT",
+      "SUI/USDT:USDT",
+      "TAO/USDT:USDT",
+      "TRX/USDT:USDT",
+      "UNI/USDT:USDT",
+      "XLM/USDT:USDT",
+      "XMR/USDT:USDT",
+      "XRP/USDT:USDT",
+      "ZEC/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "dataformat_ohlcv": "feather",
+  "bot_loop_start_timeout": 60,
+  "initial_state": "running",
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "startup_candle_count": 2494,
+  "position_adjustment_enable": false,
+  "db_url": "sqlite:////freqtrade/user_data/trades/tradesv3.dryrun_bot43.sqlite",
+  "api_server": {
+    "enabled": true,
+    "listen_ip_address": "0.0.0.0",
+    "listen_port": 8080,
+    "verbosity": "error",
+    "enable_openapi": false,
+    "jwt_secret_key": "<REDACTED>",
+    "ws_token": "<REDACTED>",
+    "CORS_origins": [
+      "https://freq.ksz332.xyz"
+    ],
+    "username": "freqtrader",
+    "password": "<REDACTED>"
+  },
+  "mr": {
+    "frame": "K2",
+    "entry": {
+      "hi": 75,
+      "lo": 25
+    },
+    "state": "off",
+    "thr": null,
+    "sl": 2.0,
+    "hb": 24,
+    "ts": 1,
+    "fund": 0,
+    "sides": "both",
+    "leverage": 10,
+    "no_reentry_same_bar": true,
+    "vol": 0.8,
+    "htf": "off",
+    "adx_min": 0.0,
+    "side": "long",
+    "be": 0.0,
+    "trail": 0.0,
+    "xf": 3,
+    "hist_days": 1000,
+    "atrq": {
+      "kind": "portfolio",
+      "q": 0.4,
+      "w": 100,
+      "min": 10
+    },
+    "pool": {
+      "gate": "seek:ext_12:0.3",
+      "pf_window": 100,
+      "min_events": 10,
+      "cadence": 30,
+      "train_days": 365,
+      "start": "2021-01-01",
+      "wmult": 1.0,
+      "sub": 1.0,
+      "sub_salt": 0,
+      "seed": 42,
+      "threads": 2,
+      "carrier": "k2_388",
+      "feat_days": 800,
+      "features": "/freqtrade/user_data/strategies_mr/MRRangePooled_features.json"
+    }
+  },
+  "telegram": {
+    "enabled": false,
+    "token": "",
+    "chat_id": ""
+  }
+}
